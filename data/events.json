@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:29:37.381Z",
+  "generatedAt": "2026-11-29T13:22:27.917Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
-    },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
       "name": "Rote Sonne",
@@ -33,15 +24,6 @@
       "lat": 48.13509,
       "lng": 11.57111,
       "distanceKm": 0
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
     },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
@@ -88,6 +70,15 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
+      "distanceKm": 4
+    },
     "known-tonhalle": {
       "id": "known-tonhalle",
       "name": "Tonhalle München",
@@ -115,15 +106,6 @@
       "lng": 11.937939,
       "distanceKm": 45
     },
-    "ra-8425": {
-      "id": "ra-8425",
-      "name": "Kesselhaus",
-      "address": "Lilienthalallee 29, 80939 München",
-      "url": "https://ra.co/clubs/8425",
-      "lat": 48.194698,
-      "lng": 11.60786,
-      "distanceKm": 7
-    },
     "ra-140061": {
       "id": "ra-140061",
       "name": "Soho Stage",
@@ -132,6 +114,15 @@
       "lat": 48.370943,
       "lng": 10.893155,
       "distanceKm": 57
+    },
+    "ra-8425": {
+      "id": "ra-8425",
+      "name": "Kesselhaus",
+      "address": "Lilienthalallee 29, 80939 München",
+      "url": "https://ra.co/clubs/8425",
+      "lat": 48.194698,
+      "lng": 11.60786,
+      "distanceKm": 7
     },
     "ra-308084": {
       "id": "ra-308084",
@@ -178,6 +169,15 @@
       "lng": 10.9035,
       "distanceKm": 54
     },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstraße 16–18, 80335 München",
+      "url": "https://www.palaisclub.de/",
+      "lat": 48.141923,
+      "lng": 11.555377,
+      "distanceKm": 2
+    },
     "known-feierwerk": {
       "id": "known-feierwerk",
       "name": "Feierwerk (Sunny Red / Kranhalle / Hansa 39)",
@@ -198,240 +198,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2595123",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-11-28",
-      "title": "HARMONIA FREQUENZA",
-      "start": "01:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2595123",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2565007",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-11-28",
-      "title": "Toon Winter Town",
-      "start": "16:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2565007",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-lieberscholli",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "kamo",
-          "name": "kamo_",
-          "url": "https://ra.co/dj/kamo_"
-        },
-        {
-          "key": "lyza",
-          "name": "LYZA",
-          "url": "https://ra.co/dj/lyza"
-        },
-        {
-          "key": "danya",
-          "name": "Danya",
-          "url": "https://ra.co/dj/danyade"
-        },
-        {
-          "key": "shajan",
-          "name": "SHAJAN",
-          "url": "https://ra.co/dj/shajan"
-        },
-        {
-          "key": "goiaba",
-          "name": "Goiaba",
-          "url": "https://ra.co/dj/goiaba"
-        },
-        {
-          "key": "dj yugo",
-          "name": "DJ Yugo",
-          "url": "https://ra.co/dj/djyugo",
-          "ig": "djyugoo"
-        },
-        {
-          "key": "jeyrototo",
-          "name": "Jeyrototo",
-          "url": "https://ra.co/dj/jeyrototo",
-          "ig": "jeyrototo"
-        }
-      ]
-    },
-    {
-      "id": "ra-2595131",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-11-28",
-      "title": "LANGE NACHT DER RUMPELKAMMER",
-      "start": "21:00",
-      "end": "12:00",
-      "url": "https://ra.co/events/2595131",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "moniczka",
-          "name": "Moniczka",
-          "url": "https://ra.co/dj/moniczka"
-        }
-      ]
-    },
-    {
-      "id": "ra-2593850",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-11-28",
-      "title": "Kassel Takeover",
-      "start": "22:00",
-      "end": "04:00",
-      "url": "https://ra.co/events/2593850",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-118360",
-      "genres": [
-        "Tech House",
-        "Minimal Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Minimal Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "rs-amotik-artifex-chet-rubbs-b2b-goiaba-e2nmn-impendance-b2b-luca-jukic-izzya-melchiorr-nepomuk-stenny-strauss-windfuhr",
-      "source": "rotesonne",
-      "sources": [
-        "Rote Sonne"
-      ],
-      "date": "2026-11-28",
-      "title": "Ritual I (24h Event) w/ Amotik, Artifex, Chet Rubbs b2b Goiaba, E2NMN, Impendance b2b Luca Jukic, IZZYA, Melchiorr, Nepōmuk, Stenny, Strauss, Windfuhr",
-      "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/bGjceAwK/",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "amotik",
-          "name": "Amotik",
-          "url": null
-        },
-        {
-          "key": "artifex",
-          "name": "Artifex",
-          "url": null
-        },
-        {
-          "key": "chet rubbs b2b goiaba",
-          "name": "Chet Rubbs b2b Goiaba",
-          "url": null
-        },
-        {
-          "key": "e2nmn",
-          "name": "E2NMN",
-          "url": null
-        },
-        {
-          "key": "impendance b2b luca jukic",
-          "name": "Impendance b2b Luca Jukic",
-          "url": null
-        },
-        {
-          "key": "izzya",
-          "name": "IZZYA",
-          "url": null
-        },
-        {
-          "key": "melchiorr",
-          "name": "Melchiorr",
-          "url": null
-        },
-        {
-          "key": "nepomuk",
-          "name": "Nepōmuk",
-          "url": null
-        },
-        {
-          "key": "stenny",
-          "name": "Stenny",
-          "url": null
-        },
-        {
-          "key": "strauss",
-          "name": "Strauss",
-          "url": null
-        },
-        {
-          "key": "windfuhr",
-          "name": "Windfuhr",
-          "url": null
-        }
-      ]
-    },
     {
       "id": "ra-2573350",
       "source": "ra",
@@ -1446,6 +1212,62 @@
       "artists": []
     },
     {
+      "id": "ra-2596034",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-12",
+      "title": "3Y PLAYDIRTY",
+      "start": "23:00",
+      "end": "07:00",
+      "url": "https://ra.co/events/2596034",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-140061",
+      "genres": [
+        "Techno",
+        "Electro"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "algerics",
+          "name": "Algerics",
+          "url": "https://ra.co/dj/algerics"
+        },
+        {
+          "key": "emma s",
+          "name": "EMMA S.",
+          "url": "https://ra.co/dj/emmas.-2"
+        },
+        {
+          "key": "sods",
+          "name": "SODS",
+          "url": "https://ra.co/dj/sods",
+          "ig": "sods_music"
+        },
+        {
+          "key": "explicit",
+          "name": "EXPLICIT",
+          "url": "https://ra.co/dj/explicit",
+          "ig": "explicitmuzique"
+        },
+        {
+          "key": "fj",
+          "name": "FJ",
+          "url": "https://ra.co/dj/fj-2",
+          "ig": "irmerfelipe"
+        }
+      ]
+    },
+    {
       "id": "rs-gi-o-kirk-mbrekk-maryline-k",
       "source": "rotesonne",
       "sources": [
@@ -2247,6 +2069,41 @@
           "key": "solar fake",
           "name": "Solar Fake",
           "url": null
+        }
+      ]
+    },
+    {
+      "id": "ra-2548346",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-27",
+      "title": "F*CK Fantasm",
+      "start": "22:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2548346",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-zenith",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "hardtechno",
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Hard Techno\"",
+        "Act: Fantasm"
+      ],
+      "artists": [
+        {
+          "key": "fantasm",
+          "name": "Fantasm",
+          "url": "https://ra.co/dj/fantasm",
+          "ig": "fantasm_techno"
         }
       ]
     }

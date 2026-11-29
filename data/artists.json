@@ -7199,5 +7199,145 @@
     "name": "tanjuesch",
     "updatedAt": "2026-11-27T00:35:14.449Z",
     "deezer": null
+  },
+  "algerics": {
+    "name": "Algerics",
+    "updatedAt": "2026-11-29T13:22:39.702Z",
+    "deezer": null
+  },
+  "emma s": {
+    "name": "EMMA S.",
+    "updatedAt": "2026-11-29T13:22:40.434Z",
+    "deezer": {
+      "id": 383658521,
+      "link": "https://www.deezer.com/artist/383658521",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "sods": {
+    "name": "SODS",
+    "updatedAt": "2026-11-29T13:22:41.199Z",
+    "deezer": {
+      "id": 1272693,
+      "link": "https://www.deezer.com/artist/1272693",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/4befc5ec22f1bcfa342fe0d465efc6af/250x250-000000-80-0-0.jpg",
+      "fans": 60,
+      "top": [
+        {
+          "title": "Pathetic (2011 Remaster)",
+          "album": "Minutes To Go [2011 Digital Remaster] (2011 Remastered Version)",
+          "link": "https://www.deezer.com/track/11222223",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/4/5/0/34580d7c19f8d61f11ff93d4399a0779.mp3?hdnea=exp=1795959461~acl=/api/1/1/3/4/5/0/34580d7c19f8d61f11ff93d4399a0779.mp3*~data=user_id=0,application_id=42~hmac=e955e7c05d68f189574cb4e652d5c1f4cd2e96dc5673ff9a052b2e9e6cc81f01",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4befc5ec22f1bcfa342fe0d465efc6af/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "explicit": {
+    "name": "EXPLICIT",
+    "updatedAt": "2026-11-29T13:22:41.841Z",
+    "deezer": {
+      "id": 104218,
+      "link": "https://www.deezer.com/artist/104218",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/8e990e37be3f6d68cfd02c1765a067ac/250x250-000000-80-0-0.jpg",
+      "fans": 768,
+      "top": []
+    }
+  },
+  "fj": {
+    "name": "FJ",
+    "updatedAt": "2026-11-29T13:22:42.521Z",
+    "deezer": {
+      "id": 1587784,
+      "link": "https://www.deezer.com/artist/1587784",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/44172377a4c32fc2f519d6ef920e2f25/250x250-000000-80-0-0.jpg",
+      "fans": 1344,
+      "top": [
+        {
+          "title": "DRIBBELEN",
+          "album": "DRIBBELEN",
+          "link": "https://www.deezer.com/track/4076646801",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/2/0/fc299883f9dd5e2db572d880912d8c43.mp3?hdnea=exp=1795959462~acl=/api/1/1/f/c/2/0/fc299883f9dd5e2db572d880912d8c43.mp3*~data=user_id=0,application_id=42~hmac=20fa99d87fb07daeb2dedda89f64f3c8d4cf7b8e2faba5f2cb2ab070dd12d538",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/44172377a4c32fc2f519d6ef920e2f25/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "PRETTY GIRLS IN ALO",
+          "album": "PRETTY GIRLS IN ALO",
+          "link": "https://www.deezer.com/track/3966436301",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/b/0/20b58f3b6fd8e010c7934b9d378aff09.mp3?hdnea=exp=1795959462~acl=/api/1/1/2/0/b/0/20b58f3b6fd8e010c7934b9d378aff09.mp3*~data=user_id=0,application_id=42~hmac=145790c99a15fd3de26ae1c00525006d81de6bd47c90ef1c75779403dfafae7a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/52ff9a34615d178414068ac636a88158/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "vien vien la",
+          "album": "vien vien la",
+          "link": "https://www.deezer.com/track/2647817712",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/d/0/a9dfc9b82879a782bdf56090f8cb7ae4.mp3?hdnea=exp=1795959462~acl=/api/1/1/a/9/d/0/a9dfc9b82879a782bdf56090f8cb7ae4.mp3*~data=user_id=0,application_id=42~hmac=28f76489603313b2abd816788ab0d9ef32b6a977e6ce9ad089efe88600afb294",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/5e8decca6a8ea9cb3a052093fc1865f2/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "act like that",
+          "album": "act like that",
+          "link": "https://www.deezer.com/track/3579729971",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/6/0/d565208fcb248bb79cdb20b96c1931c4.mp3?hdnea=exp=1795959462~acl=/api/1/1/d/5/6/0/d565208fcb248bb79cdb20b96c1931c4.mp3*~data=user_id=0,application_id=42~hmac=c52ffef59b115ca7c5e266c3e4f1bf77f9b0cc62935f862eb904a3c4455aba7a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c00625f1b60a18df45b4a244386a05a1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "BLIJVEN",
+          "album": "BLIJVEN",
+          "link": "https://www.deezer.com/track/4314923802",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/f/8/0/6f8f9c698cdc05b735f90dd660abdc28.mp3?hdnea=exp=1795959462~acl=/api/1/1/6/f/8/0/6f8f9c698cdc05b735f90dd660abdc28.mp3*~data=user_id=0,application_id=42~hmac=2731a89803098c489f153d62494b04dd26a91ac22de0a30282346d39c5bb97ad",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/244f997b47145e1151462a2deb08d107/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "fantasm": {
+    "name": "Fantasm",
+    "updatedAt": "2026-11-29T13:22:43.187Z",
+    "deezer": {
+      "id": 1616452,
+      "link": "https://www.deezer.com/artist/1616452",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/46113cd356f09d9ea02f2e33a415abc5/250x250-000000-80-0-0.jpg",
+      "fans": 11395,
+      "top": [
+        {
+          "title": "HIT IT BOY",
+          "album": "HIT IT BOY",
+          "link": "https://www.deezer.com/track/3569088581",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/b/0/b3b9a1d740e022b769d7d937e6616624.mp3?hdnea=exp=1795959463~acl=/api/1/1/b/3/b/0/b3b9a1d740e022b769d7d937e6616624.mp3*~data=user_id=0,application_id=42~hmac=49b5498065e3e0fa648d537ed259110501159b1bc7a1f987579edf99a0bc4897",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4e428e6039606b707b0c36c2a2c9d61c/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "On Fire",
+          "album": "On Fire",
+          "link": "https://www.deezer.com/track/3239929121",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3?hdnea=exp=1795959463~acl=/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3*~data=user_id=0,application_id=42~hmac=cc0417ed80c643018921a374517a18d6a0a33c4363463a1e8a7f8fdc891c915c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/a4fd1fbe6615d6b80ee5cf7fb38c927b/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Break Them In Half",
+          "album": "Break Them In Half",
+          "link": "https://www.deezer.com/track/2919407161",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3?hdnea=exp=1795959463~acl=/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3*~data=user_id=0,application_id=42~hmac=3c2776133dad5bd5ed4bd8e1611df19e354239f74920b60f6b3ae4612c62dfe3",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b20e5ff207a74921a017cee6956057d9/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Damaged Souls",
+          "album": "FXCKING BREAKBEAT EP",
+          "link": "https://www.deezer.com/track/2367534145",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3?hdnea=exp=1795959463~acl=/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3*~data=user_id=0,application_id=42~hmac=0a939bc1d12dc226462cd340e258443b456aad24eb8fa7847ec6fbe72f29f34d",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1b515afac4090505a9f4531e553f82a8/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Stone Cold Killa",
+          "album": "Stone Cold Killa",
+          "link": "https://www.deezer.com/track/3548574621",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/e/0/55ebdb40db173f779a1b39b3bc959774.mp3?hdnea=exp=1795959463~acl=/api/1/1/5/5/e/0/55ebdb40db173f779a1b39b3bc959774.mp3*~data=user_id=0,application_id=42~hmac=625119d4b2933eb9e3b7325cdc2af729e7d0f61b892796bea42258a62388cf91",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4c7791efdc5d3ce2a941dea89fe5b16a/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }
