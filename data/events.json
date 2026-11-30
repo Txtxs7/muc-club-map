@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:40:40.464Z",
+  "generatedAt": "2026-11-30T15:25:24.539Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
     "ra-118360": {
       "id": "ra-118360",
       "name": "Unter Deck",
@@ -42,6 +33,15 @@
       "lat": 48.194183,
       "lng": 11.608399,
       "distanceKm": 7
+    },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
     },
     "known-skateschule": {
       "id": "known-skateschule",
@@ -198,101 +198,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2573350",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-11-29",
-      "title": "Ritual I (24h) I Rhythm is Ritual",
-      "start": "23:00",
-      "end": "23:00",
-      "url": "https://ra.co/events/2573350",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "amotik",
-          "name": "Amotik",
-          "url": "https://ra.co/dj/amotik",
-          "ig": "amotikmusic"
-        },
-        {
-          "key": "artifex",
-          "name": "Artifex",
-          "url": "https://ra.co/dj/artifex-2",
-          "ig": "artifex.x_"
-        },
-        {
-          "key": "e2nmn",
-          "name": "E2NMN",
-          "url": "https://ra.co/dj/e2nmn",
-          "ig": "e2nmn"
-        },
-        {
-          "key": "goiaba",
-          "name": "Goiaba",
-          "url": "https://ra.co/dj/goiaba"
-        },
-        {
-          "key": "chet rubbs",
-          "name": "Chet Rubbs",
-          "url": "https://ra.co/dj/chetrubbs",
-          "ig": "schvvbert"
-        },
-        {
-          "key": "impedance",
-          "name": "Impedance",
-          "url": "https://ra.co/dj/impedance"
-        },
-        {
-          "key": "luka jukic",
-          "name": "Luka Jukic",
-          "url": "https://ra.co/dj/lukajukic-rs"
-        },
-        {
-          "key": "izzya",
-          "name": "IZZYA",
-          "url": "https://ra.co/dj/izzya",
-          "ig": "izzya._"
-        },
-        {
-          "key": "melchiorr",
-          "name": "Melchiorr",
-          "url": "https://ra.co/dj/melchiorr"
-        },
-        {
-          "key": "nepomuk",
-          "name": "Nepōmuk",
-          "url": "https://ra.co/dj/nepomuk5"
-        },
-        {
-          "key": "stenny",
-          "name": "Stenny",
-          "url": "https://ra.co/dj/stenny",
-          "ig": "stenny___"
-        },
-        {
-          "key": "windfuhr",
-          "name": "WINDFUHR",
-          "url": "https://ra.co/dj/windfuhr",
-          "ig": "windfuhr.ec"
-        }
-      ]
-    },
     {
       "id": "ra-2575528",
       "source": "ra",
@@ -2104,6 +2009,63 @@
           "name": "Fantasm",
           "url": "https://ra.co/dj/fantasm",
           "ig": "fantasm_techno"
+        }
+      ]
+    },
+    {
+      "id": "ra-2589239",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-28",
+      "title": "Paraçek INVITES",
+      "start": "16:00",
+      "end": "23:59",
+      "url": "https://ra.co/events/2589239",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-zenith",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "hardtechno",
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Act: DJ DRECKISCH",
+        "Act: Schrotthagen"
+      ],
+      "artists": [
+        {
+          "key": "dj dreckisch",
+          "name": "DJ DRECKISCH",
+          "url": "https://ra.co/dj/djdreckisch",
+          "ig": "dj_dreckisch"
+        },
+        {
+          "key": "nyra",
+          "name": "NYRA",
+          "url": "https://ra.co/dj/NYRA.DE"
+        },
+        {
+          "key": "paracek",
+          "name": "Paraçek",
+          "url": "https://ra.co/dj/paraçek"
+        },
+        {
+          "key": "saika",
+          "name": "SAIKA",
+          "url": "https://ra.co/dj/saika"
+        },
+        {
+          "key": "schrotthagen",
+          "name": "Schrotthagen",
+          "url": "https://ra.co/dj/schrotthagen",
+          "ig": "schrotthagen"
         }
       ]
     }

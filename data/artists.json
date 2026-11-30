@@ -7339,5 +7339,99 @@
         }
       ]
     }
+  },
+  "nyra": {
+    "name": "NYRA",
+    "updatedAt": "2026-11-30T15:25:37.718Z",
+    "deezer": {
+      "id": 371990671,
+      "link": "https://www.deezer.com/artist/371990671",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d25fd7dd07c23176fdff3d225150f081/250x250-000000-80-0-0.jpg",
+      "fans": 96,
+      "top": [
+        {
+          "title": "B Good",
+          "album": "B Good",
+          "link": "https://www.deezer.com/track/2952736171",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/8/0/2e87f717a9b869da3c674f8a68bc85bc.mp3?hdnea=exp=1796053238~acl=/api/1/1/2/e/8/0/2e87f717a9b869da3c674f8a68bc85bc.mp3*~data=user_id=0,application_id=42~hmac=d13e20b3c8eb3352a6500dabbff05ba7bce0c730822e38568b575a27de055e5f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d25fd7dd07c23176fdff3d225150f081/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Both Of Us Knowing",
+          "album": "Canoe11",
+          "link": "https://www.deezer.com/track/3642509872",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/5/0/2c518b1621f1a8533bf8e338461bc5af.mp3?hdnea=exp=1796053238~acl=/api/1/1/2/c/5/0/2c518b1621f1a8533bf8e338461bc5af.mp3*~data=user_id=0,application_id=42~hmac=45dd66eb96c12ca09bc8d20d041b917e124dfb828fc8a0d9293397dcf8ff0505",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/31b3a4fdd9f49c5fb86d060fa62dc6d2/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Last One For Today",
+          "album": "Last One For Today",
+          "link": "https://www.deezer.com/track/2766905521",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/d/b/0/0db1a9fa19c6d65d9deddf38a64c41a2.mp3?hdnea=exp=1796053238~acl=/api/1/1/0/d/b/0/0db1a9fa19c6d65d9deddf38a64c41a2.mp3*~data=user_id=0,application_id=42~hmac=e54f63191a674c5b8c41fbb27374620c9eb241215effaa766a4cf60501cdc9bf",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2365d22bf069ea5503feda66360cd6bd/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Energy Bliss",
+          "album": "Canoe 14",
+          "link": "https://www.deezer.com/track/3643510062",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/b/0/a2b9c58bf42d2a934ba0564ac7128be0.mp3?hdnea=exp=1796053238~acl=/api/1/1/a/2/b/0/a2b9c58bf42d2a934ba0564ac7128be0.mp3*~data=user_id=0,application_id=42~hmac=d21dfac5433b0a897dea8e6208fe32e45a203d6d2de0f4b6d10d4e4958004fee",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/e320b54515a7b43e4bacbda251facf52/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Life Is Trippy",
+          "album": "Canoe006",
+          "link": "https://www.deezer.com/track/3642641162",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/f/8/0/9f800872acd8b50b98978cc7811af91c.mp3?hdnea=exp=1796053238~acl=/api/1/1/9/f/8/0/9f800872acd8b50b98978cc7811af91c.mp3*~data=user_id=0,application_id=42~hmac=b4aca5ce314ca2a9e0b1d2e96157ff3b95fd59937db7fdaff81e4fdb449b82e9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0c7c0a822ad43fc25a17978ad45dbe82/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "paracek": {
+    "name": "Paraçek",
+    "updatedAt": "2026-11-30T15:25:38.570Z",
+    "deezer": {
+      "id": 129472592,
+      "link": "https://www.deezer.com/artist/129472592",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/09a0829f899112215545865cae70f2da/250x250-000000-80-0-0.jpg",
+      "fans": 1417,
+      "top": [
+        {
+          "title": "Tonight (We Are Young)",
+          "album": "Tonight (We Are Young)",
+          "link": "https://www.deezer.com/track/3722167352",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/c/0/f0c2b2052aa3690d02680626a90a898c.mp3?hdnea=exp=1796053238~acl=/api/1/1/f/0/c/0/f0c2b2052aa3690d02680626a90a898c.mp3*~data=user_id=0,application_id=42~hmac=daa98f0100ca869ec1110eee117b81b9d9b63b811b08a1a45a5539ab77bcca28",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/953a12d49ef16c30eb83ae8197252a05/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Rave All Night",
+          "album": "Rave All Night",
+          "link": "https://www.deezer.com/track/3629925032",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/1/0/d619991fc9118ddb4368f855ddd70bc0.mp3?hdnea=exp=1796053238~acl=/api/1/1/d/6/1/0/d619991fc9118ddb4368f855ddd70bc0.mp3*~data=user_id=0,application_id=42~hmac=4c7d8b797d568c33d3d3743e03f6039f0b6c33243fd6902a82862ec7c53a2881",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d6748ee3c4a11466ff8bda5cc7690b5a/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Mr. Brightside",
+          "album": "Mr. Brightside",
+          "link": "https://www.deezer.com/track/3879366691",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/4/0/b346006843a84b7235aa7638147c42be.mp3?hdnea=exp=1796053238~acl=/api/1/1/b/3/4/0/b346006843a84b7235aa7638147c42be.mp3*~data=user_id=0,application_id=42~hmac=964368744904abe594eedca55981115da17a2709820117ab6e9653459fd6a98f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1fd5de4b63bc9807d1686803e2687262/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "150 Beatz",
+          "album": "150 Beatz",
+          "link": "https://www.deezer.com/track/4328945852",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/1/0/621cc0e877fe73b3758487d31fc82391.mp3?hdnea=exp=1796053238~acl=/api/1/1/6/2/1/0/621cc0e877fe73b3758487d31fc82391.mp3*~data=user_id=0,application_id=42~hmac=08349f6c764c2c414e8da08a92625098151ea683f0caeb4fb6c9d09896d11f85",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/28735fbe567a78e0abcf9541e6090104/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Heartbreak",
+          "album": "Heartbreak",
+          "link": "https://www.deezer.com/track/4364641001",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/0/b/0/30be730146f2979907d78de9030f1bbc.mp3?hdnea=exp=1796053238~acl=/api/1/1/3/0/b/0/30be730146f2979907d78de9030f1bbc.mp3*~data=user_id=0,application_id=42~hmac=1a4952f6a4177068fe7fffbebfc24ed25fc9a57da128ca34dd02817070593d71",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/77341430d7faf14ec122be76c736a5b8/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }
