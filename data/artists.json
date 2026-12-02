@@ -7433,5 +7433,263 @@
         }
       ]
     }
+  },
+  "karina schneider": {
+    "name": "Karina Schneider",
+    "updatedAt": "2026-12-02T13:52:45.481Z",
+    "deezer": null
+  },
+  "tauceti": {
+    "name": "Tauceti",
+    "updatedAt": "2026-12-02T13:52:46.232Z",
+    "deezer": {
+      "id": 115577342,
+      "link": "https://www.deezer.com/artist/115577342",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/85273495de28de1ec0b1389467e39c99/250x250-000000-80-0-0.jpg",
+      "fans": 199,
+      "top": [
+        {
+          "title": "Etude No. 2 (Tauceti Version)",
+          "album": "Philip Glass: Piano Etudes Versions",
+          "link": "https://www.deezer.com/track/4208235832",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/a/3/0/8a346c87d0d88d3cb31fad9b5276b510.mp3?hdnea=exp=1796220466~acl=/api/1/1/8/a/3/0/8a346c87d0d88d3cb31fad9b5276b510.mp3*~data=user_id=0,application_id=42~hmac=1d8aa9823c9b4bcffeb0a7a18534f1bddc2ebf7ec817c297110d2cb4850b769e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/85bd17335b1275a3f6722b9011b459ad/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Chrysalide",
+          "album": "Weapons 002",
+          "link": "https://www.deezer.com/track/1254626282",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/1/0/6d1f31a06d616099552931502cc510cb.mp3?hdnea=exp=1796220466~acl=/api/1/1/6/d/1/0/6d1f31a06d616099552931502cc510cb.mp3*~data=user_id=0,application_id=42~hmac=4f73f76d1260db7f52dfb3a5e9ccf2ed3f928fb6bdff3c10e425c791082d530b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/aec9f114994ecfb716b42e3a0032c93d/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Casual Midnight (Mac Declos Remix)",
+          "album": "Weapons 002",
+          "link": "https://www.deezer.com/track/1254626302",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/4/0/774549b4420a47e4df8d1d67b9ea58cc.mp3?hdnea=exp=1796220466~acl=/api/1/1/7/7/4/0/774549b4420a47e4df8d1d67b9ea58cc.mp3*~data=user_id=0,application_id=42~hmac=78493a0c69d6df6145969764bfa365035cefca05afec60233aee5aea3141b5c5",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/aec9f114994ecfb716b42e3a0032c93d/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "vssl": {
+    "name": "VSSL",
+    "updatedAt": "2026-12-02T13:52:47.115Z",
+    "deezer": {
+      "id": 182223567,
+      "link": "https://www.deezer.com/artist/182223567",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/259878ca192e409e61192162e367317d/250x250-000000-80-0-0.jpg",
+      "fans": 4,
+      "top": []
+    }
+  },
+  "cargo": {
+    "name": "CARGO",
+    "updatedAt": "2026-12-02T13:52:48.033Z",
+    "deezer": {
+      "id": 8551,
+      "link": "https://www.deezer.com/artist/8551",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/4b078be34c63b4160330f4b306d49f7d/250x250-000000-80-0-0.jpg",
+      "fans": 21039,
+      "top": [
+        {
+          "title": "Ochii din sertar",
+          "album": "Ziua vrăjitoarelor",
+          "link": "https://www.deezer.com/track/1489584862",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/c/0/13cc5ba48de62d6bc923b770bb7c5f50.mp3?hdnea=exp=1796220468~acl=/api/1/1/1/3/c/0/13cc5ba48de62d6bc923b770bb7c5f50.mp3*~data=user_id=0,application_id=42~hmac=21c9e2b2dafbdfb88b4035822c319274be134c481946b9e265d7eb9b5fb5f089",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6992b3f0f4b304a11f1db228e3ef562f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Ziua vrăjitoarelor",
+          "album": "Ziua vrăjitoarelor",
+          "link": "https://www.deezer.com/track/1489584852",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/0/a/0/c0a07eaba994ed9fddf1bbb3cd9a0cba.mp3?hdnea=exp=1796220468~acl=/api/1/1/c/0/a/0/c0a07eaba994ed9fddf1bbb3cd9a0cba.mp3*~data=user_id=0,application_id=42~hmac=ffb53c667427d3b45980987259bc329fb7a807700719ac55a6d670956a45638f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6992b3f0f4b304a11f1db228e3ef562f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Dacă ploaia s-ar opri (ploaia)",
+          "album": "Spiritus Sanctus",
+          "link": "https://www.deezer.com/track/1126276002",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/5/0/475c658576f027132d1057e87d5951cb.mp3?hdnea=exp=1796220468~acl=/api/1/1/4/7/5/0/475c658576f027132d1057e87d5951cb.mp3*~data=user_id=0,application_id=42~hmac=b9c3f2e2f2c19afc63286244535365d6028eb01cf9596887680985044c790efe",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/aef9140226ebd4b98551391a6ad3dd53/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Anarhia",
+          "album": "Ziua vrăjitoarelor",
+          "link": "https://www.deezer.com/track/1489584892",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/0/4/0/004ab34bd90c8b83ae30408a8a9b27d8.mp3?hdnea=exp=1796220468~acl=/api/1/1/0/0/4/0/004ab34bd90c8b83ae30408a8a9b27d8.mp3*~data=user_id=0,application_id=42~hmac=948d1c78335d6588bf3af90873502c3fdcb73d2b4f72c3d36d4583d7e7f7261e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6992b3f0f4b304a11f1db228e3ef562f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Aproape de voi",
+          "album": "Ziua vrăjitoarelor",
+          "link": "https://www.deezer.com/track/1489584882",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/5/0/8653ab3b20e070250d9c9d0219cf89fc.mp3?hdnea=exp=1796220468~acl=/api/1/1/8/6/5/0/8653ab3b20e070250d9c9d0219cf89fc.mp3*~data=user_id=0,application_id=42~hmac=682e75860b74d8fe9822fea9585527af37fcb8062c8b3c03a3e53e7dc7e76eb9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6992b3f0f4b304a11f1db228e3ef562f/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "jacky ickx": {
+    "name": "Jacky Ickx",
+    "updatedAt": "2026-12-02T13:52:48.808Z",
+    "deezer": {
+      "id": 223246095,
+      "link": "https://www.deezer.com/artist/223246095",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/822eebc80c09cc7c747c858b7e198938/250x250-000000-80-0-0.jpg",
+      "fans": 32,
+      "top": [
+        {
+          "title": "I'm A Freak",
+          "album": "I'm A Freak",
+          "link": "https://www.deezer.com/track/3913074041",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/d/0/f5d08144a4bab9d73a1fa0f4c96d98f8.mp3?hdnea=exp=1796220469~acl=/api/1/1/f/5/d/0/f5d08144a4bab9d73a1fa0f4c96d98f8.mp3*~data=user_id=0,application_id=42~hmac=d1112eec7616b37c90fd1f9a2af59b89d8f1c85250d2b6d22832ee8a86d9fdb9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/cf592914ea01e5ee1ada007b4fe4e84f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Move Ya",
+          "album": "Move Ya",
+          "link": "https://www.deezer.com/track/2809218462",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/4/0/ba4f700ba58ca88a49dbcea0044e4e50.mp3?hdnea=exp=1796220469~acl=/api/1/1/b/a/4/0/ba4f700ba58ca88a49dbcea0044e4e50.mp3*~data=user_id=0,application_id=42~hmac=e8b98e7da88fd4ac8ebf3e996b94ef498f3c7f91a2334128312bcdd11e76911c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/50cbe3f64b27cc69087c8001a1b62083/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Every Body",
+          "album": "Frankfurter Schranz",
+          "link": "https://www.deezer.com/track/2758259091",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/a/0/9ea4df2d80f1f2900a35b8ad5c738392.mp3?hdnea=exp=1796220469~acl=/api/1/1/9/e/a/0/9ea4df2d80f1f2900a35b8ad5c738392.mp3*~data=user_id=0,application_id=42~hmac=8fc09027a4259d0afe63e10e4ce5220fc2782990252cd64f213623addb502fea",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/ab83d8297f2ac4547e1dd834832b1dfe/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "YOUR LOVE",
+          "album": "YOUR LOVE",
+          "link": "https://www.deezer.com/track/4085084501",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/a/4/0/4a47a65ea4e90a0e1e3b5151594cfcd6.mp3?hdnea=exp=1796220469~acl=/api/1/1/4/a/4/0/4a47a65ea4e90a0e1e3b5151594cfcd6.mp3*~data=user_id=0,application_id=42~hmac=09cfb7566515c7a96bec8033a6f754eabb94d91f0339c56e9ea90e206ea5e23e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/21dc74a5e429f9673db2272ef75a17c7/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "nia": {
+    "name": "NIA",
+    "updatedAt": "2026-12-02T13:52:49.592Z",
+    "deezer": {
+      "id": 234434231,
+      "link": "https://www.deezer.com/artist/234434231",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/b11240c7770a23f7ca86005dc88e497d/250x250-000000-80-0-0.jpg",
+      "fans": 2905,
+      "top": [
+        {
+          "title": "Vendetta",
+          "album": "Vendetta",
+          "link": "https://www.deezer.com/track/2140563287",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/c/8/0/6c87a607c915c4484b882f5f913b02dc.mp3?hdnea=exp=1796220470~acl=/api/1/1/6/c/8/0/6c87a607c915c4484b882f5f913b02dc.mp3*~data=user_id=0,application_id=42~hmac=34ed801d335f054e57cd572ce35dd2b542ace9fd5761bd05f36c41e7a4ba3f9d",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b11240c7770a23f7ca86005dc88e497d/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "mine",
+          "album": "41n",
+          "link": "https://www.deezer.com/track/1774064857",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/9/0/2092eb882ad33e5f2697fb7bbc12f339.mp3?hdnea=exp=1796220470~acl=/api/1/1/2/0/9/0/2092eb882ad33e5f2697fb7bbc12f339.mp3*~data=user_id=0,application_id=42~hmac=89458bb21bc1cedc9098c978cc76850fe59304d016888ffb1f6a9310dd6e9248",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c37be602e2a24e3b7afd2b56a98b0bbf/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Petite fille (feat. Nia)",
+          "album": "Petite fille (feat. Nia)",
+          "link": "https://www.deezer.com/track/3194441081",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/2/b/0/b2bc7a11bc33b388fc6f75a89bec38a8.mp3?hdnea=exp=1796220470~acl=/api/1/1/b/2/b/0/b2bc7a11bc33b388fc6f75a89bec38a8.mp3*~data=user_id=0,application_id=42~hmac=cbf4750878a4272e58d01219a70a0fd2c57d24b7b0295c7353cbda2ad4d4b541",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/3863956d0804c04786801561d4cb65f4/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Métaux",
+          "album": "Métaux",
+          "link": "https://www.deezer.com/track/2834607592",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/2/0/c72a6e361212edb983e816be569da2fb.mp3?hdnea=exp=1796220470~acl=/api/1/1/c/7/2/0/c72a6e361212edb983e816be569da2fb.mp3*~data=user_id=0,application_id=42~hmac=40f5ca8a07fded6a882b8e7e4cbafa1cd7e2c8394dcd9649bfb7c2ac9e80760f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/ac569f94143835b18cad8b97e8083250/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "He He",
+          "album": "He He",
+          "link": "https://www.deezer.com/track/3049921471",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/7/4/0/1745ab6535d049e9ba0bcc01d140bf62.mp3?hdnea=exp=1796220470~acl=/api/1/1/1/7/4/0/1745ab6535d049e9ba0bcc01d140bf62.mp3*~data=user_id=0,application_id=42~hmac=19e7224ad5ab55629e8d3a0ca319085f78233db6c396e33a404587a7ca5bed1d",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6da960cadf568043778ab8152e5d165d/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "nordcorreia mp3": {
+    "name": "nordcorreia.mp3",
+    "updatedAt": "2026-12-02T13:52:50.410Z",
+    "deezer": {
+      "id": 266878542,
+      "link": "https://www.deezer.com/artist/266878542",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/6bf7147127c42645521af0643eec16e7/250x250-000000-80-0-0.jpg",
+      "fans": 9,
+      "top": [
+        {
+          "title": "DON'T STOP",
+          "album": "DON'T STOP",
+          "link": "https://www.deezer.com/track/4291482022",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/7/b/0/77b590d8f493dd40cd7e6657a531e10c.mp3?hdnea=exp=1796220470~acl=/api/1/1/7/7/b/0/77b590d8f493dd40cd7e6657a531e10c.mp3*~data=user_id=0,application_id=42~hmac=f3ce5bb23972f0de34dc7ebf284f1a9967f5cd566063086f3eebe2e7ed6878b2",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b701223e5a0d7f6471e6a64a1f4715d2/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "morph kollektiv": {
+    "name": "Morph Kollektiv",
+    "updatedAt": "2026-12-02T13:52:51.103Z",
+    "deezer": null
+  },
+  "aufleguan": {
+    "name": "aufleguan",
+    "updatedAt": "2026-12-02T13:52:51.674Z",
+    "deezer": null
+  },
+  "midimal": {
+    "name": "midimal",
+    "updatedAt": "2026-12-02T13:52:52.216Z",
+    "deezer": {
+      "id": 267958,
+      "link": "https://www.deezer.com/artist/267958",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/3a104a2fd53cfcba55afcef4af263c3c/250x250-000000-80-0-0.jpg",
+      "fans": 1175,
+      "top": [
+        {
+          "title": "How the Mind Works (Mindwave Remix)",
+          "album": "The Pursuit of Happiness (The Remixes), Pt. 1",
+          "link": "https://www.deezer.com/track/75108973",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/f/0/86fb52b2170e6e78c380e0ccffd7d146.mp3?hdnea=exp=1796220472~acl=/api/1/1/8/6/f/0/86fb52b2170e6e78c380e0ccffd7d146.mp3*~data=user_id=0,application_id=42~hmac=e46870d945f3982e7e8dc1d6a7422a46a931cd853b3c5cb1b81b80419f206d83",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0aa85fb5ccba76e5a6163f3ed75b8003/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "mr stampftech": {
+    "name": "Mr. Stampftech",
+    "updatedAt": "2026-12-02T13:52:52.957Z",
+    "deezer": {
+      "id": 267303772,
+      "link": "https://www.deezer.com/artist/267303772",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/26137b4dd7534314543ff7397c6b6add/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "lea lindner": {
+    "name": "Lea Lindner",
+    "updatedAt": "2026-12-02T13:52:53.792Z",
+    "deezer": {
+      "id": 158835422,
+      "link": "https://www.deezer.com/artist/158835422",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d87e21bcf07eb3b0f396f79c2fa89c64/250x250-000000-80-0-0.jpg",
+      "fans": 3,
+      "top": []
+    }
+  },
+  "funka04": {
+    "name": "FUNKA04",
+    "updatedAt": "2026-12-02T13:52:54.627Z",
+    "deezer": null
   }
 }

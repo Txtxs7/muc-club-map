@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:51:58.598Z",
+  "generatedAt": "2026-12-02T13:52:31.890Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "ra-118360": {
-      "id": "ra-118360",
-      "name": "Unter Deck",
-      "address": "Oberanger 26, 80331 München",
-      "url": "https://ra.co/clubs/118360",
-      "lat": 48.13509,
-      "lng": 11.57111,
-      "distanceKm": 0
-    },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
       "name": "Bahnwärter Thiel",
@@ -42,6 +33,15 @@
       "lat": 48.142272,
       "lng": 11.570342,
       "distanceKm": 1
+    },
+    "ra-271937": {
+      "id": "ra-271937",
+      "name": "Roody Tanzcafe Giesing",
+      "address": "Candidplatz 9, 81543 München, Deutschland",
+      "url": "https://ra.co/clubs/271937",
+      "lat": 48.111466,
+      "lng": 11.570972,
+      "distanceKm": 3
     },
     "known-skateschule": {
       "id": "known-skateschule",
@@ -115,6 +115,15 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
+    "ra-118360": {
+      "id": "ra-118360",
+      "name": "Unter Deck",
+      "address": "Oberanger 26, 80331 München",
+      "url": "https://ra.co/clubs/118360",
+      "lat": 48.13509,
+      "lng": 11.57111,
+      "distanceKm": 0
+    },
     "ra-8425": {
       "id": "ra-8425",
       "name": "Kesselhaus",
@@ -160,14 +169,23 @@
       "lng": 11.531332,
       "distanceKm": 5
     },
-    "known-rockfabrik-augsburg": {
-      "id": "known-rockfabrik-augsburg",
-      "name": "Rockfabrik Augsburg",
-      "address": "Piccardstraße 6a, 86159 Augsburg",
-      "url": null,
-      "lat": 48.3341,
-      "lng": 10.9035,
-      "distanceKm": 54
+    "ra-55343": {
+      "id": "ra-55343",
+      "name": "Import Export",
+      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
+      "url": "https://ra.co/clubs/55343",
+      "lat": 48.159515,
+      "lng": 11.549886,
+      "distanceKm": 3
+    },
+    "ra-69972": {
+      "id": "ra-69972",
+      "name": "City Club",
+      "address": "Konrad-Adenauer-Allee 9, 86150 Augsburg",
+      "url": "https://ra.co/clubs/69972",
+      "lat": 48.36545,
+      "lng": 10.89514,
+      "distanceKm": 56
     },
     "known-palais": {
       "id": "known-palais",
@@ -198,70 +216,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2575528",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-01",
-      "title": "Tuesday in Love: TEKTO und El Machete all night long",
-      "start": "20:00",
-      "end": "01:00",
-      "url": "https://ra.co/events/2575528",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-118360",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "die tektonische plattenverschiebung",
-          "name": "Die Tektonische Plattenverschiebung",
-          "url": "https://ra.co/dj/dietektonischeplattenverschiebung",
-          "ig": "tekto_tekto"
-        }
-      ]
-    },
-    {
-      "id": "sm-e2145",
-      "source": "schwarzes-muenchen",
-      "sources": [
-        "Schwarzes München"
-      ],
-      "date": "2026-12-01",
-      "title": "SPK - The SPKtR",
-      "start": "20:00",
-      "end": null,
-      "url": "https://schwarzes-muenchen.de/events/details/2145-spk-the-spktr",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rockfabrik-augsburg",
-      "genres": [],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Act: SPK"
-      ],
-      "artists": [
-        {
-          "key": "spk",
-          "name": "SPK",
-          "url": null
-        }
-      ]
-    },
     {
       "id": "ra-2576928",
       "source": "ra",
@@ -436,6 +390,33 @@
           "url": "https://ra.co/dj/simonsays"
         }
       ]
+    },
+    {
+      "id": "ra-2599033",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-04",
+      "title": "Indie Dance Night mit Special Guest: Lecker Xave",
+      "start": "20:00",
+      "end": "02:00",
+      "url": "https://ra.co/events/2599033",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-271937",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
     },
     {
       "id": "ra-2564883",
@@ -787,16 +768,17 @@
       ]
     },
     {
-      "id": "rs-mari-sakurai-nastasia-slany",
-      "source": "rotesonne",
+      "id": "ra-2598211",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2026-12-05",
       "title": "HOLEY w/ Mari Sakurai, Nastasia, SLANY",
       "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/chqGbKzt/",
+      "end": "08:00",
+      "url": "https://ra.co/events/2598211",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
@@ -814,17 +796,19 @@
         {
           "key": "mari sakurai",
           "name": "Mari Sakurai",
-          "url": null
+          "url": "https://ra.co/dj/marisakurai",
+          "ig": "_marisakurai"
         },
         {
           "key": "nastasia",
           "name": "Nastasia",
-          "url": null
+          "url": "https://ra.co/dj/nastasia"
         },
         {
           "key": "slany",
           "name": "SLANY",
-          "url": null
+          "url": "https://ra.co/dj/slany",
+          "ig": "slany___"
         }
       ]
     },
@@ -1173,20 +1157,22 @@
       ]
     },
     {
-      "id": "rs-gi-o-kirk-mbrekk-maryline-k",
-      "source": "rotesonne",
+      "id": "ra-2598218",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2026-12-12",
       "title": "Sachsentrance w/ GI.O, Kirk, MBREKK, MARYLINE K",
       "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/ZEfDT16A/",
+      "end": "08:00",
+      "url": "https://ra.co/events/2598218",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
       "genres": [
+        "Trance",
         "Techno"
       ],
       "styles": [
@@ -1200,21 +1186,24 @@
         {
           "key": "gi o",
           "name": "GI.O",
-          "url": null
+          "url": "https://ra.co/dj/gio",
+          "ig": "_giomusic"
         },
         {
-          "key": "kirk",
-          "name": "Kirk",
-          "url": null
+          "key": "maryline k",
+          "name": "Maryline K",
+          "url": "https://ra.co/dj/marylinek",
+          "ig": "maryline_k_"
         },
         {
           "key": "mbrekk",
           "name": "MBREKK",
-          "url": null
+          "url": "https://ra.co/dj/mbrekk",
+          "ig": "m.brekk"
         },
         {
-          "key": "maryline k",
-          "name": "MARYLINE K",
+          "key": "kirk",
+          "name": "Kirk",
           "url": null
         }
       ]
@@ -1315,6 +1304,55 @@
         "Act: VNV Nation"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2598222",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-18",
+      "title": "Rote Sonne pres",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2598222",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "karina schneider",
+          "name": "Karina Schneider",
+          "url": "https://ra.co/dj/karinaschneider",
+          "ig": "karinasndr"
+        },
+        {
+          "key": "reduks",
+          "name": "Reduks",
+          "url": "https://ra.co/dj/reduks"
+        },
+        {
+          "key": "tauceti",
+          "name": "Tauceti",
+          "url": "https://ra.co/dj/taucetifr",
+          "ig": "_tauceti_"
+        },
+        {
+          "key": "vssl",
+          "name": "VSSL",
+          "url": "https://ra.co/dj/vssl"
+        }
+      ]
     },
     {
       "id": "ra-2563321",
@@ -1469,6 +1507,68 @@
         "Stichwort: \"Hardgroove\""
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2598227",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "slippy series CARGO & Jacky invites",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2598227",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "cargo",
+          "name": "CARGO",
+          "url": "https://ra.co/dj/cargo"
+        },
+        {
+          "key": "jacky ickx",
+          "name": "Jacky Ickx",
+          "url": "https://ra.co/dj/jackyickx",
+          "ig": "jacky__ickx"
+        },
+        {
+          "key": "dj yugo",
+          "name": "DJ Yugo",
+          "url": "https://ra.co/dj/djyugo",
+          "ig": "djyugoo"
+        },
+        {
+          "key": "jan minnerup",
+          "name": "Jan Minnerup",
+          "url": "https://ra.co/dj/janminnerup",
+          "ig": "j_minnerup"
+        },
+        {
+          "key": "nia",
+          "name": "NIA",
+          "url": "https://ra.co/dj/nia-4"
+        },
+        {
+          "key": "nordcorreia mp3",
+          "name": "nordcorreia.mp3",
+          "url": "https://ra.co/dj/nordcorreia.mp3",
+          "ig": "nordcorreia.mp3"
+        }
+      ]
     },
     {
       "id": "ra-2594770",
@@ -1899,6 +1999,95 @@
           "name": "Vladimir Ivkovic",
           "url": "https://ra.co/dj/vladimirivkovic",
           "ig": "vladimir_ivkovic"
+        }
+      ]
+    },
+    {
+      "id": "ra-2598366",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-15",
+      "title": "Morph x Isarbass",
+      "start": "22:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2598366",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-55343",
+      "genres": [
+        "Progressive House",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "morph kollektiv",
+          "name": "Morph Kollektiv",
+          "url": "https://ra.co/dj/morphkollektiv",
+          "ig": "morph.kollektiv"
+        },
+        {
+          "key": "aufleguan",
+          "name": "aufleguan",
+          "url": "https://ra.co/dj/aufleguan"
+        },
+        {
+          "key": "midimal",
+          "name": "midimal",
+          "url": "https://ra.co/dj/midimal",
+          "ig": "midimal.official"
+        },
+        {
+          "key": "mr stampftech",
+          "name": "Mr. Stampftech",
+          "url": "https://ra.co/dj/mr.stampftech",
+          "ig": "mr.stampftech"
+        }
+      ]
+    },
+    {
+      "id": "ra-2599374",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-15",
+      "title": "ALTF4 x OPERATION",
+      "start": "23:30",
+      "end": "05:00",
+      "url": "https://ra.co/events/2599374",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-69972",
+      "genres": [
+        "Techno",
+        "Ghetto Tech"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "lea lindner",
+          "name": "Lea Lindner",
+          "url": "https://ra.co/dj/lealindner"
+        },
+        {
+          "key": "funka04",
+          "name": "FUNKA04",
+          "url": "https://ra.co/dj/funka04"
         }
       ]
     },
