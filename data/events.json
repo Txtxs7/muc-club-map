@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:52:31.890Z",
+  "generatedAt": "2026-12-03T18:09:24.360Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -16,14 +16,14 @@
       "lng": 11.554813,
       "distanceKm": 2
     },
-    "known-zenith": {
-      "id": "known-zenith",
-      "name": "Zenith / Kesselhaus / Kohlebunker",
-      "address": "Lilienthalallee 80939 Munich, Germany",
-      "url": "https://ra.co/clubs/55821",
-      "lat": 48.194183,
-      "lng": 11.608399,
-      "distanceKm": 7
+    "ra-118360": {
+      "id": "ra-118360",
+      "name": "Unter Deck",
+      "address": "Oberanger 26, 80331 München",
+      "url": "https://ra.co/clubs/118360",
+      "lat": 48.13509,
+      "lng": 11.57111,
+      "distanceKm": 0
     },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
@@ -34,6 +34,15 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
+    "known-zenith": {
+      "id": "known-zenith",
+      "name": "Zenith / Kesselhaus / Kohlebunker",
+      "address": "Lilienthalallee 80939 Munich, Germany",
+      "url": "https://ra.co/clubs/55821",
+      "lat": 48.194183,
+      "lng": 11.608399,
+      "distanceKm": 7
+    },
     "ra-271937": {
       "id": "ra-271937",
       "name": "Roody Tanzcafe Giesing",
@@ -41,6 +50,15 @@
       "url": "https://ra.co/clubs/271937",
       "lat": 48.111466,
       "lng": 11.570972,
+      "distanceKm": 3
+    },
+    "ra-55343": {
+      "id": "ra-55343",
+      "name": "Import Export",
+      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
+      "url": "https://ra.co/clubs/55343",
+      "lat": 48.159515,
+      "lng": 11.549886,
       "distanceKm": 3
     },
     "known-skateschule": {
@@ -60,6 +78,15 @@
       "lat": 48.38494,
       "lng": 10.88885,
       "distanceKm": 58
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
     },
     "ra-6828": {
       "id": "ra-6828",
@@ -115,15 +142,6 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
-    "ra-118360": {
-      "id": "ra-118360",
-      "name": "Unter Deck",
-      "address": "Oberanger 26, 80331 München",
-      "url": "https://ra.co/clubs/118360",
-      "lat": 48.13509,
-      "lng": 11.57111,
-      "distanceKm": 0
-    },
     "ra-8425": {
       "id": "ra-8425",
       "name": "Kesselhaus",
@@ -169,15 +187,6 @@
       "lng": 11.531332,
       "distanceKm": 5
     },
-    "ra-55343": {
-      "id": "ra-55343",
-      "name": "Import Export",
-      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
-      "url": "https://ra.co/clubs/55343",
-      "lat": 48.159515,
-      "lng": 11.549886,
-      "distanceKm": 3
-    },
     "ra-69972": {
       "id": "ra-69972",
       "name": "City Club",
@@ -186,15 +195,6 @@
       "lat": 48.36545,
       "lng": 10.89514,
       "distanceKm": 56
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstraße 16–18, 80335 München",
-      "url": "https://www.palaisclub.de/",
-      "lat": 48.141923,
-      "lng": 11.555377,
-      "distanceKm": 2
     },
     "known-feierwerk": {
       "id": "known-feierwerk",
@@ -212,6 +212,15 @@
       "url": "https://backstage.eu/",
       "lat": 48.14536,
       "lng": 11.52182,
+      "distanceKm": 4
+    },
+    "tio-venue-lieberscholli": {
+      "id": "tio-venue-lieberscholli",
+      "name": "Landsberger Str. 212",
+      "address": "Landsberger Straße 212, 80687 München",
+      "url": null,
+      "lat": 48.142283,
+      "lng": 11.515998,
       "distanceKm": 4
     }
   },
@@ -239,6 +248,45 @@
         "Stichwort: \"135+\""
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2600606",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-03",
+      "title": "Unter Deck w/ Jaro, Lavandonia & Vincent",
+      "start": "22:00",
+      "end": "04:00",
+      "url": "https://ra.co/events/2600606",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-118360",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "jaro",
+          "name": "Jaro",
+          "url": "https://ra.co/dj/jaro",
+          "ig": "listentojaro"
+        },
+        {
+          "key": "lavandonia",
+          "name": "Lavandonia",
+          "url": "https://ra.co/dj/lavandonia"
+        }
+      ]
     },
     {
       "id": "ra-2534100",
@@ -419,6 +467,80 @@
       "artists": []
     },
     {
+      "id": "ra-2600013",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-04",
+      "title": "tripolys + Analstahl + DJ Kollektiv Kommando Hörsturz",
+      "start": "20:00",
+      "end": "03:00",
+      "url": "https://ra.co/events/2600013",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-55343",
+      "genres": [],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Hardcore\""
+      ],
+      "artists": []
+    },
+    {
+      "id": "ra-2600657",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-04",
+      "title": "Bootlick!",
+      "start": "22:00",
+      "end": "04:00",
+      "url": "https://ra.co/events/2600657",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-118360",
+      "genres": [
+        "Electro",
+        "Ballroom"
+      ],
+      "styles": [
+        "hardtechno"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"schranz\""
+      ],
+      "artists": [
+        {
+          "key": "coco hope",
+          "name": "Coco Hope",
+          "url": "https://ra.co/dj/cocohope",
+          "ig": "djcocohoe"
+        },
+        {
+          "key": "tanjuesch",
+          "name": "tanjuesch",
+          "url": "https://ra.co/dj/tanjuesch",
+          "ig": "tanjuesch"
+        },
+        {
+          "key": "dj killing",
+          "name": "DJ KILLING",
+          "url": "https://ra.co/dj/djkilling"
+        },
+        {
+          "key": "wendy",
+          "name": "Wendy",
+          "url": "https://ra.co/dj/wendy-1"
+        }
+      ]
+    },
+    {
       "id": "ra-2564883",
       "source": "ra",
       "sources": [
@@ -461,6 +583,45 @@
           "key": "lumos",
           "name": "Lumos",
           "url": "https://ra.co/dj/lumos"
+        }
+      ]
+    },
+    {
+      "id": "ra-2600639",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-05",
+      "title": "SHARING DECKS",
+      "start": "05:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600639",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "nilofar",
+          "name": "Nilofar",
+          "url": "https://ra.co/dj/nilofar",
+          "ig": "nilofar_arthouse"
+        },
+        {
+          "key": "rad lez",
+          "name": "Rad.Lez",
+          "url": "https://ra.co/dj/rad.lez"
         }
       ]
     },
@@ -678,6 +839,39 @@
       ]
     },
     {
+      "id": "ra-2600642",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-05",
+      "title": "WHY SO SERIOUS",
+      "start": "21:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600642",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "markus homm",
+          "name": "Markus Homm",
+          "url": "https://ra.co/dj/markushomm"
+        }
+      ]
+    },
+    {
       "id": "ra-2582718",
       "source": "ra",
       "sources": [
@@ -846,6 +1040,33 @@
           "url": "https://ra.co/dj/pnkpnthr"
         }
       ]
+    },
+    {
+      "id": "ra-2600653",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-11",
+      "title": "ISARBASS",
+      "start": "21:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600653",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Unterwelt\""
+      ],
+      "artists": []
     },
     {
       "id": "ra-2520640",
@@ -1074,6 +1295,58 @@
       ]
     },
     {
+      "id": "ra-2598218",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2026-12-12",
+      "title": "Sachsentrance w/ GI.O, Kirk, MBREKK, MARYLINE K",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2598218",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "gi o",
+          "name": "GI.O",
+          "url": "https://ra.co/dj/gio",
+          "ig": "_giomusic"
+        },
+        {
+          "key": "maryline k",
+          "name": "Maryline K",
+          "url": "https://ra.co/dj/marylinek",
+          "ig": "maryline_k_"
+        },
+        {
+          "key": "mbrekk",
+          "name": "MBREKK",
+          "url": "https://ra.co/dj/mbrekk",
+          "ig": "m.brekk"
+        },
+        {
+          "key": "kirk",
+          "name": "Kirk",
+          "url": null
+        }
+      ]
+    },
+    {
       "id": "ra-2589643",
       "source": "ra",
       "sources": [
@@ -1157,58 +1430,6 @@
       ]
     },
     {
-      "id": "ra-2598218",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-12",
-      "title": "Sachsentrance w/ GI.O, Kirk, MBREKK, MARYLINE K",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2598218",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "gi o",
-          "name": "GI.O",
-          "url": "https://ra.co/dj/gio",
-          "ig": "_giomusic"
-        },
-        {
-          "key": "maryline k",
-          "name": "Maryline K",
-          "url": "https://ra.co/dj/marylinek",
-          "ig": "maryline_k_"
-        },
-        {
-          "key": "mbrekk",
-          "name": "MBREKK",
-          "url": "https://ra.co/dj/mbrekk",
-          "ig": "m.brekk"
-        },
-        {
-          "key": "kirk",
-          "name": "Kirk",
-          "url": null
-        }
-      ]
-    },
-    {
       "id": "ra-2554470",
       "source": "ra",
       "sources": [
@@ -1247,6 +1468,30 @@
           "ig": "electroamore_muc"
         }
       ]
+    },
+    {
+      "id": "ra-2600068",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-16",
+      "title": "Sound and Experiment SAE002 Release",
+      "start": "19:30",
+      "end": "23:30",
+      "url": "https://ra.co/events/2600068",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-55343",
+      "genres": [],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Industrial\""
+      ],
+      "artists": []
     },
     {
       "id": "ra-2587205",
@@ -1413,6 +1658,33 @@
           "ig": "till.antonio"
         }
       ]
+    },
+    {
+      "id": "ra-2600261",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "Realität verschwimmt- Liebe bleibt Vol. 4",
+      "start": "21:00",
+      "end": "03:30",
+      "url": "https://ra.co/events/2600261",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-55343",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
     },
     {
       "id": "ra-2591019",
@@ -1645,6 +1917,32 @@
       ]
     },
     {
+      "id": "tio-lieberscholli-LYcGKfDv",
+      "source": "ticket.io",
+      "sources": [
+        "lieberscholli.ticket.io"
+      ],
+      "date": "2026-12-25",
+      "title": "Ritual II by Rhythm is Ritual",
+      "start": "15:00",
+      "end": "05:00",
+      "url": "https://lieberscholli.ticket.io/LYcGKfDv/",
+      "igUrl": null,
+      "flyer": "https://cdn.ticket.io/companies/ysGZsUgk/events/LYcGKfDv/img/holder-1080.jpg?23b9dd3d",
+      "venueId": "tio-venue-lieberscholli",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
       "id": "ra-2592935",
       "source": "ra",
       "sources": [
@@ -1872,7 +2170,7 @@
         "Resident Advisor"
       ],
       "date": "2026-12-31",
-      "title": "Silvester Special - Studio B7 x CFU",
+      "title": "Silvester Special - 3 Floors - Studio B7 x CFU x ISARBASS",
       "start": "22:00",
       "end": "06:00",
       "url": "https://ra.co/events/2579539",
@@ -2135,6 +2433,30 @@
           "ig": "electroamore_muc"
         }
       ]
+    },
+    {
+      "id": "sm-e2157",
+      "source": "schwarzes-muenchen",
+      "sources": [
+        "Schwarzes München"
+      ],
+      "date": "2027-01-23",
+      "title": "UNTERWELT (Exil Edition) - Cyber / EBM / Electro / Industrial / Techno",
+      "start": "21:00",
+      "end": null,
+      "url": "https://schwarzes-muenchen.de/events/details/2157-unterwelt-exil-edition-cyber-ebm-electro-industrial-techno",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"UNTERWELT\""
+      ],
+      "artists": []
     },
     {
       "id": "sm-e2135",

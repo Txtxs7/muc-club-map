@@ -7691,5 +7691,172 @@
     "name": "FUNKA04",
     "updatedAt": "2026-12-02T13:52:54.627Z",
     "deezer": null
+  },
+  "jaro": {
+    "name": "Jaro",
+    "updatedAt": "2026-12-03T18:09:37.910Z",
+    "deezer": {
+      "id": 434537,
+      "link": "https://www.deezer.com/artist/434537",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/52d66281667e6ce6be2cc830f78fda64/250x250-000000-80-0-0.jpg",
+      "fans": 163,
+      "top": [
+        {
+          "title": "Per Sempre Mai",
+          "album": "Per Sempre Mai",
+          "link": "https://www.deezer.com/track/2299379305",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/8/f/0/d8ffb52b0e395707f572ef6c8c89faa7.mp3?hdnea=exp=1796322278~acl=/api/1/1/d/8/f/0/d8ffb52b0e395707f572ef6c8c89faa7.mp3*~data=user_id=0,application_id=42~hmac=5887957e6d394ee743d8d5362dd466a6094a94512727d05d2dc9b04a418eb21b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4b920f9417ae394cc6f5c59863dee2ab/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "5K",
+          "album": "5K",
+          "link": "https://www.deezer.com/track/4073000401",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/9/8/0/498886624640479802f04b2f8b8284dd.mp3?hdnea=exp=1796322278~acl=/api/1/1/4/9/8/0/498886624640479802f04b2f8b8284dd.mp3*~data=user_id=0,application_id=42~hmac=25e825717a1846129f09bc0de10f23e97367eab2840bc27cab03418a4c5a7eeb",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/e4b14828746e6724812fb3c6fc1902d1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "KARMA",
+          "album": "KARMA",
+          "link": "https://www.deezer.com/track/2178389567",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/5/0/ac55b91724f36cc232e76b491a5c2724.mp3?hdnea=exp=1796322278~acl=/api/1/1/a/c/5/0/ac55b91724f36cc232e76b491a5c2724.mp3*~data=user_id=0,application_id=42~hmac=dd712ed1f9355f0fb4a85b73bb21aa1bd51e33ee19c0f49c7c98c285aa609462",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/3452064f5f7abef0d4ce0bce139b215c/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Iconica",
+          "album": "Iconica",
+          "link": "https://www.deezer.com/track/3423608231",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/e/3/0/8e353607ae5f9e61d49a722137eaf3a8.mp3?hdnea=exp=1796322278~acl=/api/1/1/8/e/3/0/8e353607ae5f9e61d49a722137eaf3a8.mp3*~data=user_id=0,application_id=42~hmac=7afc7fc2b8dfa0fbc6476328353a77b33e418d42f5c4ab9019420ff9f75c6114",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/9824a76e0a04b512d18cdcb6e27bfe3a/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "TUTTA ROSA",
+          "album": "TUTTA ROSA",
+          "link": "https://www.deezer.com/track/2814766862",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/7/0/267f533e862ec663ec31ac01e34928f2.mp3?hdnea=exp=1796322278~acl=/api/1/1/2/6/7/0/267f533e862ec663ec31ac01e34928f2.mp3*~data=user_id=0,application_id=42~hmac=9e4046a1b4fcfde3ec111ed83b1ff53af809700cb5cbe5703977797adf90c3b9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/ff88c752ec7bee5e17e6fb24e32bff8d/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "lavandonia": {
+    "name": "Lavandonia",
+    "updatedAt": "2026-12-03T18:09:38.793Z",
+    "deezer": null
+  },
+  "coco hope": {
+    "name": "Coco Hope",
+    "updatedAt": "2026-12-03T18:09:39.235Z",
+    "deezer": null
+  },
+  "dj killing": {
+    "name": "DJ KILLING",
+    "updatedAt": "2026-12-03T18:09:39.722Z",
+    "deezer": null
+  },
+  "wendy": {
+    "name": "Wendy",
+    "updatedAt": "2026-12-03T18:09:40.166Z",
+    "deezer": {
+      "id": 15068639,
+      "link": "https://www.deezer.com/artist/15068639",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/9304f637191006c74dfa74a0778291ec/250x250-000000-80-0-0.jpg",
+      "fans": 9136,
+      "top": [
+        {
+          "title": "Heart on the Window (with WENDY)",
+          "album": "Happy",
+          "link": "https://www.deezer.com/track/3089171081",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/3/0/2235f718f6a17cee14ea15646e50e92b.mp3?hdnea=exp=1796322280~acl=/api/1/1/2/2/3/0/2235f718f6a17cee14ea15646e50e92b.mp3*~data=user_id=0,application_id=42~hmac=d3710923a7f92f3a677b5bbbdd6f7998406e6692ddf0e3f4f7fa19f1a68a26f0",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c7a02f827161023a358d9f64955e9eba/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Special Dust",
+          "album": "Gleam Hour",
+          "link": "https://www.deezer.com/track/4419182931",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/2/1/0/22136f4efcba2e4bda0d314c0a788897.mp3?hdnea=exp=1796322280~acl=/api/1/1/2/2/1/0/22136f4efcba2e4bda0d314c0a788897.mp3*~data=user_id=0,application_id=42~hmac=945c11b44766eb285a8ad5ddea3a57b500753fb3c5bdb4ae1d86aef4dca25223",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/136a06b400f970daff93dae02379fac5/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "WORST",
+          "album": "Gleam Hour",
+          "link": "https://www.deezer.com/track/4419182961",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/2/7/0/a275106d2e7445da3b1bd7493ac7046a.mp3?hdnea=exp=1796322280~acl=/api/1/1/a/2/7/0/a275106d2e7445da3b1bd7493ac7046a.mp3*~data=user_id=0,application_id=42~hmac=637a6d6ef9bbc47a5ddf3e399188fbcdccd5a782d374aaf12fe155433f3aecb0",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/136a06b400f970daff93dae02379fac5/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Golden Hour",
+          "album": "Gleam Hour",
+          "link": "https://www.deezer.com/track/4419182981",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/8/a/0/88ab0ea29ceaa52f3984684e919d893d.mp3?hdnea=exp=1796322280~acl=/api/1/1/8/8/a/0/88ab0ea29ceaa52f3984684e919d893d.mp3*~data=user_id=0,application_id=42~hmac=11aa82ddd0a9513d55cc1b4ea2da4f240db769f3a68af618eff201001b679388",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/136a06b400f970daff93dae02379fac5/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Shadows",
+          "album": "Gleam Hour",
+          "link": "https://www.deezer.com/track/4419182971",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/1/0/be194b40857c3ca0274786fe1b8bf706.mp3?hdnea=exp=1796322280~acl=/api/1/1/b/e/1/0/be194b40857c3ca0274786fe1b8bf706.mp3*~data=user_id=0,application_id=42~hmac=bd52fc1ccd2ebc9018e085295e879cfe11a2cdf96b747e320bd637d11de1c4ad",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/136a06b400f970daff93dae02379fac5/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "nilofar": {
+    "name": "Nilofar",
+    "updatedAt": "2026-12-03T18:09:40.814Z",
+    "deezer": {
+      "id": 10453347,
+      "link": "https://www.deezer.com/artist/10453347",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "markus homm": {
+    "name": "Markus Homm",
+    "updatedAt": "2026-12-03T18:09:41.433Z",
+    "deezer": {
+      "id": 1219838,
+      "link": "https://www.deezer.com/artist/1219838",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/8161cf8f7e2b4814f0816efa11f271b7/250x250-000000-80-0-0.jpg",
+      "fans": 2378,
+      "top": [
+        {
+          "title": "I Got All This Love for You",
+          "album": "It´s Safe to Say",
+          "link": "https://www.deezer.com/track/4278279282",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/1/0/851d0f571cf9fa855a9b99cbc086eb29.mp3?hdnea=exp=1796322281~acl=/api/1/1/8/5/1/0/851d0f571cf9fa855a9b99cbc086eb29.mp3*~data=user_id=0,application_id=42~hmac=8298f8b866c4d10c0a92d7faca4b15f910d7ffb952e5844faf8227b388de47a4",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/783d3bbf2e61c5e829ae39177972240f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "No Train To Akasaka",
+          "album": "No Train To Akasaka",
+          "link": "https://www.deezer.com/track/3811784302",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/0/0/62021e73d8ed5f81f8960a7a90478295.mp3?hdnea=exp=1796322281~acl=/api/1/1/6/2/0/0/62021e73d8ed5f81f8960a7a90478295.mp3*~data=user_id=0,application_id=42~hmac=30d4be16b4a06428c71c288695a1e3a200897d6890aa99a44a3d47b023a13352",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/24841f484918708308f09715fa2897a1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Calypso (Original Mix)",
+          "album": "Calypso",
+          "link": "https://www.deezer.com/track/501818662",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/7/0/e77c91cb52143f02e4ee2e0037e99839.mp3?hdnea=exp=1796322281~acl=/api/1/1/e/7/7/0/e77c91cb52143f02e4ee2e0037e99839.mp3*~data=user_id=0,application_id=42~hmac=dc744b94aed677d21ab052bf7339ad355412da999db1a679090b675b9bfbe565",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0e4edbf8fb590d8e302ed07f178b6821/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Homesick",
+          "album": "After Dark",
+          "link": "https://www.deezer.com/track/1934103037",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/9/0/d0930fe3cbcaaa744309af7277788a36.mp3?hdnea=exp=1796322281~acl=/api/1/1/d/0/9/0/d0930fe3cbcaaa744309af7277788a36.mp3*~data=user_id=0,application_id=42~hmac=40eb95dfe731332e4427f486efcad80ac596174e9e6d2781d25657261b6da7f7",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c6dbbd6b0d11e0a6f18a1b199c6a29e9/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "House Music",
+          "album": "House Music",
+          "link": "https://www.deezer.com/track/1042018422",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/d/0/38d7196a09e48adbe091ae68fed70501.mp3?hdnea=exp=1796322281~acl=/api/1/1/3/8/d/0/38d7196a09e48adbe091ae68fed70501.mp3*~data=user_id=0,application_id=42~hmac=e918b0f659a0c344d14515e442bbafc8e7d2f587bbcc6cf8788e1a77484d2a7b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/3793d2d263aab33533e30b47268c917b/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }
