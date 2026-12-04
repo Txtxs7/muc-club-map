@@ -7858,5 +7858,55 @@
         }
       ]
     }
+  },
+  "jaime enaar": {
+    "name": "jaime enaar",
+    "updatedAt": "2026-12-04T13:53:22.372Z",
+    "deezer": null
+  },
+  "buuo": {
+    "name": "buuo",
+    "updatedAt": "2026-12-04T13:53:22.999Z",
+    "deezer": null
+  },
+  "alles andere": {
+    "name": "Alles Andere",
+    "updatedAt": "2026-12-04T13:53:23.701Z",
+    "deezer": null
+  },
+  "marc antero": {
+    "name": "Marc Antero",
+    "updatedAt": "2026-12-04T13:53:24.230Z",
+    "deezer": null
+  },
+  "basti rauch": {
+    "name": "Basti Rauch",
+    "updatedAt": "2026-12-04T13:53:24.790Z",
+    "deezer": {
+      "id": 338575581,
+      "link": "https://www.deezer.com/artist/338575581",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/5b1259d96fd4bea5428bdf18e58a1ad0/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "karim": {
+    "name": "Karim",
+    "updatedAt": "2026-12-04T13:53:25.607Z",
+    "deezer": {
+      "id": 125996,
+      "link": "https://www.deezer.com/artist/125996",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/e23066163f21176a822b54001ee648a2/250x250-000000-80-0-0.jpg",
+      "fans": 817,
+      "top": [
+        {
+          "title": "Echo",
+          "album": "Echo",
+          "link": "https://www.deezer.com/track/2865187302",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/7/0/0/9706fc2e11fe42b6ad8dfd190f8553c2.mp3?hdnea=exp=1796393306~acl=/api/1/1/9/7/0/0/9706fc2e11fe42b6ad8dfd190f8553c2.mp3*~data=user_id=0,application_id=42~hmac=7f16a7b227625ef3f1e4f7043915fe3acd19595663e3161b79587492ae2924bd",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/359d4e95b26dcc17a24c8009fb2f6de3/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }

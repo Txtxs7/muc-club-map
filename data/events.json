@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:09:24.360Z",
+  "generatedAt": "2026-12-04T13:53:07.889Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,24 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-bahnwaerter-thiel": {
-      "id": "known-bahnwaerter-thiel",
-      "name": "Bahnwärter Thiel",
-      "address": "Tumblingerstraße 29, 80333 München",
-      "url": "https://ra.co/clubs/112682",
-      "lat": 48.123198,
-      "lng": 11.554813,
-      "distanceKm": 2
-    },
-    "ra-118360": {
-      "id": "ra-118360",
-      "name": "Unter Deck",
-      "address": "Oberanger 26, 80331 München",
-      "url": "https://ra.co/clubs/118360",
-      "lat": 48.13509,
-      "lng": 11.57111,
-      "distanceKm": 0
-    },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
       "name": "Rote Sonne",
@@ -61,6 +43,15 @@
       "lng": 11.549886,
       "distanceKm": 3
     },
+    "ra-118360": {
+      "id": "ra-118360",
+      "name": "Unter Deck",
+      "address": "Oberanger 26, 80331 München",
+      "url": "https://ra.co/clubs/118360",
+      "lat": 48.13509,
+      "lng": 11.57111,
+      "distanceKm": 0
+    },
     "known-skateschule": {
       "id": "known-skateschule",
       "name": "Skateschule / Skatehalle München",
@@ -87,6 +78,15 @@
       "lat": 48.141923,
       "lng": 11.558182,
       "distanceKm": 1
+    },
+    "known-bahnwaerter-thiel": {
+      "id": "known-bahnwaerter-thiel",
+      "name": "Bahnwärter Thiel",
+      "address": "Tumblingerstraße 29, 80333 München",
+      "url": "https://ra.co/clubs/112682",
+      "lat": 48.123198,
+      "lng": 11.554813,
+      "distanceKm": 2
     },
     "ra-6828": {
       "id": "ra-6828",
@@ -132,6 +132,15 @@
       "lat": 48.467506,
       "lng": 11.937939,
       "distanceKm": 45
+    },
+    "ra-269143": {
+      "id": "ra-269143",
+      "name": "Kade",
+      "address": "Grasmeierstraße 23, München, 80805, Germany",
+      "url": "https://ra.co/clubs/269143",
+      "lat": 48.181834,
+      "lng": 11.611488,
+      "distanceKm": 6
     },
     "ra-140061": {
       "id": "ra-140061",
@@ -225,69 +234,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2576928",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-03",
-      "title": "135+ mit Uhrwerk der Nacht & Vortex Underground",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2576928",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-bahnwaerter-thiel",
-      "genres": [],
-      "styles": [
-        "uptempo"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"135+\""
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2600606",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-03",
-      "title": "Unter Deck w/ Jaro, Lavandonia & Vincent",
-      "start": "22:00",
-      "end": "04:00",
-      "url": "https://ra.co/events/2600606",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-118360",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "jaro",
-          "name": "Jaro",
-          "url": "https://ra.co/dj/jaro",
-          "ig": "listentojaro"
-        },
-        {
-          "key": "lavandonia",
-          "name": "Lavandonia",
-          "url": "https://ra.co/dj/lavandonia"
-        }
-      ]
-    },
     {
       "id": "ra-2534100",
       "source": "ra",
@@ -1108,6 +1054,60 @@
       ]
     },
     {
+      "id": "ra-2601043",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-12",
+      "title": "Casual Tunes X Synaptica",
+      "start": "14:00",
+      "end": "12:00",
+      "url": "https://ra.co/events/2601043",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-269143",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "goiaba",
+          "name": "Goiaba",
+          "url": "https://ra.co/dj/goiaba"
+        },
+        {
+          "key": "gaaston",
+          "name": "Gaaston",
+          "url": "https://ra.co/dj/gaaston",
+          "ig": "gaaston.casualtunes"
+        },
+        {
+          "key": "jaime enaar",
+          "name": "jaime enaar",
+          "url": "https://ra.co/dj/jaimeenaar"
+        },
+        {
+          "key": "buuo",
+          "name": "buuo",
+          "url": "https://ra.co/dj/buuo"
+        },
+        {
+          "key": "alles andere",
+          "name": "Alles Andere",
+          "url": "https://ra.co/dj/allesandere"
+        }
+      ]
+    },
+    {
       "id": "ra-2374690",
       "source": "ra",
       "sources": [
@@ -1211,6 +1211,32 @@
           "ig": "julya_karma"
         }
       ]
+    },
+    {
+      "id": "ra-2600971",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-12",
+      "title": "HEX:A",
+      "start": "21:00",
+      "end": "03:00",
+      "url": "https://ra.co/events/2600971",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "New Wave"
+      ],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Dark Techno\""
+      ],
+      "artists": []
     },
     {
       "id": "ra-2585176",
@@ -1430,6 +1456,51 @@
       ]
     },
     {
+      "id": "ra-2600922",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-13",
+      "title": "DON'T TELL MOM",
+      "start": "03:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600922",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "gizmo",
+          "name": "Gizmo",
+          "url": "https://ra.co/dj/gizmo",
+          "ig": "gizmoandmac"
+        },
+        {
+          "key": "lazykid",
+          "name": "Lazykid",
+          "url": "https://ra.co/dj/lazykid",
+          "ig": "lazykid.music"
+        },
+        {
+          "key": "shabiki",
+          "name": "Shabiki",
+          "url": "https://ra.co/dj/shabiki"
+        }
+      ]
+    },
+    {
       "id": "ra-2554470",
       "source": "ra",
       "sources": [
@@ -1526,25 +1597,30 @@
       ]
     },
     {
-      "id": "sm-e2138",
-      "source": "schwarzes-muenchen",
+      "id": "ra-2600989",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Schwarzes München"
       ],
       "date": "2026-12-18",
       "title": "SYNTH INVASION - From Depeche Mode to VNV Nation",
       "start": "21:00",
-      "end": null,
-      "url": "https://schwarzes-muenchen.de/events/details/2138-synth-invasion-from-depeche-mode-to-vnv-nation",
+      "end": "03:00",
+      "url": "https://ra.co/events/2600989",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-palais",
-      "genres": [],
+      "genres": [
+        "Industrial",
+        "New Wave"
+      ],
       "styles": [
         "industrial"
       ],
       "confidence": "high",
       "reasons": [
+        "Genre: Industrial",
         "Stichwort: \"VNV Nation\"",
         "Act: VNV Nation"
       ],
@@ -1596,6 +1672,40 @@
           "key": "vssl",
           "name": "VSSL",
           "url": "https://ra.co/dj/vssl"
+        }
+      ]
+    },
+    {
+      "id": "ra-2600924",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "THIS IS TECHNOPUNK #03 MORNING GLITCH",
+      "start": "01:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600924",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "synta",
+          "name": "SYNTA",
+          "url": "https://ra.co/dj/synta",
+          "ig": "syntasizer"
         }
       ]
     },
@@ -1843,6 +1953,80 @@
       ]
     },
     {
+      "id": "ra-2600935",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-20",
+      "title": "BAVARIABEATS CLUB NIGHT",
+      "start": "03:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600935",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"146 BPM\""
+      ],
+      "artists": [
+        {
+          "key": "marc antero",
+          "name": "Marc Antero",
+          "url": "https://ra.co/dj/marcantero",
+          "ig": "marc_antero"
+        }
+      ]
+    },
+    {
+      "id": "ra-2600941",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-24",
+      "title": "WEIHNACHTSFEIER",
+      "start": "23:59",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600941",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "basti rauch",
+          "name": "Basti Rauch",
+          "url": "https://ra.co/dj/bastirauch",
+          "ig": "bastirauch_music"
+        },
+        {
+          "key": "george bleicher",
+          "name": "George Bleicher",
+          "url": "https://ra.co/dj/georgebleicher",
+          "ig": "georgebleicher"
+        }
+      ]
+    },
+    {
       "id": "ra-2594770",
       "source": "ra",
       "sources": [
@@ -1941,6 +2125,39 @@
         "Genre: Techno"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2600943",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-25",
+      "title": "CALIFORNIA DREAMING X PERMANENT TON",
+      "start": "23:59",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600943",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "karim",
+          "name": "Karim",
+          "url": "https://ra.co/dj/karim"
+        }
+      ]
     },
     {
       "id": "ra-2592935",
@@ -2433,6 +2650,33 @@
           "ig": "electroamore_muc"
         }
       ]
+    },
+    {
+      "id": "ra-2601037",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-23",
+      "title": "SECCO DAY CLUB – (NOT SO?) DRY JANUARY SPECIAL powered by daenz",
+      "start": "12:00",
+      "end": "23:00",
+      "url": "https://ra.co/events/2601037",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-lieberscholli",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
     },
     {
       "id": "sm-e2157",
