@@ -7908,5 +7908,202 @@
         }
       ]
     }
+  },
+  "qzb": {
+    "name": "QZB",
+    "updatedAt": "2026-12-04T23:16:01.614Z",
+    "deezer": {
+      "id": 12628145,
+      "link": "https://www.deezer.com/artist/12628145",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/798c3126665fdeed98bda16f0a9024b1/250x250-000000-80-0-0.jpg",
+      "fans": 1282,
+      "top": [
+        {
+          "title": "Kintsugi (Satl Remix)",
+          "album": "Kintsugi (Satl Remix)",
+          "link": "https://www.deezer.com/track/3225589531",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/9/0/469f1ccc336dd6dcc47ad9dc31e017ba.mp3?hdnea=exp=1796427062~acl=/api/1/1/4/6/9/0/469f1ccc336dd6dcc47ad9dc31e017ba.mp3*~data=user_id=0,application_id=42~hmac=fff4e677af20c0f690aa6ed6a39c9743f9f9ddadb32bcf2ddcc555ee967ad8b2",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/ab23aad25bee5074f86634dde9985766/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Colder At The Peak",
+          "album": "Dreams To Dust",
+          "link": "https://www.deezer.com/track/4216307312",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/6/8/0/568062f1761ffe0851c72a8a641d0097.mp3?hdnea=exp=1796427062~acl=/api/1/1/5/6/8/0/568062f1761ffe0851c72a8a641d0097.mp3*~data=user_id=0,application_id=42~hmac=892348a4a1772b4be778228f874e8ea0a3bfaa94bcc058fb91178380e292afb8",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1a5f05b4f84c264e556248cc0a2dec64/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Heptine (Vorso Remix)",
+          "album": "QZB x Vorso",
+          "link": "https://www.deezer.com/track/3225619131",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/9/5/0/99562c6c6fe583b17773daf9457ce82a.mp3?hdnea=exp=1796427062~acl=/api/1/1/9/9/5/0/99562c6c6fe583b17773daf9457ce82a.mp3*~data=user_id=0,application_id=42~hmac=d930c5dbb1969774256fd2dbf48ba5f825fb357612620ec3bfc5f5ad986089c0",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c996f475bc73ffc71afb1c414ff299b6/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Diamonds",
+          "album": "Diamonds",
+          "link": "https://www.deezer.com/track/4233527812",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/6/0/096d85fc14ddadf17c2d1703379a933a.mp3?hdnea=exp=1796427062~acl=/api/1/1/0/9/6/0/096d85fc14ddadf17c2d1703379a933a.mp3*~data=user_id=0,application_id=42~hmac=2f064cb022d57a72a7eac289d12a938a2c5c09366c8ebdd3d89d0c0f2d47eb4c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2abfd2fe117c8875bb136f4d01205e51/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Thirteen",
+          "album": "The Art of Change",
+          "link": "https://www.deezer.com/track/3225619361",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/1/0/1a1e008bb6f349a714b24db0eff2ba5a.mp3?hdnea=exp=1796427062~acl=/api/1/1/1/a/1/0/1a1e008bb6f349a714b24db0eff2ba5a.mp3*~data=user_id=0,application_id=42~hmac=d6c416e4ff9c4abda3f93965c721a5d4e7e18301427ffc42a98821530cf3cd26",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/391d8c67dcf13b9697e8abab39424d03/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "gest": {
+    "name": "GEST",
+    "updatedAt": "2026-12-04T23:16:02.630Z",
+    "deezer": {
+      "id": 144621622,
+      "link": "https://www.deezer.com/artist/144621622",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/28b6008131c13d09d235b8117a98bf7a/250x250-000000-80-0-0.jpg",
+      "fans": 170,
+      "top": [
+        {
+          "title": "Escalate",
+          "album": "Escalate",
+          "link": "https://www.deezer.com/track/2673847312",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/d/d/0/6dd296516c95eef8ed8ab25297b539f0.mp3?hdnea=exp=1796427063~acl=/api/1/1/6/d/d/0/6dd296516c95eef8ed8ab25297b539f0.mp3*~data=user_id=0,application_id=42~hmac=65b5c4e21548be60a79a16de34c0c0bd439f6c8921efc0301827bc463c66ef03",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1e9e19ad83fc787e2732b263b72240b5/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Deja Vu",
+          "album": "Futurism - EP",
+          "link": "https://www.deezer.com/track/1439381802",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/d/4/0/4d423a1ed58d0910c7dd93c29f26d5ba.mp3?hdnea=exp=1796427063~acl=/api/1/1/4/d/4/0/4d423a1ed58d0910c7dd93c29f26d5ba.mp3*~data=user_id=0,application_id=42~hmac=ec5ea47557004185bd7c9f0d623beeeb53dfc09af654c0d5d47ac160a3408b37",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/15c8396eddbc8ffbf6e40933ef38b47f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Futurism",
+          "album": "Futurism",
+          "link": "https://www.deezer.com/track/1407257072",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/1/0/611b2c0eb87bad3027bfa6bee8e90275.mp3?hdnea=exp=1796427063~acl=/api/1/1/6/1/1/0/611b2c0eb87bad3027bfa6bee8e90275.mp3*~data=user_id=0,application_id=42~hmac=72ee158168c8d6ec3a0cfbc45e1a8486b88ace34954b361a08e1fdad1493308a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/8e6e1f0f4e5e06e64478f24c20eb6fc3/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Scolopendra",
+          "album": "Scolopendra",
+          "link": "https://www.deezer.com/track/2295950265",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/9/0/529cef8431589701e44ea2c0aba47f82.mp3?hdnea=exp=1796427063~acl=/api/1/1/5/2/9/0/529cef8431589701e44ea2c0aba47f82.mp3*~data=user_id=0,application_id=42~hmac=0a6677c2b2e2d2035b7f296f9becdf6932eac7c8bf294839b4234e6219b4e359",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2556ca321ee57023be8bd4a68f3b7b4e/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Lifter",
+          "album": "Superstructure - EP",
+          "link": "https://www.deezer.com/track/2711166032",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/8/0/c2878e0a5e1a21d87716503b0419ca5d.mp3?hdnea=exp=1796427063~acl=/api/1/1/c/2/8/0/c2878e0a5e1a21d87716503b0419ca5d.mp3*~data=user_id=0,application_id=42~hmac=7e0612abed6a5b9b807384b8a48252f789f3b1986b3d8dccc0c4f3a54eb940e8",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1de57039f8be60e49585a11b1a12ec1b/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "mc resc": {
+    "name": "MC RESC",
+    "updatedAt": "2026-12-04T23:16:03.362Z",
+    "deezer": {
+      "id": 9356914,
+      "link": "https://www.deezer.com/artist/9356914",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 7,
+      "top": []
+    }
+  },
+  "casco": {
+    "name": "CASCO",
+    "updatedAt": "2026-12-04T23:16:04.046Z",
+    "deezer": {
+      "id": 112164,
+      "link": "https://www.deezer.com/artist/112164",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/10a4b6317753492146231a03624cd3f2/250x250-000000-80-0-0.jpg",
+      "fans": 320,
+      "top": [
+        {
+          "title": "Cybernetic Love (Vocal)",
+          "album": "Cybernetic Love",
+          "link": "https://www.deezer.com/track/758895912",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/d/b/0/1dbfe16e9c7e9503834bc47c81105305.mp3?hdnea=exp=1796427064~acl=/api/1/1/1/d/b/0/1dbfe16e9c7e9503834bc47c81105305.mp3*~data=user_id=0,application_id=42~hmac=98c93f9b0801a500ef2e06acf73a265c480052ccff64fc3352bd69167dfda164",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/10a4b6317753492146231a03624cd3f2/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "cyklos": {
+    "name": "CYKLOS",
+    "updatedAt": "2026-12-04T23:16:04.960Z",
+    "deezer": {
+      "id": 9001492,
+      "link": "https://www.deezer.com/artist/9001492",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 43,
+      "top": []
+    }
+  },
+  "millen": {
+    "name": "MILLEN",
+    "updatedAt": "2026-12-04T23:16:05.856Z",
+    "deezer": null
+  },
+  "kareem el morr": {
+    "name": "Kareem El Morr",
+    "updatedAt": "2026-12-04T23:16:06.377Z",
+    "deezer": {
+      "id": 50138862,
+      "link": "https://www.deezer.com/artist/50138862",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d510b43fa819abfad23909008b9ee3a0/250x250-000000-80-0-0.jpg",
+      "fans": 27,
+      "top": []
+    }
+  },
+  "n3dd1z": {
+    "name": "N3DD1Z",
+    "updatedAt": "2026-12-04T23:16:07.053Z",
+    "deezer": null
+  },
+  "karina schneider b2b reduks": {
+    "name": "Karina Schneider b2b Reduks",
+    "updatedAt": "2026-12-04T23:16:07.517Z",
+    "deezer": null
+  },
+  "cargo b2b jacky ickx": {
+    "name": "CARGO b2b Jacky Ickx",
+    "updatedAt": "2026-12-04T23:16:08.075Z",
+    "deezer": null
+  },
+  "dj yugo b2b jan minnerup": {
+    "name": "DJ Yugo b2b Jan minnerup",
+    "updatedAt": "2026-12-04T23:16:08.561Z",
+    "deezer": null
+  },
+  "callherdog": {
+    "name": "CALLHERDOG",
+    "updatedAt": "2026-12-04T23:16:09.091Z",
+    "deezer": null
+  },
+  "colectivo racha": {
+    "name": "Colectivo Racha",
+    "updatedAt": "2026-12-04T23:16:09.636Z",
+    "deezer": null
+  },
+  "erhyc b2b dj handbag": {
+    "name": "Erhyc b2b DJ handbag",
+    "updatedAt": "2026-12-04T23:16:10.152Z",
+    "deezer": null
+  },
+  "meg10": {
+    "name": "Meg10",
+    "updatedAt": "2026-12-04T23:16:10.639Z",
+    "deezer": {
+      "id": 287252551,
+      "link": "https://www.deezer.com/artist/287252551",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
+    }
   }
 }
