@@ -189,12 +189,12 @@
   },
   "die tektonische plattenverschiebung": {
     "name": "Die Tektonische Plattenverschiebung",
-    "updatedAt": "2026-11-06T20:33:25.303Z",
+    "updatedAt": "2026-12-06T22:47:55.107Z",
     "deezer": null
   },
   "dj fm dj freund": {
     "name": "DJ FM & DJ FREUND",
-    "updatedAt": "2026-11-06T20:33:25.706Z",
+    "updatedAt": "2026-12-06T22:47:55.634Z",
     "deezer": null
   },
   "sandra gold": {
@@ -331,11 +331,11 @@
   },
   "george bleicher": {
     "name": "George Bleicher",
-    "updatedAt": "2026-11-06T20:33:29.751Z",
+    "updatedAt": "2026-12-06T22:48:00.983Z",
     "deezer": {
       "id": 15300609,
       "link": "https://www.deezer.com/artist/15300609",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/347bd898e4c0988d97f027b51dec20b3/250x250-000000-80-0-0.jpg",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
       "fans": 4,
       "top": []
     }
@@ -389,13 +389,19 @@
   },
   "fej tal": {
     "name": "Fej:tal",
-    "updatedAt": "2026-11-06T20:33:30.792Z",
+    "updatedAt": "2026-12-06T22:48:06.956Z",
     "deezer": null
   },
   "izzya": {
     "name": "IZZYA",
-    "updatedAt": "2026-11-06T20:33:31.259Z",
-    "deezer": null
+    "updatedAt": "2026-12-06T22:48:01.857Z",
+    "deezer": {
+      "id": 158870202,
+      "link": "https://www.deezer.com/artist/158870202",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/85f097e4287fa2b2362f1c914d36ada5/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
   },
   "kinzua": {
     "name": "Kinzua",
@@ -519,21 +525,13 @@
   },
   "euphrat": {
     "name": "Euphrat",
-    "updatedAt": "2026-11-06T20:33:33.532Z",
+    "updatedAt": "2026-12-06T22:47:52.871Z",
     "deezer": {
       "id": 340771541,
       "link": "https://www.deezer.com/artist/340771541",
       "picture": "https://cdn-images.dzcdn.net/images/artist/385db5de7b5c1773a873e2d0f3b24d66/250x250-000000-80-0-0.jpg",
-      "fans": 16,
-      "top": [
-        {
-          "title": "Jiyan",
-          "album": "BCCOVA16 | Curated by ÜBERKIKZ",
-          "link": "https://www.deezer.com/track/3637601892",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/e/0/0bea249f8f93a554ea1e5e47bb37a738.mp3?hdnea=exp=1793998113~acl=/api/1/1/0/b/e/0/0bea249f8f93a554ea1e5e47bb37a738.mp3*~data=user_id=0,application_id=42~hmac=a492487c3b077a81c49020e24760e3239d7ef450d0cefadf19438cf96c0fa86e",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/3716bc4c0cf65ee121635dff3bc1b0e1/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "fans": 18,
+      "top": []
     }
   },
   "nathalie seres": {
@@ -696,7 +694,7 @@
   },
   "cotti larje": {
     "name": "Cottí Larje",
-    "updatedAt": "2026-11-06T20:33:39.328Z",
+    "updatedAt": "2026-12-06T22:48:04.680Z",
     "deezer": null
   },
   "dj sonnenbrand": {
@@ -858,7 +856,7 @@
   },
   "alessia cattani": {
     "name": "Alessia Cattani",
-    "updatedAt": "2026-11-06T20:33:42.429Z",
+    "updatedAt": "2026-12-06T22:48:04.193Z",
     "deezer": null
   },
   "dj cringey": {
@@ -987,18 +985,24 @@
   },
   "shishmish": {
     "name": "Shishmish",
-    "updatedAt": "2026-11-06T20:33:44.990Z",
+    "updatedAt": "2026-12-06T22:48:05.165Z",
     "deezer": null
   },
   "sashty": {
     "name": "SASHTY",
-    "updatedAt": "2026-11-06T20:33:45.402Z",
+    "updatedAt": "2026-12-06T22:48:05.633Z",
     "deezer": null
   },
   "marcel dusk": {
     "name": "Marcel Dusk",
-    "updatedAt": "2026-11-06T20:33:45.820Z",
-    "deezer": null
+    "updatedAt": "2026-12-06T22:48:06.146Z",
+    "deezer": {
+      "id": 360922552,
+      "link": "https://www.deezer.com/artist/360922552",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/a7b8440100d15b16c4592f8e220ad0e9/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
   },
   "dykstra": {
     "name": "Dykstra",
@@ -1421,26 +1425,18 @@
   },
   "goiaba": {
     "name": "Goiaba",
-    "updatedAt": "2026-11-06T20:33:52.517Z",
+    "updatedAt": "2026-12-06T22:47:51.099Z",
     "deezer": {
       "id": 5292848,
       "link": "https://www.deezer.com/artist/5292848",
       "picture": "https://cdn-images.dzcdn.net/images/artist/eb448c0a0628b7708ebace543bea0232/250x250-000000-80-0-0.jpg",
-      "fans": 344,
-      "top": [
-        {
-          "title": "Xote Interrompido",
-          "album": "Tranquilo",
-          "link": "https://www.deezer.com/track/2669329382",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/c/b/0/4cbfd7b4fbaa3c3e59bc209040cda189.mp3?hdnea=exp=1793998132~acl=/api/1/1/4/c/b/0/4cbfd7b4fbaa3c3e59bc209040cda189.mp3*~data=user_id=0,application_id=42~hmac=7dfc458242cf6c8ea8dab5d48dcc38de6cd944ed584502c40ed287d4ac2609ca",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4d2854adf21ad697953939c7a942b14d/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "fans": 441,
+      "top": []
     }
   },
   "dj yugo": {
     "name": "DJ Yugo",
-    "updatedAt": "2026-11-06T20:33:53.079Z",
+    "updatedAt": "2026-12-06T22:48:00.196Z",
     "deezer": {
       "id": 167897407,
       "link": "https://www.deezer.com/artist/167897407",
@@ -1618,40 +1614,18 @@
   },
   "melchiorr": {
     "name": "Melchiorr",
-    "updatedAt": "2026-11-06T20:33:58.934Z",
+    "updatedAt": "2026-12-06T22:48:02.644Z",
     "deezer": null
   },
   "nepomuk": {
     "name": "Nepōmuk",
-    "updatedAt": "2026-11-06T20:33:59.370Z",
+    "updatedAt": "2026-12-06T22:48:03.202Z",
     "deezer": {
       "id": 14059571,
       "link": "https://www.deezer.com/artist/14059571",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/644f40f42f02cf62a38e5474cd4531e6/250x250-000000-80-0-0.jpg",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/2dc96f71a1956cce8b65efdae46bf699/250x250-000000-80-0-0.jpg",
       "fans": 44,
-      "top": [
-        {
-          "title": "Kopfsache",
-          "album": "Kopfchaos",
-          "link": "https://www.deezer.com/track/2668352212",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/a/0/46a0084eb96b568468097e905dd2ea70.mp3?hdnea=exp=1793998140~acl=/api/1/1/4/6/a/0/46a0084eb96b568468097e905dd2ea70.mp3*~data=user_id=0,application_id=42~hmac=31518de81836646d24cc7726befd0f2dfdae9be566ea147c7bba480065193760",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/e376eef1fbbd22a4428fc349fe60ba9e/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Petrichor (aber Nase verstopft)",
-          "album": "E6A414",
-          "link": "https://www.deezer.com/track/3400264191",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/6/0/3f699a589688f6acf64b703809f63c5a.mp3?hdnea=exp=1793998140~acl=/api/1/1/3/f/6/0/3f699a589688f6acf64b703809f63c5a.mp3*~data=user_id=0,application_id=42~hmac=4e53f40cdbd657471edc6e69cd2ba8b38f4369a104765f1e6bbf2438addb97d1",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/2dc96f71a1956cce8b65efdae46bf699/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "liebe Sonne",
-          "album": "Lichtblick",
-          "link": "https://www.deezer.com/track/4043557571",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/f/e/0/1fe8009e927630449a0154996c93d69e.mp3?hdnea=exp=1793998140~acl=/api/1/1/1/f/e/0/1fe8009e927630449a0154996c93d69e.mp3*~data=user_id=0,application_id=42~hmac=f5f8150ed9667a4c78e537b291288d5fadf8b6f03ead062ff7f4a42245ff7725",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/cee132e4fcf2bdb81479354621784994/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "top": []
     }
   },
   "stenny": {
@@ -2912,47 +2886,47 @@
   },
   "dj dreckisch": {
     "name": "DJ DRECKISCH",
-    "updatedAt": "2026-11-06T20:34:18.366Z",
+    "updatedAt": "2026-12-06T22:48:07.425Z",
     "deezer": {
       "id": 240576511,
       "link": "https://www.deezer.com/artist/240576511",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/88840b4a1054ae013c41823ace1e4aec/250x250-000000-80-0-0.jpg",
-      "fans": 566,
+      "picture": "https://cdn-images.dzcdn.net/images/artist/ac1874676a39e867b5c0d45aa6d7c35d/250x250-000000-80-0-0.jpg",
+      "fans": 598,
       "top": [
         {
-          "title": "VAMOS",
-          "album": "VAMOS",
-          "link": "https://www.deezer.com/track/4062983671",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/9/0/029df473e4c1fb69d4f1a0322571e5dc.mp3?hdnea=exp=1793998158~acl=/api/1/1/0/2/9/0/029df473e4c1fb69d4f1a0322571e5dc.mp3*~data=user_id=0,application_id=42~hmac=112f56067fad958e5507a4225c9e3b991ac2d1039ab476ad1ba9a5d3bf1260d8",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/c42e48811bbb11dd5ad27ee72bd42e9b/56x56-000000-80-0-0.jpg"
+          "title": "SINNER (Nachtigaller & RYX Remix)",
+          "album": "SINNER (Nachtigaller & RYX Remix)",
+          "link": "https://www.deezer.com/track/4236645562",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/7/0/917f03bf76bf2a00cee058adfc01f2a9.mp3?hdnea=exp=1796598187~acl=/api/1/1/9/1/7/0/917f03bf76bf2a00cee058adfc01f2a9.mp3*~data=user_id=0,application_id=42~hmac=2b510bca3d4cf7dd260a8407c591815d7f54102566dcc70bbc13cd2fd1d3b546",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/88840b4a1054ae013c41823ace1e4aec/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "Barbie Boy",
           "album": "Barbie Boy",
           "link": "https://www.deezer.com/track/3535728941",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/0/0/f6008cbe27c8fa496e9c975fee9da704.mp3?hdnea=exp=1793998158~acl=/api/1/1/f/6/0/0/f6008cbe27c8fa496e9c975fee9da704.mp3*~data=user_id=0,application_id=42~hmac=c52f5cb3aa589f6ce840641a0296d6f0bfc3e6fb02cc6f4a70f18221ecebc9f3",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/6/0/0/f6008cbe27c8fa496e9c975fee9da704.mp3?hdnea=exp=1796598187~acl=/api/1/1/f/6/0/0/f6008cbe27c8fa496e9c975fee9da704.mp3*~data=user_id=0,application_id=42~hmac=9ffb12d5c4449a4c7e78d976c65bc71e0034aa250708d771ffde8d2baaf2f414",
           "cover": "https://cdn-images.dzcdn.net/images/cover/533fc347d0d80f238f0a1271e6d8532b/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "SINNER (Nachtigaller & RYX Remix)",
-          "album": "SINNER (Nachtigaller & RYX Remix)",
-          "link": "https://www.deezer.com/track/4236645562",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/7/0/917f03bf76bf2a00cee058adfc01f2a9.mp3?hdnea=exp=1793998158~acl=/api/1/1/9/1/7/0/917f03bf76bf2a00cee058adfc01f2a9.mp3*~data=user_id=0,application_id=42~hmac=879e6f7fa95a79d24d5f180cebb7a491744d73b8fa303d547ba0d10a8901b61e",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/88840b4a1054ae013c41823ace1e4aec/56x56-000000-80-0-0.jpg"
+          "title": "VAMOS",
+          "album": "VAMOS",
+          "link": "https://www.deezer.com/track/4062983671",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/2/9/0/029df473e4c1fb69d4f1a0322571e5dc.mp3?hdnea=exp=1796598187~acl=/api/1/1/0/2/9/0/029df473e4c1fb69d4f1a0322571e5dc.mp3*~data=user_id=0,application_id=42~hmac=83625aa6c0a83df66f78299bc0c477037513fd01b5b4ce13fa559a0f831087b4",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c42e48811bbb11dd5ad27ee72bd42e9b/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "FREI",
-          "album": "FREI",
-          "link": "https://www.deezer.com/track/3966518571",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/7/1/0/471e62f763c08de7888f5f684d4b0e5b.mp3?hdnea=exp=1793998158~acl=/api/1/1/4/7/1/0/471e62f763c08de7888f5f684d4b0e5b.mp3*~data=user_id=0,application_id=42~hmac=c6f30e028ce29a00448bb1407137165be027ddb139cdba47db5e0210472709dd",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/5eb2d5d273b20c0b2563ff84e2e955d0/56x56-000000-80-0-0.jpg"
+          "title": "Porno",
+          "album": "Porno",
+          "link": "https://www.deezer.com/track/3751003152",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/7/4/0/f74ed591e738d14499cbd8ad37787181.mp3?hdnea=exp=1796598187~acl=/api/1/1/f/7/4/0/f74ed591e738d14499cbd8ad37787181.mp3*~data=user_id=0,application_id=42~hmac=3008839d5068b365a4b097906d4ce73041b61cd48de56213cbff4afdcc27abc1",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/144f44caee53f1b41208afa15a2bf6c4/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "HERZ",
-          "album": "HERZ",
-          "link": "https://www.deezer.com/track/4119042701",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/8/6/0/286084afad9edc6f90738d8cb84a68ba.mp3?hdnea=exp=1793998158~acl=/api/1/1/2/8/6/0/286084afad9edc6f90738d8cb84a68ba.mp3*~data=user_id=0,application_id=42~hmac=9ab7e3105d736846fd9e83adc00ce0ef91319d2c8c43f29acbed40ecd4146048",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/eb251fa2b2075d60eb31c3f81e3bb7da/56x56-000000-80-0-0.jpg"
+          "title": "BAD BOI",
+          "album": "BAD BOI",
+          "link": "https://www.deezer.com/track/3248005251",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/5/4/0/8544fff6f067a95bc12c33a646c254d7.mp3?hdnea=exp=1796598187~acl=/api/1/1/8/5/4/0/8544fff6f067a95bc12c33a646c254d7.mp3*~data=user_id=0,application_id=42~hmac=ad24c8f4131c6d46c85c5daa657cf8f8ca3b5cff4509a21257cc48d5a0142482",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/44bad28eb6d691e2325d47770cb107cb/56x56-000000-80-0-0.jpg"
         }
       ]
     }
@@ -3467,21 +3441,13 @@
   },
   "saika": {
     "name": "SAIKA",
-    "updatedAt": "2026-11-06T20:34:27.008Z",
+    "updatedAt": "2026-12-06T22:48:08.380Z",
     "deezer": {
       "id": 4051919,
       "link": "https://www.deezer.com/artist/4051919",
       "picture": "https://cdn-images.dzcdn.net/images/artist/e8e2104b7c4430658fa95324f8b6d464/250x250-000000-80-0-0.jpg",
-      "fans": 110,
-      "top": [
-        {
-          "title": "I Don't Need you",
-          "album": "I Don't Need you",
-          "link": "https://www.deezer.com/track/3937612521",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/5/9/0/65990c18a4da82d1391aaa6ca03af438.mp3?hdnea=exp=1793998167~acl=/api/1/1/6/5/9/0/65990c18a4da82d1391aaa6ca03af438.mp3*~data=user_id=0,application_id=42~hmac=39060840e5c3d681f7dbdf2709491cc655ed7e3a8eb42fcc82e36fd8133b3e8b",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/f4e746ca213ae026e288f77f9e6ca337/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "fans": 111,
+      "top": []
     }
   },
   "shdw": {
@@ -3846,245 +3812,108 @@
   },
   "sven vath": {
     "name": "Sven Vath",
-    "updatedAt": "2026-11-06T20:34:32.917Z",
-    "deezer": {
-      "id": 6567,
-      "link": "https://www.deezer.com/artist/6567",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/60aa1537e01899fcc71161e235b44d8a/250x250-000000-80-0-0.jpg",
-      "fans": 69112,
-      "top": [
-        {
-          "title": "Dein Schweiss",
-          "album": "Contact",
-          "link": "https://www.deezer.com/track/1704265787",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/8/0/8c8bf31ff0c2082614b3458f3ef99c47.mp3?hdnea=exp=1793998173~acl=/api/1/1/8/c/8/0/8c8bf31ff0c2082614b3458f3ef99c47.mp3*~data=user_id=0,application_id=42~hmac=92443e3f09104aef8a59652f190cccc07510ce62b28d933b5721f336e68d886c",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/ed9f4b20acfbb6ce4b5b6fa98645ed27/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Harlequin - The Beauty And The Beast (CJ Bolland Mix)",
-          "album": "The Beauty And The Beast Remixes",
-          "link": "https://www.deezer.com/track/86925649",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/1/0/3b110886e390258bbadf71bffafee92c.mp3?hdnea=exp=1793998173~acl=/api/1/1/3/b/1/0/3b110886e390258bbadf71bffafee92c.mp3*~data=user_id=0,application_id=42~hmac=a249276c9009ad2e72496c79c49a8fdc4466972c9ba77da62b4faa1ac98bd12e",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/dd079e84d483b7a1d61bdec7950317ad/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Robot (Kölsch Remix)",
-          "album": "Accident In Paradise & Robot Remixes",
-          "link": "https://www.deezer.com/track/121317484",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/c/1/0/cc1fd9cbbcb77e8a3951219ae73fb91d.mp3?hdnea=exp=1793998173~acl=/api/1/1/c/c/1/0/cc1fd9cbbcb77e8a3951219ae73fb91d.mp3*~data=user_id=0,application_id=42~hmac=a43f880cba2ee9660eadb48a2ed9cd799a92cb88e2ac78e4dec32a377d4a4a80",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/ef9c5155dd5025e03a401dbba4d0d151/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Feiern (Original Mix)",
-          "album": "Feiern",
-          "link": "https://www.deezer.com/track/1469363642",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/6/0/fb6a3dad8475dc7f3085de90e218d207.mp3?hdnea=exp=1793998173~acl=/api/1/1/f/b/6/0/fb6a3dad8475dc7f3085de90e218d207.mp3*~data=user_id=0,application_id=42~hmac=00b4eb149478697f3482cd7d4d146ef3aff9cd49e36c26b1e39a5472a3dd828f",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/74d9309c66d73bef3534d60d04b89752/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "L'esperanza (Single Edit)",
-          "album": "Accident In Paradise",
-          "link": "https://www.deezer.com/track/69572621",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/4/f/0/84f2270e82dce6d910e8b7990fdfcde3.mp3?hdnea=exp=1793998173~acl=/api/1/1/8/4/f/0/84f2270e82dce6d910e8b7990fdfcde3.mp3*~data=user_id=0,application_id=42~hmac=69bd9044834e11aa88b70485736298f4a5480c0ad40bbfcb35df66e5b6f953f9",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/18a2b42d70511f49d8e7a925b6fa7b9a/56x56-000000-80-0-0.jpg"
-        }
-      ]
-    }
+    "updatedAt": "2026-12-06T22:47:50.036Z",
+    "deezer": null
   },
   "maurizio schmitz": {
     "name": "Maurizio Schmitz",
-    "updatedAt": "2026-11-06T20:34:33.408Z",
+    "updatedAt": "2026-12-06T22:47:50.599Z",
     "deezer": null
   },
   "kaufmann": {
     "name": "Kaufmann",
-    "updatedAt": "2026-11-06T20:34:33.783Z",
+    "updatedAt": "2026-12-06T22:47:56.868Z",
     "deezer": {
       "id": 92952522,
       "link": "https://www.deezer.com/artist/92952522",
       "picture": "https://cdn-images.dzcdn.net/images/artist/cd70f5b2ae475592f3219ae3958e943a/250x250-000000-80-0-0.jpg",
-      "fans": 862,
+      "fans": 898,
       "top": [
         {
           "title": "Easy A",
           "album": "Easy A",
           "link": "https://www.deezer.com/track/4245989791",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/5/0/5850b79878215aea4fbe1625ce999055.mp3?hdnea=exp=1793998174~acl=/api/1/1/5/8/5/0/5850b79878215aea4fbe1625ce999055.mp3*~data=user_id=0,application_id=42~hmac=cb63c04ba9453d0b7986f1aa75cf9e46e65c23efb80e53a15f02ecb40b7c3684",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/5/0/5850b79878215aea4fbe1625ce999055.mp3?hdnea=exp=1796598177~acl=/api/1/1/5/8/5/0/5850b79878215aea4fbe1625ce999055.mp3*~data=user_id=0,application_id=42~hmac=0b4bdfa72e7d5225a7d86c646dd1ccaf0facc3b5c9adac3b944c92ba820a82f9",
           "cover": "https://cdn-images.dzcdn.net/images/cover/387288fd04d13282eaa747760cd16b1a/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Weird Flex",
+          "album": "Tuffi",
+          "link": "https://www.deezer.com/track/3058999171",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/1/0/ed1863df7be59d6106fccb9b706ba86c.mp3?hdnea=exp=1796598177~acl=/api/1/1/e/d/1/0/ed1863df7be59d6106fccb9b706ba86c.mp3*~data=user_id=0,application_id=42~hmac=b344f8428984f0ba95b09aed95fe60663e6e57a8fd282e03bde75fbd3637b5ef",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c861c657f1647fc09937abcdeb92cad9/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Hit the Toad",
+          "album": "Hit the Toad",
+          "link": "https://www.deezer.com/track/3172481681",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/8/5/0/585f0fa0416b72935789f88d6c6f1403.mp3?hdnea=exp=1796598177~acl=/api/1/1/5/8/5/0/585f0fa0416b72935789f88d6c6f1403.mp3*~data=user_id=0,application_id=42~hmac=a53db6a1bd298dfba58becb75a4cea582d0996cb5e36cb5df4ca2c9a2732a970",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/080a33e7f4813eed0ed3b67768aa72e2/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "Have You Turned Off the Oven",
           "album": "Have You Turned Off the Oven",
           "link": "https://www.deezer.com/track/3244697121",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/1/0/b319520c132e77bd060671db78cd94d0.mp3?hdnea=exp=1793998174~acl=/api/1/1/b/3/1/0/b319520c132e77bd060671db78cd94d0.mp3*~data=user_id=0,application_id=42~hmac=858bfa183bab19847c56b585a346749616d0d259a8a5856fd9eb6b29e2ff44a7",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/1/0/b319520c132e77bd060671db78cd94d0.mp3?hdnea=exp=1796598177~acl=/api/1/1/b/3/1/0/b319520c132e77bd060671db78cd94d0.mp3*~data=user_id=0,application_id=42~hmac=53a2ee8e533cb274c404059821517625b099d53d4f33f488bf90760b3ffda394",
           "cover": "https://cdn-images.dzcdn.net/images/cover/4b8870fbf35a456d64b88923794f4a36/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Broncho's Sandman",
-          "album": "DC4 Vol. 1",
-          "link": "https://www.deezer.com/track/3465526121",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/a/e/0/faea602b37c421be4adad694e1b8df3d.mp3?hdnea=exp=1793998174~acl=/api/1/1/f/a/e/0/faea602b37c421be4adad694e1b8df3d.mp3*~data=user_id=0,application_id=42~hmac=e9fe4076fe097acd7e9bda650d40ac48701ffe53aec99d886fefd2d229592fbf",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/e5f957ab1f10b73b3f01940edea6cb50/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Mother",
-          "album": "Mother",
-          "link": "https://www.deezer.com/track/3359857291",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/4/0/1644ff30b13258051f6a86e64e04ffd3.mp3?hdnea=exp=1793998174~acl=/api/1/1/1/6/4/0/1644ff30b13258051f6a86e64e04ffd3.mp3*~data=user_id=0,application_id=42~hmac=c068140ac231f2b61f498764c9fa7d22cb592ae1b0ab2ba920b997f9a84604cb",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/bbc8ba21644ab4b8fa691abd7ab784bc/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "People Are Strange",
-          "album": "A-Sides Vol. 14",
-          "link": "https://www.deezer.com/track/3696727142",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/b/6/0/cb6f99fc613859f34c55b111659ad104.mp3?hdnea=exp=1793998174~acl=/api/1/1/c/b/6/0/cb6f99fc613859f34c55b111659ad104.mp3*~data=user_id=0,application_id=42~hmac=d21c6279327df3886eb79742a87644ce529e0dfe71d319efaa8b9c61f2b9abeb",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/a3b4d4941a51d4f8a3b91ab7f2f263c8/56x56-000000-80-0-0.jpg"
+          "title": "Mother (ASOT 1275)",
+          "album": "ASOT 1275 - A State of Trance Episode 1275 (UNFILTERED 004)",
+          "link": "https://www.deezer.com/track/3992710011",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/1/3/0/9137c613c5dfd3c702cb40a726d15b08.mp3?hdnea=exp=1796598177~acl=/api/1/1/9/1/3/0/9137c613c5dfd3c702cb40a726d15b08.mp3*~data=user_id=0,application_id=42~hmac=ca9340a63ec65f1d5e5024c8454a0f86578cf746f44711b17330e34503e77899",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/46c3b0bab8b1c2cae089be7f7b5f8d50/56x56-000000-80-0-0.jpg"
         }
       ]
     }
   },
   "lazykid": {
     "name": "Lazykid",
-    "updatedAt": "2026-11-06T20:34:34.366Z",
+    "updatedAt": "2026-12-06T22:47:53.574Z",
     "deezer": {
       "id": 14230983,
       "link": "https://www.deezer.com/artist/14230983",
       "picture": "https://cdn-images.dzcdn.net/images/artist/e8ee04c6d2867fc8185553ce11365f78/250x250-000000-80-0-0.jpg",
-      "fans": 3,
-      "top": [
-        {
-          "title": "Ultron",
-          "album": "Ultron",
-          "link": "https://www.deezer.com/track/4239541002",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/c/c/0/ecca1efafb9c3121700e0c05a007ba36.mp3?hdnea=exp=1793998174~acl=/api/1/1/e/c/c/0/ecca1efafb9c3121700e0c05a007ba36.mp3*~data=user_id=0,application_id=42~hmac=07ea5c550333554a222ee3ae06db7075cdb759e27df6ffb8eee70191db9788c2",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/b82f212b5a6a3ecf7416164fc8bae1ae/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "fans": 4,
+      "top": []
     }
   },
   "rad lez": {
     "name": "Rad.Lez",
-    "updatedAt": "2026-11-06T20:34:35.111Z",
+    "updatedAt": "2026-12-06T22:47:57.769Z",
     "deezer": {
       "id": 111200932,
       "link": "https://www.deezer.com/artist/111200932",
       "picture": "https://cdn-images.dzcdn.net/images/artist/2bcddad031ceadd6a823d6760d7f1af0/250x250-000000-80-0-0.jpg",
-      "fans": 37,
-      "top": [
-        {
-          "title": "Mystic Island (Atric Remix)",
-          "album": "Mystic Island",
-          "link": "https://www.deezer.com/track/4207264192",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/4/0/924f09e221b040a2abb0c593d50645a5.mp3?hdnea=exp=1793998175~acl=/api/1/1/9/2/4/0/924f09e221b040a2abb0c593d50645a5.mp3*~data=user_id=0,application_id=42~hmac=31c49dd9559f0671ed2e4e375924e0a19f8f5b3385f10f661e5f06092d2eed2c",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/8c1e6fc9c9478de4c4f81eb198b335ce/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Strategic Retreat (David Phoenix Remix)",
-          "album": "Radical Experience",
-          "link": "https://www.deezer.com/track/2980919851",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/7/b/0/c7bae7ef8dc420bf1e0007e41b00a131.mp3?hdnea=exp=1793998175~acl=/api/1/1/c/7/b/0/c7bae7ef8dc420bf1e0007e41b00a131.mp3*~data=user_id=0,application_id=42~hmac=3499c532fc35c5d04aeb4fc7f4a9bf2db359e13709051195ca9f5d82541dc485",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/49e438450ea1ca73642c050b1e768c44/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "I Push Before I Panic",
-          "album": "I Push Before I Panic",
-          "link": "https://www.deezer.com/track/3827082491",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/4/2/0/64272651241dd009100a5e8f23891243.mp3?hdnea=exp=1793998175~acl=/api/1/1/6/4/2/0/64272651241dd009100a5e8f23891243.mp3*~data=user_id=0,application_id=42~hmac=00c7773f51f85d2bab177f18c877f9ca6a2a800a0eb4de3cf1897f20936a51a2",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/ca2f986e80792fd8f7b4ed4e978bd12d/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Soul Rebellion (Innervoix Remix)",
-          "album": "Soul Rebellion",
-          "link": "https://www.deezer.com/track/3573093401",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/6/a/0/46a8ed2689c0dc48d9b206408c44e26d.mp3?hdnea=exp=1793998175~acl=/api/1/1/4/6/a/0/46a8ed2689c0dc48d9b206408c44e26d.mp3*~data=user_id=0,application_id=42~hmac=93542cbca80695bea68255ee594240315ef9bfebfaa0cfadc36745a59d1f3be5",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/8b235a3ceec2fca8647f25291fbbaa81/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Lament",
-          "album": "Soul Rebellion",
-          "link": "https://www.deezer.com/track/3573093391",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/1/3/0/e13e5509c1a416c7732282aa1f5d0780.mp3?hdnea=exp=1793998175~acl=/api/1/1/e/1/3/0/e13e5509c1a416c7732282aa1f5d0780.mp3*~data=user_id=0,application_id=42~hmac=d12caa1c0d6ed4cef09ada611671560ce3fada6347ddf91173a533e8e07f083d",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/8b235a3ceec2fca8647f25291fbbaa81/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "fans": 41,
+      "top": []
     }
   },
   "shabiki": {
     "name": "Shabiki",
-    "updatedAt": "2026-11-06T20:34:35.616Z",
+    "updatedAt": "2026-12-06T22:47:54.381Z",
     "deezer": {
       "id": 158271372,
       "link": "https://www.deezer.com/artist/158271372",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/5e805b10c1229b24d147126ce0b7c0f4/250x250-000000-80-0-0.jpg",
-      "fans": 15,
-      "top": [
-        {
-          "title": "Fading Light (Shabiki Remix)",
-          "album": "Afterglow Remixes",
-          "link": "https://www.deezer.com/track/3647603062",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/7/0/7879d37bdb1619ab7ecf01d5beebd904.mp3?hdnea=exp=1793998176~acl=/api/1/1/7/8/7/0/7879d37bdb1619ab7ecf01d5beebd904.mp3*~data=user_id=0,application_id=42~hmac=0bf08b4e55e5f8cf38e7d19fee4aebdb6e7013816cc2f4fd93c4ebdb968c4f02",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/325660f63f43db072d38be0aa4d7d419/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Corny Glitch",
-          "album": "Corny Glitch",
-          "link": "https://www.deezer.com/track/3691989612",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/f/d/0/3fd2ad682f2ba6da892504cba474f82a.mp3?hdnea=exp=1793998176~acl=/api/1/1/3/f/d/0/3fd2ad682f2ba6da892504cba474f82a.mp3*~data=user_id=0,application_id=42~hmac=0b32c5d59464bc7dd9c1df78f39775ed0e7113a75fa10affa56397194cab7e60",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/2cb211a55d646d0d6abebb20e2962b44/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Time",
-          "album": "Binary Feelings",
-          "link": "https://www.deezer.com/track/3528433671",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/a/b/0/eabf1c4de0f901d3645c6db972d11e0e.mp3?hdnea=exp=1793998176~acl=/api/1/1/e/a/b/0/eabf1c4de0f901d3645c6db972d11e0e.mp3*~data=user_id=0,application_id=42~hmac=ace9f5dab862279a55a7c90bf0ca535bed7efa46d75124f942e72b55c1fe0a07",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/27851ddb8b7cf8aaeda5e8970df8e27b/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Dark Lights",
-          "album": "Dark Lights",
-          "link": "https://www.deezer.com/track/3055225641",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/0/4/0/f04471e3e2b775362429a6ad2ec87868.mp3?hdnea=exp=1793998176~acl=/api/1/1/f/0/4/0/f04471e3e2b775362429a6ad2ec87868.mp3*~data=user_id=0,application_id=42~hmac=612962b977c35bffaea9218f55915ddfe9d3830a5b848df5e828f5f9386f1e55",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/d3116316fb60178b07b380b788d335bb/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Change Running Systems",
-          "album": "Change Running Systems",
-          "link": "https://www.deezer.com/track/3078273621",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/7/0/757782d1cb4d66226f5b3edf414f1029.mp3?hdnea=exp=1793998176~acl=/api/1/1/7/5/7/0/757782d1cb4d66226f5b3edf414f1029.mp3*~data=user_id=0,application_id=42~hmac=619d77320cefd4edcd9322b0a3339102a270290f70c5490360296194fd8e19ff",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/ac9edb9f054dbfc41efd0760d3dfcb32/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "picture": "https://cdn-images.dzcdn.net/images/artist/27851ddb8b7cf8aaeda5e8970df8e27b/250x250-000000-80-0-0.jpg",
+      "fans": 16,
+      "top": []
     }
   },
   "till antonio": {
     "name": "Till Antonio",
-    "updatedAt": "2026-11-06T20:34:36.250Z",
+    "updatedAt": "2026-12-06T22:47:58.797Z",
     "deezer": {
       "id": 121403442,
       "link": "https://www.deezer.com/artist/121403442",
       "picture": "https://cdn-images.dzcdn.net/images/artist/263ca0c6372511ffdf164ef6c2055def/250x250-000000-80-0-0.jpg",
       "fans": 14,
-      "top": [
-        {
-          "title": "Love Me",
-          "album": "Love Me",
-          "link": "https://www.deezer.com/track/2931143011",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/c/b/0/7cb8d3171d68051fcdee85af6d5b1e37.mp3?hdnea=exp=1793998176~acl=/api/1/1/7/c/b/0/7cb8d3171d68051fcdee85af6d5b1e37.mp3*~data=user_id=0,application_id=42~hmac=28f0c56a163e057fa146e7bad98bd3c75523b58b1804bfaa231852f7d83e1a04",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/51e97840fe87e899569ed5cda8bcd198/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Dreaming of the Sunrise",
-          "album": "Dreaming of the Sunrise",
-          "link": "https://www.deezer.com/track/1649482342",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/d/0/0/5d012880f01e383d2e1026651723288e.mp3?hdnea=exp=1793998176~acl=/api/1/1/5/d/0/0/5d012880f01e383d2e1026651723288e.mp3*~data=user_id=0,application_id=42~hmac=8de5ccdda5402dd2008d78f2e1d28deb12ef41c2e3a5fce81efee65a02f8406a",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4fea991742763d66940b8780e91f4b9c/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "top": []
     }
   },
   "jan ehret": {
     "name": "Jan Ehret",
-    "updatedAt": "2026-11-06T20:34:36.727Z",
+    "updatedAt": "2026-12-06T22:47:59.483Z",
     "deezer": {
       "id": 108061342,
       "link": "https://www.deezer.com/artist/108061342",
@@ -4194,47 +4023,47 @@
   },
   "schrotthagen": {
     "name": "Schrotthagen",
-    "updatedAt": "2026-11-06T20:36:04.035Z",
+    "updatedAt": "2026-12-06T22:47:51.853Z",
     "deezer": {
       "id": 205907417,
       "link": "https://www.deezer.com/artist/205907417",
       "picture": "https://cdn-images.dzcdn.net/images/artist/17c907cfaf039300a5d3b5a36c0d20db/250x250-000000-80-0-0.jpg",
-      "fans": 8440,
+      "fans": 8669,
       "top": [
         {
-          "title": "Pain in my Heart",
-          "album": "Sturm und Drang",
-          "link": "https://www.deezer.com/track/2805105972",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/1/0/9618c8d9ca28b76a9d017e76a22ec277.mp3?hdnea=exp=1793998264~acl=/api/1/1/9/6/1/0/9618c8d9ca28b76a9d017e76a22ec277.mp3*~data=user_id=0,application_id=42~hmac=8377e79410188920f3f7bb9ca617be608a9305b3a66e5319792b07a7d5e1e895",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/c4fc328281d10874317b14cf57b4bbbb/56x56-000000-80-0-0.jpg"
+          "title": "Back To Life",
+          "album": "Back To Life",
+          "link": "https://www.deezer.com/track/4250715001",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51d68f654fda34bf265ed6154576d52c.mp3?hdnea=exp=1796598172~acl=/api/1/1/5/1/d/0/51d68f654fda34bf265ed6154576d52c.mp3*~data=user_id=0,application_id=42~hmac=a619b682a51675a025e8fa6ce4717a57f1db1b58c5ea68ee1804143f3cd56855",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/118ef9d675c326855f6c274eea3dc883/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "I Wanna Feel Alive",
           "album": "I Wanna Feel Alive",
           "link": "https://www.deezer.com/track/4008591131",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/7/0/d070b8805f43763782214d71b9dd1e50.mp3?hdnea=exp=1793998264~acl=/api/1/1/d/0/7/0/d070b8805f43763782214d71b9dd1e50.mp3*~data=user_id=0,application_id=42~hmac=5c2f8e74b31f0589220d476f3f3ec24b78830c8baf4155dc30acf162be1020d4",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/7/0/d070b8805f43763782214d71b9dd1e50.mp3?hdnea=exp=1796598172~acl=/api/1/1/d/0/7/0/d070b8805f43763782214d71b9dd1e50.mp3*~data=user_id=0,application_id=42~hmac=25e3baf5521592e5e53a4687fbc201306fde03ea33a6987d2ede3bef1856422b",
           "cover": "https://cdn-images.dzcdn.net/images/cover/6beec024c600c85914fa0462c7e74987/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Rain Tonight",
-          "album": "Rain Tonight",
-          "link": "https://www.deezer.com/track/4159337942",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/c/0/0/3c070cd3e3dc6b7cd6f992eb9171c2aa.mp3?hdnea=exp=1793998264~acl=/api/1/1/3/c/0/0/3c070cd3e3dc6b7cd6f992eb9171c2aa.mp3*~data=user_id=0,application_id=42~hmac=9667f6901ceeed9df9de2de751a57c2856c85bc8852b69de5fcc5ce6014a267e",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/7452b4354bd77aa4af955a53a819d23b/56x56-000000-80-0-0.jpg"
+          "title": "Pain in my Heart",
+          "album": "Sturm und Drang",
+          "link": "https://www.deezer.com/track/2805105972",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/6/1/0/9618c8d9ca28b76a9d017e76a22ec277.mp3?hdnea=exp=1796598172~acl=/api/1/1/9/6/1/0/9618c8d9ca28b76a9d017e76a22ec277.mp3*~data=user_id=0,application_id=42~hmac=0392b0691b8d59e16dd43c9f7215725b39984088c894081459fd8ee8c94cab3c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c4fc328281d10874317b14cf57b4bbbb/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Back To Life",
-          "album": "Back To Life",
-          "link": "https://www.deezer.com/track/4250715001",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/d/0/51d68f654fda34bf265ed6154576d52c.mp3?hdnea=exp=1793998264~acl=/api/1/1/5/1/d/0/51d68f654fda34bf265ed6154576d52c.mp3*~data=user_id=0,application_id=42~hmac=7f6b2ec9f1251b23993d03a73deb69b6a07d5d60a08a418e37ce202f369dc16a",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/118ef9d675c326855f6c274eea3dc883/56x56-000000-80-0-0.jpg"
+          "title": "Hand in Hand",
+          "album": "Nostalgie und Traurigkeit",
+          "link": "https://www.deezer.com/track/3244911581",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/7/4/0/874f77563c2946021ee2b88e52ca70ee.mp3?hdnea=exp=1796598172~acl=/api/1/1/8/7/4/0/874f77563c2946021ee2b88e52ca70ee.mp3*~data=user_id=0,application_id=42~hmac=ca9cc65b96949515c29f39f6b301fc44a08058050512da90e704f9e5c8aba31e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/354494c401c1e2be3e9177eaab5f12e9/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Una Noche",
-          "album": "Una Noche",
-          "link": "https://www.deezer.com/track/4337354822",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/1/2/0/0120e3d38324875a00710613183100b0.mp3?hdnea=exp=1793998264~acl=/api/1/1/0/1/2/0/0120e3d38324875a00710613183100b0.mp3*~data=user_id=0,application_id=42~hmac=2b93cd732e2fc9cab2b55ff49040822b7d46bbf47a4a1ff1caa64bd2a2cd7926",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4acccb8e942fcb5f6bde55bd16e8e6d1/56x56-000000-80-0-0.jpg"
+          "title": "El Motor Del Amor",
+          "album": "Schubkraft",
+          "link": "https://www.deezer.com/track/2592228682",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/1/0/741efe199717b4dacced2c0923750957.mp3?hdnea=exp=1796598172~acl=/api/1/1/7/4/1/0/741efe199717b4dacced2c0923750957.mp3*~data=user_id=0,application_id=42~hmac=cfb43d4e43da1045c9517d87fd116c65034a4e904f171c39257c89c2f7ad5864",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/ee1f75c38d075dac84193e5354efee36/56x56-000000-80-0-0.jpg"
         }
       ]
     }
@@ -4547,34 +4376,20 @@
     }
   },
   "synta": {
-    "name": "Synta",
-    "updatedAt": "2026-11-06T22:04:28.328Z",
+    "name": "SYNTA",
+    "updatedAt": "2026-12-06T22:47:56.151Z",
     "deezer": {
       "id": 92559882,
       "link": "https://www.deezer.com/artist/92559882",
       "picture": "https://cdn-images.dzcdn.net/images/artist/2d7063c3e55c469a3d5017e4545dcb21/250x250-000000-80-0-0.jpg",
-      "fans": 19,
+      "fans": 20,
       "top": [
         {
           "title": "HEISS (Floorkiller Flex)",
           "album": "HEISS (Floorkiller Flex)",
           "link": "https://www.deezer.com/track/1057473502",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/6/0/e86034f6b20d3aabb4c326839e59dc47.mp3?hdnea=exp=1794003568~acl=/api/1/1/e/8/6/0/e86034f6b20d3aabb4c326839e59dc47.mp3*~data=user_id=0,application_id=42~hmac=5d89f5490e1e2dd177dfd4bb78fed602b246b78cbd85ad0e5c20bc1b5a9dcc1f",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/8/6/0/e86034f6b20d3aabb4c326839e59dc47.mp3?hdnea=exp=1796598176~acl=/api/1/1/e/8/6/0/e86034f6b20d3aabb4c326839e59dc47.mp3*~data=user_id=0,application_id=42~hmac=8276aa4dd355a17262e03d523f51e227354314b35ca493af2281c350fb2e7004",
           "cover": "https://cdn-images.dzcdn.net/images/cover/2d7063c3e55c469a3d5017e4545dcb21/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Leer",
-          "album": "Leer",
-          "link": "https://www.deezer.com/track/2260714937",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/9/4/0/094ffd77164665829fe0e28d4e8930cd.mp3?hdnea=exp=1794003568~acl=/api/1/1/0/9/4/0/094ffd77164665829fe0e28d4e8930cd.mp3*~data=user_id=0,application_id=42~hmac=e3761ad1fa5df7626a8afde17f9a47cb4cc61f072fac544136c761241f953783",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/e35b9d0be4675e5c09e33989b6ced961/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Moving You",
-          "album": "HRAVA001.1",
-          "link": "https://www.deezer.com/track/1357237762",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/e/5/0/9e5875b3b84a8dbcde3b490ecf5e15a5.mp3?hdnea=exp=1794003568~acl=/api/1/1/9/e/5/0/9e5875b3b84a8dbcde3b490ecf5e15a5.mp3*~data=user_id=0,application_id=42~hmac=89ac614a24c8ea78c5e50a5c1cfd8abbecee81db7dae1c24cd5ba074360e0185",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/88ba1fd830eeab766498e7a0b727b78e/56x56-000000-80-0-0.jpg"
         }
       ]
     }
