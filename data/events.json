@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:42:34.502Z",
+  "generatedAt": "2026-12-06T13:28:28.835Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,51 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-zenith": {
-      "id": "known-zenith",
-      "name": "Zenith / Kesselhaus / Kohlebunker",
-      "address": "Lilienthalallee 80939 Munich, Germany",
-      "url": "https://ra.co/clubs/55821",
-      "lat": 48.194183,
-      "lng": 11.608399,
-      "distanceKm": 7
-    },
-    "known-skateschule": {
-      "id": "known-skateschule",
-      "name": "Skateschule / Skatehalle München",
-      "address": "Dachauer Straße 110c, 80797 München",
-      "url": "https://ra.co/clubs/302928",
-      "lat": 48.14695,
-      "lng": 11.51505,
-      "distanceKm": 5
-    },
-    "known-kesselhaus-augsburg": {
-      "id": "known-kesselhaus-augsburg",
-      "name": "Kesselhaus Augsburg",
-      "address": "Riedingerstraße 26i, 86153 Augsburg",
-      "url": "https://ra.co/clubs/190353",
-      "lat": 48.38494,
-      "lng": 10.88885,
-      "distanceKm": 58
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
       "name": "Bahnwärter Thiel",
@@ -79,6 +34,15 @@
       "lng": 11.51594,
       "distanceKm": 4
     },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
+    },
     "known-tonhalle": {
       "id": "known-tonhalle",
       "name": "Tonhalle München",
@@ -96,6 +60,15 @@
       "lat": 48.1281,
       "lng": 11.6295,
       "distanceKm": 4
+    },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
     },
     "ra-269143": {
       "id": "ra-269143",
@@ -196,6 +169,15 @@
       "lng": 10.89514,
       "distanceKm": 56
     },
+    "known-zenith": {
+      "id": "known-zenith",
+      "name": "Zenith / Kesselhaus / Kohlebunker",
+      "address": "Lilienthalallee 80939 Munich, Germany",
+      "url": "https://ra.co/clubs/55821",
+      "lat": 48.194183,
+      "lng": 11.608399,
+      "distanceKm": 7
+    },
     "known-feierwerk": {
       "id": "known-feierwerk",
       "name": "Feierwerk (Sunny Red / Kranhalle / Hansa 39)",
@@ -225,455 +207,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600639",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-05",
-      "title": "SHARING DECKS",
-      "start": "05:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600639",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "nilofar",
-          "name": "Nilofar",
-          "url": "https://ra.co/dj/nilofar",
-          "ig": "nilofar_arthouse"
-        },
-        {
-          "key": "rad lez",
-          "name": "Rad.Lez",
-          "url": "https://ra.co/dj/rad.lez"
-        }
-      ]
-    },
-    {
-      "id": "ra-2533320",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-05",
-      "title": "Contact Festival",
-      "start": "15:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2533320",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-zenith",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "hardtechno",
-        "industrial",
-        "uptempo"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Act: 2HOT2PLAY",
-        "Act: A.N.I.",
-        "Act: Charlie Sparks",
-        "Act: Daria Kolosova",
-        "Act: DJ DRECKISCH",
-        "Act: I Hate Models",
-        "Act: In Verruf",
-        "Act: Ornella",
-        "Act: Johannes Schuster",
-        "Act: KUKO",
-        "Act: NEGITIV",
-        "Act: NOVAH",
-        "Act: Onlynumbers",
-        "Act: Restricted",
-        "Act: SHDW",
-        "Act: Ueberrest",
-        "Act: Vendex",
-        "Act: Luciid",
-        "Act: PRADA2000",
-        "Act: Nicolas Julian",
-        "Act: SLVL"
-      ],
-      "artists": [
-        {
-          "key": "2hot2play",
-          "name": "2HOT2PLAY",
-          "url": "https://ra.co/dj/2hot2play",
-          "ig": "2hot2play"
-        },
-        {
-          "key": "a n i",
-          "name": "A.N.I.",
-          "url": "https://ra.co/dj/ani",
-          "ig": "a.n.i._official_"
-        },
-        {
-          "key": "alarico",
-          "name": "Alarico",
-          "url": "https://ra.co/dj/alarico",
-          "ig": "alarico___"
-        },
-        {
-          "key": "yanamaste",
-          "name": "Yanamaste",
-          "url": "https://ra.co/dj/yanamaste",
-          "ig": "yanamaste"
-        },
-        {
-          "key": "ben techy",
-          "name": "Ben Techy",
-          "url": "https://ra.co/dj/bentechy",
-          "ig": "bentechyofficial"
-        },
-        {
-          "key": "charlie sparks",
-          "name": "Charlie Sparks",
-          "url": "https://ra.co/dj/charliesparks",
-          "ig": "charliesparksmusic"
-        },
-        {
-          "key": "daria kolosova",
-          "name": "Daria Kolosova",
-          "url": "https://ra.co/dj/dariakolosova",
-          "ig": "dar.key"
-        },
-        {
-          "key": "dj dreckisch",
-          "name": "DJ DRECKISCH",
-          "url": "https://ra.co/dj/djdreckisch",
-          "ig": "dj_dreckisch"
-        },
-        {
-          "key": "elmefti",
-          "name": "elMefti",
-          "url": "https://ra.co/dj/elmefti"
-        },
-        {
-          "key": "i hate models",
-          "name": "I Hate Models",
-          "url": "https://ra.co/dj/ihatemodels",
-          "ig": "ihatemodels1"
-        },
-        {
-          "key": "in verruf",
-          "name": "In Verruf",
-          "url": "https://ra.co/dj/inverruf"
-        },
-        {
-          "key": "ornella",
-          "name": "Ornella",
-          "url": "https://ra.co/dj/ornella",
-          "ig": "ornella_luz"
-        },
-        {
-          "key": "johannes schuster",
-          "name": "Johannes Schuster",
-          "url": "https://ra.co/dj/johannesschuster"
-        },
-        {
-          "key": "kuko",
-          "name": "KUKO",
-          "url": "https://ra.co/dj/kuko-de"
-        },
-        {
-          "key": "natte visstick",
-          "name": "Natte Visstick",
-          "url": "https://ra.co/dj/nattevisstick"
-        },
-        {
-          "key": "negitiv",
-          "name": "NEGITIV",
-          "url": "https://ra.co/dj/negitiv",
-          "ig": "negitiv"
-        },
-        {
-          "key": "nikolina",
-          "name": "Nikolina",
-          "url": "https://ra.co/dj/nikolina"
-        },
-        {
-          "key": "noise mafia",
-          "name": "Noise Mafia",
-          "url": "https://ra.co/dj/noisemafia"
-        },
-        {
-          "key": "novah",
-          "name": "NOVAH",
-          "url": "https://ra.co/dj/novah"
-        },
-        {
-          "key": "onlynumbers",
-          "name": "Onlynumbers",
-          "url": "https://ra.co/dj/onlynumbers",
-          "ig": "onlynumbers_uju"
-        },
-        {
-          "key": "restricted",
-          "name": "Restricted",
-          "url": "https://ra.co/dj/restricted",
-          "ig": "itsrestricted_"
-        },
-        {
-          "key": "saika",
-          "name": "SAIKA",
-          "url": "https://ra.co/dj/saika"
-        },
-        {
-          "key": "shdw",
-          "name": "SHDW",
-          "url": "https://ra.co/dj/shdw",
-          "ig": "i.am.shdw"
-        },
-        {
-          "key": "ueberrest",
-          "name": "Ueberrest",
-          "url": "https://ra.co/dj/ueberrest"
-        },
-        {
-          "key": "vendex",
-          "name": "Vendex",
-          "url": "https://ra.co/dj/vendex",
-          "ig": "vendexofficial"
-        },
-        {
-          "key": "luciid",
-          "name": "Luciid",
-          "url": "https://ra.co/dj/luciid",
-          "ig": "luciidmusic"
-        },
-        {
-          "key": "prada2000",
-          "name": "PRADA2000",
-          "url": "https://ra.co/dj/prada2000",
-          "ig": "prada2000"
-        },
-        {
-          "key": "nicolas julian",
-          "name": "Nicolas Julian",
-          "url": "https://ra.co/dj/nicolasjulian",
-          "ig": "nicolas.julian"
-        },
-        {
-          "key": "slvl",
-          "name": "SLVL",
-          "url": "https://ra.co/dj/slvl",
-          "ig": "slvl_music"
-        }
-      ]
-    },
-    {
-      "id": "ra-2600642",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-05",
-      "title": "WHY SO SERIOUS",
-      "start": "21:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600642",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "markus homm",
-          "name": "Markus Homm",
-          "url": "https://ra.co/dj/markushomm"
-        }
-      ]
-    },
-    {
-      "id": "ra-2582718",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Instagram @nuketekk"
-      ],
-      "date": "2026-12-05",
-      "title": "nuketekk Resident Night",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2582718",
-      "igUrl": "https://www.instagram.com/p/DfSb24-oNnE/",
-      "flyer": "https://scontent-muc2-1.cdninstagram.com/v/t51.82787-15/886416938_18025061117930138_2286233260933771828_n.heic?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=f92uaH2Wo7AQ7kNvwF6ciwb&_nc_oc=Ado31m8sS6UrAFmA64x8xihsNd1GvJtxDWFOddJpotZAQpo4fd7Kq3repeK8DcYadu0&_nc_zt=23&_nc_ht=scontent-muc2-1.cdninstagram.com&_nc_gid=Y6Gh8kdne5CHXZzL_O-l9Q&_nc_ss=7c689&oh=00_AQQ7oKCXHBJrbUBJE1d4P_B04RikFYfSq9YHpnmpAP28Eg&oe=6AF43C06",
-      "venueId": "known-skateschule",
-      "genres": [
-        "Hardcore",
-        "Industrial"
-      ],
-      "styles": [
-        "uptempo",
-        "industrial",
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Genre: Hardcore",
-        "Genre: Industrial",
-        "Stichwort: \"nuketekk\"",
-        "Stichwort: \"Frenchcore\"",
-        "Act: Bollmann",
-        "Kollektiv: @nuketekk",
-        "Stichwort: \"NUKETEKK\"",
-        "Stichwort: \"industrial\""
-      ],
-      "artists": [
-        {
-          "key": "bollmann",
-          "name": "Bollmann",
-          "url": "https://ra.co/dj/bollmann",
-          "ig": "bollmann_"
-        },
-        {
-          "key": "ffzg",
-          "name": "ffzg",
-          "url": null,
-          "ig": "_ffzg_"
-        }
-      ]
-    },
-    {
-      "id": "ig-Dgfmg5aNknI",
-      "source": "instagram",
-      "sources": [
-        "Instagram @nuketekk"
-      ],
-      "date": "2026-12-05",
-      "title": "TIMETABLE ☣️💛",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://www.instagram.com/p/Dgfmg5aNknI/",
-      "igUrl": "https://www.instagram.com/p/Dgfmg5aNknI/",
-      "flyer": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/943440941_18029023499930138_2647364426305359849_n.jpg?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=2Yew_-f9ucEQ7kNvwH9qZ7V&_nc_oc=Ado294k73pEF0GsnkwrZFA7C1cj4nOF73L3-H-JSSOUcyMEgz2baO5p90J7v6RuXluE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=rISmJXekSzXJxc3NAZn-BA&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXn0euFPPZCxoWwrBf-6KqLzlQp_E5pFEK0bR-wNNebFw&oe=6B1926E9",
-      "venueId": "known-skateschule",
-      "genres": [],
-      "styles": [
-        "hardtechno",
-        "industrial",
-        "uptempo"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Kollektiv: @nuketekk",
-        "Stichwort: \"hardtechno\"",
-        "Stichwort: \"industrial\"",
-        "Stichwort: \"harderstyles\""
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2544954",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-05",
-      "title": "BOILERS FESTIVAL with KIM AHLF",
-      "start": "23:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2544954",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-kesselhaus-augsburg",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "kim ahlf",
-          "name": "KIM AHLF",
-          "url": "https://ra.co/dj/kimahlf",
-          "ig": "kim.ahlf"
-        },
-        {
-          "key": "kacy",
-          "name": "Kacy",
-          "url": "https://ra.co/dj/kacy",
-          "ig": "kacy.roseanne"
-        }
-      ]
-    },
-    {
-      "id": "ra-2598211",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-05",
-      "title": "HOLEY w/ Mari Sakurai, Nastasia, SLANY",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2598211",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "mari sakurai",
-          "name": "Mari Sakurai",
-          "url": "https://ra.co/dj/marisakurai",
-          "ig": "_marisakurai"
-        },
-        {
-          "key": "nastasia",
-          "name": "Nastasia",
-          "url": "https://ra.co/dj/nastasia"
-        },
-        {
-          "key": "slany",
-          "name": "SLANY",
-          "url": "https://ra.co/dj/slany",
-          "ig": "slany___"
-        }
-      ]
-    },
     {
       "id": "ra-2581666",
       "source": "ra",
