@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:47:38.304Z",
+  "generatedAt": "2026-12-07T15:17:38.566Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -169,6 +169,15 @@
       "lng": 10.89514,
       "distanceKm": 56
     },
+    "known-backstage": {
+      "id": "known-backstage",
+      "name": "Backstage München",
+      "address": "Reitknechtstr. 6, 80639 Munich, Germany",
+      "url": "https://ra.co/clubs/19037",
+      "lat": 48.144976,
+      "lng": 11.521915,
+      "distanceKm": 4
+    },
     "known-zenith": {
       "id": "known-zenith",
       "name": "Zenith / Kesselhaus / Kohlebunker",
@@ -185,15 +194,6 @@
       "url": "https://www.feierwerk.de/",
       "lat": 48.12921,
       "lng": 11.52905,
-      "distanceKm": 4
-    },
-    "known-backstage": {
-      "id": "known-backstage",
-      "name": "Backstage München",
-      "address": "Reitknechtstraße 6, 80639 München",
-      "url": "https://backstage.eu/",
-      "lat": 48.14536,
-      "lng": 11.52182,
       "distanceKm": 4
     },
     "tio-venue-lieberscholli": {
@@ -2153,6 +2153,33 @@
       "confidence": "high",
       "reasons": [
         "Stichwort: \"UNTERWELT\""
+      ],
+      "artists": []
+    },
+    {
+      "id": "ra-2602743",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-12",
+      "title": "Klangfarben Kollektiv pres. FUTURE FACES Flinta Edition",
+      "start": "23:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2602743",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-backstage",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
       ],
       "artists": []
     },
