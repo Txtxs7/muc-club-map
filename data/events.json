@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:17:38.566Z",
+  "generatedAt": "2026-12-08T05:00:37.309Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -79,15 +79,6 @@
       "lng": 11.611488,
       "distanceKm": 6
     },
-    "ra-308122": {
-      "id": "ra-308122",
-      "name": "Larifari",
-      "address": "Auf dem Gries 4, 85368 Moosburg an der Isar",
-      "url": "https://ra.co/clubs/308122",
-      "lat": 48.467506,
-      "lng": 11.937939,
-      "distanceKm": 45
-    },
     "ra-140061": {
       "id": "ra-140061",
       "name": "Soho Stage",
@@ -96,6 +87,15 @@
       "lat": 48.370943,
       "lng": 10.893155,
       "distanceKm": 57
+    },
+    "ra-308122": {
+      "id": "ra-308122",
+      "name": "Larifari",
+      "address": "Auf dem Gries 4, 85368 Moosburg an der Isar",
+      "url": "https://ra.co/clubs/308122",
+      "lat": 48.467506,
+      "lng": 11.937939,
+      "distanceKm": 45
     },
     "ra-118360": {
       "id": "ra-118360",
@@ -700,33 +700,6 @@
       ]
     },
     {
-      "id": "ra-2589643",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "ECHØR x Larifari",
-      "start": "23:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2589643",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-308122",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"hardgroove\""
-      ],
-      "artists": []
-    },
-    {
       "id": "ra-2596034",
       "source": "ra",
       "sources": [
@@ -781,6 +754,33 @@
           "ig": "irmerfelipe"
         }
       ]
+    },
+    {
+      "id": "ra-2589643",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-12",
+      "title": "ECHØR x Larifari",
+      "start": "23:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2589643",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-308122",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "hardtechno"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"hardgroove\""
+      ],
+      "artists": []
     },
     {
       "id": "ra-2600922",
@@ -1712,6 +1712,48 @@
       ]
     },
     {
+      "id": "rs-bonde-b2b-niob-tantal-massagio-spacer-woman",
+      "source": "rotesonne",
+      "sources": [
+        "Rote Sonne"
+      ],
+      "date": "2026-12-26",
+      "title": "Lucid Glow w/ BONDE b2b Niob & Tantal, Massagio, Spacer Woman",
+      "start": "23:00",
+      "end": null,
+      "url": "https://rotesonne.ticket.io/MBq2RKqk/",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "bonde b2b niob tantal",
+          "name": "BONDE b2b Niob & Tantal",
+          "url": null
+        },
+        {
+          "key": "massagio",
+          "name": "Massagio",
+          "url": null
+        },
+        {
+          "key": "spacer woman",
+          "name": "Spacer Woman",
+          "url": null
+        }
+      ]
+    },
+    {
       "id": "ra-2584901",
       "source": "ra",
       "sources": [
@@ -1875,6 +1917,89 @@
           "key": "marcel dusk",
           "name": "Marcel Dusk",
           "url": "https://ra.co/dj/marceldusk"
+        }
+      ]
+    },
+    {
+      "id": "rs-line-up-tba",
+      "source": "rotesonne",
+      "sources": [
+        "Rote Sonne"
+      ],
+      "date": "2027-01-01",
+      "title": "Rote Sonne NYE/NYD Special w/ Line-up TBA",
+      "start": "00:30",
+      "end": null,
+      "url": "https://rotesonne.ticket.io/RxlLweBE/",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
+      "id": "rs-bambam-breakbeat-action-break-it-down-eisbach-callin-sustain-time-tripping",
+      "source": "rotesonne",
+      "sources": [
+        "Rote Sonne"
+      ],
+      "date": "2027-01-02",
+      "title": "Munich Drum&Bass Night – Kick Off 2027 w/ BamBam, BreakBeat-Action, Break it Down, Eisbach Callin‘, Sustain!, Time Tripping",
+      "start": "23:00",
+      "end": null,
+      "url": "https://rotesonne.ticket.io/RDvgdDzU/",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "bambam",
+          "name": "BamBam",
+          "url": null
+        },
+        {
+          "key": "breakbeat action",
+          "name": "BreakBeat-Action",
+          "url": null
+        },
+        {
+          "key": "break it down",
+          "name": "Break it Down",
+          "url": null
+        },
+        {
+          "key": "eisbach callin",
+          "name": "Eisbach Callin‘",
+          "url": null
+        },
+        {
+          "key": "sustain",
+          "name": "Sustain!",
+          "url": null
+        },
+        {
+          "key": "time tripping",
+          "name": "Time Tripping",
+          "url": null
         }
       ]
     },

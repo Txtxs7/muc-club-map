@@ -7920,5 +7920,124 @@
       "fans": 2,
       "top": []
     }
+  },
+  "bonde b2b niob tantal": {
+    "name": "BONDE b2b Niob & Tantal",
+    "updatedAt": "2026-12-08T05:00:49.474Z",
+    "deezer": null
+  },
+  "massagio": {
+    "name": "Massagio",
+    "updatedAt": "2026-12-08T05:00:50.188Z",
+    "deezer": {
+      "id": 67193772,
+      "link": "https://www.deezer.com/artist/67193772",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/a71bb39d707e635d102309218bdefb4d/250x250-000000-80-0-0.jpg",
+      "fans": 26,
+      "top": []
+    }
+  },
+  "spacer woman": {
+    "name": "Spacer Woman",
+    "updatedAt": "2026-12-08T05:00:50.907Z",
+    "deezer": {
+      "id": 243025741,
+      "link": "https://www.deezer.com/artist/243025741",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/3ffa6e397cd492d8fc54471a73bdb91f/250x250-000000-80-0-0.jpg",
+      "fans": 36,
+      "top": [
+        {
+          "title": "With Every Step",
+          "album": "With Every Step",
+          "link": "https://www.deezer.com/track/4224265142",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/3/d/0/43d9310ceaa42a0aab058050c4f1762a.mp3?hdnea=exp=1796706951~acl=/api/1/1/4/3/d/0/43d9310ceaa42a0aab058050c4f1762a.mp3*~data=user_id=0,application_id=42~hmac=4bbd95a506a3c42a22bfc31daa0874753543721732da17d623910de043f20e0b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/1bf2381207ee0ffda6b580e15eab1bf7/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "bambam": {
+    "name": "BamBam",
+    "updatedAt": "2026-12-08T05:00:51.532Z",
+    "deezer": {
+      "id": 496497,
+      "link": "https://www.deezer.com/artist/496497",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/bfe0212f3b42314286e40835cef7d63e/250x250-000000-80-0-0.jpg",
+      "fans": 13893,
+      "top": [
+        {
+          "title": "Dancing By Myself",
+          "album": "Dancing By Myself",
+          "link": "https://www.deezer.com/track/3542406771",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/3/6/0/136300286b07df0c8a434250a9a6cb34.mp3?hdnea=exp=1796706951~acl=/api/1/1/1/3/6/0/136300286b07df0c8a434250a9a6cb34.mp3*~data=user_id=0,application_id=42~hmac=3b8a94fee92eee0141d50083e94f9f2a557a8ff8e9c83ff5c94f59cc8832a0e0",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/27dabeafdca6f314d96673611003fb83/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Who Are You (Feat. SEULGI of Red Velvet)",
+          "album": "Who Are You",
+          "link": "https://www.deezer.com/track/1604137152",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/e/5/0/fe5fa05e3256141173de515d0e25f8e5.mp3?hdnea=exp=1796706951~acl=/api/1/1/f/e/5/0/fe5fa05e3256141173de515d0e25f8e5.mp3*~data=user_id=0,application_id=42~hmac=8c40ba2264d5ae58097b47f3330cb7437244b35befe3808c0dc742a476a0b57a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/094281aeb9b730638e978c0f1df691fe/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "CARRY YOU",
+          "album": "CARRY YOU",
+          "link": "https://www.deezer.com/track/3924445861",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/d/e/0/ede32744abc0780ea0a2cf5fc0be06e9.mp3?hdnea=exp=1796706951~acl=/api/1/1/e/d/e/0/ede32744abc0780ea0a2cf5fc0be06e9.mp3*~data=user_id=0,application_id=42~hmac=289669f81564ddc7238192ba558d09ea7cefde4304142620fca167dec5715522",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d9c0e3bd25a56daff4c0c0606dd2bcc3/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Slow Mo",
+          "album": "B",
+          "link": "https://www.deezer.com/track/1625083602",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/0/0/0/800ed9bcc9cf2136fa5afd1e89daf0f2.mp3?hdnea=exp=1796706951~acl=/api/1/1/8/0/0/0/800ed9bcc9cf2136fa5afd1e89daf0f2.mp3*~data=user_id=0,application_id=42~hmac=2a7f8c2180d14813f056a42bde950904686ce8f78974da152678f301635fd5cf",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/15a744a695f8454e928c0e3800497a63/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "LAST PARADE",
+          "album": "BAMESIS",
+          "link": "https://www.deezer.com/track/3362769191",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/4/5/0/745f653cb0633f44be33df1d42d92e49.mp3?hdnea=exp=1796706951~acl=/api/1/1/7/4/5/0/745f653cb0633f44be33df1d42d92e49.mp3*~data=user_id=0,application_id=42~hmac=46b120b358f9781ed2c807798601eb21941ffd85a1a66769ae5552d18758d6d4",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0a5971116a6478ce37bd1239e5a83c1e/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "breakbeat action": {
+    "name": "BreakBeat-Action",
+    "updatedAt": "2026-12-08T05:00:52.283Z",
+    "deezer": null
+  },
+  "break it down": {
+    "name": "Break it Down",
+    "updatedAt": "2026-12-08T05:00:52.809Z",
+    "deezer": {
+      "id": 10544171,
+      "link": "https://www.deezer.com/artist/10544171",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/6a29d2469220510f526abc7676c1ba28/250x250-000000-80-0-0.jpg",
+      "fans": 15,
+      "top": []
+    }
+  },
+  "eisbach callin": {
+    "name": "Eisbach Callin‘",
+    "updatedAt": "2026-12-08T05:00:53.692Z",
+    "deezer": null
+  },
+  "sustain": {
+    "name": "Sustain!",
+    "updatedAt": "2026-12-08T05:00:54.188Z",
+    "deezer": {
+      "id": 278787,
+      "link": "https://www.deezer.com/artist/278787",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/0d3fbafe5e65da602a92af2ad74b66c7/250x250-000000-80-0-0.jpg",
+      "fans": 291,
+      "top": []
+    }
+  },
+  "time tripping": {
+    "name": "Time Tripping",
+    "updatedAt": "2026-12-08T05:00:55.021Z",
+    "deezer": null
   }
 }
