@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:51:51.372Z",
+  "generatedAt": "2026-12-09T17:54:36.970Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -1234,33 +1234,6 @@
       ]
     },
     {
-      "id": "ra-2589621",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "ECHØR x Soho Stage",
-      "start": "23:00",
-      "end": "07:00",
-      "url": "https://ra.co/events/2589621",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-140061",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Hardgroove\""
-      ],
-      "artists": []
-    },
-    {
       "id": "ra-2598227",
       "source": "ra",
       "sources": [
@@ -1332,6 +1305,33 @@
           "url": null
         }
       ]
+    },
+    {
+      "id": "ra-2589621",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "ECHØR x Soho Stage",
+      "start": "23:00",
+      "end": "07:00",
+      "url": "https://ra.co/events/2589621",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-140061",
+      "genres": [
+        "Techno",
+        "Electro"
+      ],
+      "styles": [
+        "hardtechno"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Hardgroove\""
+      ],
+      "artists": []
     },
     {
       "id": "ra-2600935",
