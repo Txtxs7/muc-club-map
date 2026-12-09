@@ -199,7 +199,7 @@
   },
   "sandra gold": {
     "name": "Sandra Gold",
-    "updatedAt": "2026-11-06T20:33:26.078Z",
+    "updatedAt": "2026-12-09T01:52:04.542Z",
     "deezer": {
       "id": 4025781,
       "link": "https://www.deezer.com/artist/4025781",
@@ -5296,7 +5296,7 @@
   },
   "jan minnerup": {
     "name": "Jan Minnerup",
-    "updatedAt": "2026-11-08T20:29:18.925Z",
+    "updatedAt": "2026-12-09T01:52:03.671Z",
     "deezer": {
       "id": 263884551,
       "link": "https://www.deezer.com/artist/263884551",
@@ -8039,5 +8039,94 @@
     "name": "Time Tripping",
     "updatedAt": "2026-12-08T05:00:55.021Z",
     "deezer": null
+  },
+  "dj sonic": {
+    "name": "Dj Sonic",
+    "updatedAt": "2026-12-09T01:52:05.217Z",
+    "deezer": {
+      "id": 157193,
+      "link": "https://www.deezer.com/artist/157193",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/e874d969e3d1764deaa704b84b71cceb/250x250-000000-80-0-0.jpg",
+      "fans": 1554,
+      "top": []
+    }
+  },
+  "dj cvntface aka viscerale": {
+    "name": "DJ Cvntface aka Viscerale",
+    "updatedAt": "2026-12-09T01:52:06.061Z",
+    "deezer": null
+  },
+  "ema leo": {
+    "name": "Ema Leo",
+    "updatedAt": "2026-12-09T01:52:06.579Z",
+    "deezer": {
+      "id": 244529242,
+      "link": "https://www.deezer.com/artist/244529242",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/cb9694525ce95701c6c032e3b0d55fa8/250x250-000000-80-0-0.jpg",
+      "fans": 16,
+      "top": []
+    }
+  },
+  "icelipzz live": {
+    "name": "IceLipzz*live",
+    "updatedAt": "2026-12-09T01:52:07.216Z",
+    "deezer": null
+  },
+  "lealx": {
+    "name": "Lealx",
+    "updatedAt": "2026-12-09T01:52:07.688Z",
+    "deezer": null
+  },
+  "lous": {
+    "name": "LØUS",
+    "updatedAt": "2026-12-09T01:52:08.215Z",
+    "deezer": {
+      "id": 12378888,
+      "link": "https://www.deezer.com/artist/12378888",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/b7b36874d4bc04162b5e1bbf55e96b41/250x250-000000-80-0-0.jpg",
+      "fans": 398,
+      "top": [
+        {
+          "title": "Je ne sais pas (feat. Sfera Ebbasta)",
+          "album": "Je ne sais pas (feat. Sfera Ebbasta)",
+          "link": "https://www.deezer.com/track/1238376212",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/6/a/0/d6ab8f1f3b838cf7937140cfe3ea776c.mp3?hdnea=exp=1796782028~acl=/api/1/1/d/6/a/0/d6ab8f1f3b838cf7937140cfe3ea776c.mp3*~data=user_id=0,application_id=42~hmac=34337d396eb7ef475ed51a2b140ba509c3ccfbf830415be1e798f4fb0df9d92e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d9ca1aaa7b23b2f43fd73608c32267ac/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Dilemme (with tha Supreme & Mara Sattei)",
+          "album": "Dilemme (with tha Supreme & Mara Sattei)",
+          "link": "https://www.deezer.com/track/913543192",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/d/e/0/8de58157cfbc4264c79b3ded5013363c.mp3?hdnea=exp=1796782028~acl=/api/1/1/8/d/e/0/8de58157cfbc4264c79b3ded5013363c.mp3*~data=user_id=0,application_id=42~hmac=3e5f4a0efcc8ec310cb40d83c471dbf6b58d0e76743e5bf62e9e1fae9b7ded9c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6add64ec9c63e5b4d28f917649bf5307/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "La Rave",
+          "album": "La Rave",
+          "link": "https://www.deezer.com/track/995004592",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/a/1/0/3a19c610402c0888fc0526e03e45ee10.mp3?hdnea=exp=1796782028~acl=/api/1/1/3/a/1/0/3a19c610402c0888fc0526e03e45ee10.mp3*~data=user_id=0,application_id=42~hmac=e7daf3b8349fbe1e4990a4067996081bfb9b41843d9d002cdb3ed381ff98513f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/3516698bfd65327d418faff7fdf455dc/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "slushhkitten": {
+    "name": "Slushhkitten",
+    "updatedAt": "2026-12-09T01:52:08.922Z",
+    "deezer": {
+      "id": 90307292,
+      "link": "https://www.deezer.com/artist/90307292",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/09f2263f48a510e0e68690c860e6c25d/250x250-000000-80-0-0.jpg",
+      "fans": 21,
+      "top": [
+        {
+          "title": "scheissegal",
+          "album": "scheissegal",
+          "link": "https://www.deezer.com/track/2335141795",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/0/0/2c07c505028d1720d1c233149a6d5b7f.mp3?hdnea=exp=1796782029~acl=/api/1/1/2/c/0/0/2c07c505028d1720d1c233149a6d5b7f.mp3*~data=user_id=0,application_id=42~hmac=abfce9f6d47fe51cb16302fc50d259cdb5c27d7c6c5bd6e555261c2195cf8ed7",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/5c37f86aebcd947fe37b3e6240c0c320/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }

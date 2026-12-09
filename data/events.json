@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:00:37.309Z",
+  "generatedAt": "2026-12-09T01:51:51.372Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -70,15 +70,6 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
-    "ra-269143": {
-      "id": "ra-269143",
-      "name": "Kade",
-      "address": "Grasmeierstraße 23, München, 80805, Germany",
-      "url": "https://ra.co/clubs/269143",
-      "lat": 48.181834,
-      "lng": 11.611488,
-      "distanceKm": 6
-    },
     "ra-140061": {
       "id": "ra-140061",
       "name": "Soho Stage",
@@ -87,6 +78,15 @@
       "lat": 48.370943,
       "lng": 10.893155,
       "distanceKm": 57
+    },
+    "ra-269143": {
+      "id": "ra-269143",
+      "name": "Kade",
+      "address": "Grasmeierstraße 23, München, 80805, Germany",
+      "url": "https://ra.co/clubs/269143",
+      "lat": 48.181834,
+      "lng": 11.611488,
+      "distanceKm": 6
     },
     "ra-308122": {
       "id": "ra-308122",
@@ -1754,6 +1754,45 @@
       ]
     },
     {
+      "id": "ra-2600948",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-27",
+      "title": "HO-HO-HOLY HOMIES",
+      "start": "02:00",
+      "end": "11:00",
+      "url": "https://ra.co/events/2600948",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "sandra gold",
+          "name": "Sandra Gold",
+          "url": "https://ra.co/dj/sandragold",
+          "ig": "housedjane"
+        },
+        {
+          "key": "dj sonic",
+          "name": "Dj Sonic",
+          "url": "https://ra.co/dj/djsonic"
+        }
+      ]
+    },
+    {
       "id": "ra-2584901",
       "source": "ra",
       "sources": [
@@ -1999,6 +2038,61 @@
         {
           "key": "time tripping",
           "name": "Time Tripping",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "tio-rotesonne-ngH8Wgct",
+      "source": "ticket.io",
+      "sources": [
+        "rotesonne.ticket.io"
+      ],
+      "date": "2027-01-05",
+      "title": "Rote Sonne x Gabber Industries Berlin w/ DJ Cvntface aka Viscerale | Ema Leo | IceLipzz*live | Lealx | LØUS | Slushhkitten",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://rotesonne.ticket.io/ngH8Wgct/",
+      "igUrl": null,
+      "flyer": "https://cdn.ticket.io/companies/kbaxtQHy/events/ngH8Wgct/img/holder-1080.jpg?2f951298",
+      "venueId": "known-rote-sonne",
+      "genres": [],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Gabber\""
+      ],
+      "artists": [
+        {
+          "key": "dj cvntface aka viscerale",
+          "name": "DJ Cvntface aka Viscerale",
+          "url": null
+        },
+        {
+          "key": "ema leo",
+          "name": "Ema Leo",
+          "url": null
+        },
+        {
+          "key": "icelipzz live",
+          "name": "IceLipzz*live",
+          "url": null
+        },
+        {
+          "key": "lealx",
+          "name": "Lealx",
+          "url": null
+        },
+        {
+          "key": "lous",
+          "name": "LØUS",
+          "url": null
+        },
+        {
+          "key": "slushhkitten",
+          "name": "Slushhkitten",
           "url": null
         }
       ]
