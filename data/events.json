@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:54:36.970Z",
+  "generatedAt": "2026-12-10T19:40:19.438Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -2039,6 +2039,55 @@
           "key": "time tripping",
           "name": "Time Tripping",
           "url": null
+        }
+      ]
+    },
+    {
+      "id": "ra-2605978",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-05",
+      "title": "Sachsentrance Showcase",
+      "start": "22:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2605978",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-bahnwaerter-thiel",
+      "genres": [],
+      "styles": [
+        "hardtechno",
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"Hardtekk\"",
+        "Stichwort: \"Harddance\""
+      ],
+      "artists": [
+        {
+          "key": "die tektonische plattenverschiebung",
+          "name": "Die Tektonische Plattenverschiebung",
+          "url": "https://ra.co/dj/dietektonischeplattenverschiebung",
+          "ig": "tekto_tekto"
+        },
+        {
+          "key": "karlo kurbel",
+          "name": "Karlo Kurbel",
+          "url": "https://ra.co/dj/karlokurbel"
+        },
+        {
+          "key": "raverpik",
+          "name": "RaverPik",
+          "url": "https://ra.co/dj/raverpik",
+          "ig": "raverpik"
+        },
+        {
+          "key": "the jakob sister",
+          "name": "The Jakob Sister",
+          "url": "https://ra.co/dj/thejakobsister"
         }
       ]
     },

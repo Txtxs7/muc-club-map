@@ -8128,5 +8128,35 @@
         }
       ]
     }
+  },
+  "raverpik": {
+    "name": "RaverPik",
+    "updatedAt": "2026-12-10T19:40:32.456Z",
+    "deezer": {
+      "id": 356998892,
+      "link": "https://www.deezer.com/artist/356998892",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/cca6cb6946e0ff955723750160ea8cca/250x250-000000-80-0-0.jpg",
+      "fans": 3,
+      "top": []
+    }
+  },
+  "the jakob sister": {
+    "name": "The Jakob Sister",
+    "updatedAt": "2026-12-10T19:40:33.545Z",
+    "deezer": {
+      "id": 244902772,
+      "link": "https://www.deezer.com/artist/244902772",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d38a8c9d0a93cd743c6e339496e8de7f/250x250-000000-80-0-0.jpg",
+      "fans": 16,
+      "top": [
+        {
+          "title": "CRU€L",
+          "album": "CRU€L",
+          "link": "https://www.deezer.com/track/3315669971",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/e/2/0/ce2817c8dbdd2185dd370078518d8a22.mp3?hdnea=exp=1796932533~acl=/api/1/1/c/e/2/0/ce2817c8dbdd2185dd370078518d8a22.mp3*~data=user_id=0,application_id=42~hmac=bec56a193f296f3c7da729126f35a5408ce75005d4164c4d4a14567b0704da3b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d38a8c9d0a93cd743c6e339496e8de7f/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }
