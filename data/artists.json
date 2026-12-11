@@ -5493,8 +5493,14 @@
   },
   "gaaston": {
     "name": "Gaaston",
-    "updatedAt": "2026-11-11T11:52:58.703Z",
-    "deezer": null
+    "updatedAt": "2026-12-11T20:50:43.431Z",
+    "deezer": {
+      "id": 189749347,
+      "link": "https://www.deezer.com/artist/189749347",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/03bad79c669d4defc7421a38ac982466/250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
+    }
   },
   "adou": {
     "name": "Adou",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:40:19.438Z",
+  "generatedAt": "2026-12-11T20:50:29.056Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-bahnwaerter-thiel": {
-      "id": "known-bahnwaerter-thiel",
-      "name": "Bahnwärter Thiel",
-      "address": "Tumblingerstraße 29, 80333 München",
-      "url": "https://ra.co/clubs/112682",
-      "lat": 48.123198,
-      "lng": 11.554813,
-      "distanceKm": 2
-    },
     "ra-6828": {
       "id": "ra-6828",
       "name": "Pacha",
@@ -70,15 +61,6 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
-    "ra-140061": {
-      "id": "ra-140061",
-      "name": "Soho Stage",
-      "address": "Ludwigstraße 34, 86152 Augsburg, Germany",
-      "url": "https://ra.co/clubs/140061",
-      "lat": 48.370943,
-      "lng": 10.893155,
-      "distanceKm": 57
-    },
     "ra-269143": {
       "id": "ra-269143",
       "name": "Kade",
@@ -87,6 +69,15 @@
       "lat": 48.181834,
       "lng": 11.611488,
       "distanceKm": 6
+    },
+    "ra-140061": {
+      "id": "ra-140061",
+      "name": "Soho Stage",
+      "address": "Ludwigstraße 34, 86152 Augsburg, Germany",
+      "url": "https://ra.co/clubs/140061",
+      "lat": 48.370943,
+      "lng": 10.893155,
+      "distanceKm": 57
     },
     "ra-308122": {
       "id": "ra-308122",
@@ -114,6 +105,15 @@
       "lat": 48.159515,
       "lng": 11.549886,
       "distanceKm": 3
+    },
+    "known-bahnwaerter-thiel": {
+      "id": "known-bahnwaerter-thiel",
+      "name": "Bahnwärter Thiel",
+      "address": "Tumblingerstraße 29, 80333 München",
+      "url": "https://ra.co/clubs/112682",
+      "lat": 48.123198,
+      "lng": 11.554813,
+      "distanceKm": 2
     },
     "ra-8425": {
       "id": "ra-8425",
@@ -207,41 +207,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2581666",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-10",
-      "title": "135+ mit 1 CB & Psyfuck",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2581666",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-bahnwaerter-thiel",
-      "genres": [],
-      "styles": [
-        "uptempo"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"135+\""
-      ],
-      "artists": [
-        {
-          "key": "s k y",
-          "name": "S K Y",
-          "url": "https://ra.co/dj/sky-us"
-        },
-        {
-          "key": "pnk pnthr",
-          "name": "pnk pnthr",
-          "url": "https://ra.co/dj/pnkpnthr"
-        }
-      ]
-    },
     {
       "id": "ra-2600653",
       "source": "ra",
@@ -1263,7 +1228,8 @@
         {
           "key": "cargo",
           "name": "CARGO",
-          "url": "https://ra.co/dj/cargo"
+          "url": "https://ra.co/dj/cargo-2",
+          "ig": "cargo.dj"
         },
         {
           "key": "jacky ickx",
@@ -1841,11 +1807,6 @@
           "name": "Lazykid",
           "url": "https://ra.co/dj/lazykid",
           "ig": "lazykid.music"
-        },
-        {
-          "key": "o h m",
-          "name": "O/H/M",
-          "url": "https://ra.co/dj/ohm-de"
         },
         {
           "key": "rad lez",
