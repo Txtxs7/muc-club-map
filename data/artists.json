@@ -5606,106 +5606,106 @@
   },
   "moonbootica": {
     "name": "Moonbootica",
-    "updatedAt": "2026-11-12T12:43:01.396Z",
+    "updatedAt": "2026-12-12T19:38:36.581Z",
     "deezer": {
       "id": 4209,
       "link": "https://www.deezer.com/artist/4209",
       "picture": "https://cdn-images.dzcdn.net/images/artist/62d1e5b4f3a00abf2dd71e8d55aa50ee/250x250-000000-80-0-0.jpg",
-      "fans": 17503,
+      "fans": 17549,
       "top": [
+        {
+          "title": "These Days Are Gone",
+          "album": "Shine",
+          "link": "https://www.deezer.com/track/3268425911",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/c/4/0/ac451014af0b598386e611fc5fafacc1.mp3?hdnea=exp=1797105217~acl=/api/1/1/a/c/4/0/ac451014af0b598386e611fc5fafacc1.mp3*~data=user_id=0,application_id=42~hmac=a45a24a6f9d057e1b4deec6bbc0230118b836cffa11f979c5d9c7f89675a1855",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/bcbdde615ed58e491b317cc0b8afd7ed/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Bullet",
+          "album": "Bullet",
+          "link": "https://www.deezer.com/track/3785318072",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/e/0/dde37159cdfadab9ab603fca3d59171b.mp3?hdnea=exp=1797105217~acl=/api/1/1/d/d/e/0/dde37159cdfadab9ab603fca3d59171b.mp3*~data=user_id=0,application_id=42~hmac=0e2394bcd2151f5a5dd0c784b697ee8f0ba86cf4b58e7caa736b45db607f2bf4",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6dcacd0c314af2747b39d9751974678e/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Laminar (Moonbootica Remix)",
+          "album": "Laminar",
+          "link": "https://www.deezer.com/track/2295652015",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/6/d/0/06dae7b5216bbdbbecdb5d7ef40c52ce.mp3?hdnea=exp=1797105217~acl=/api/1/1/0/6/d/0/06dae7b5216bbdbbecdb5d7ef40c52ce.mp3*~data=user_id=0,application_id=42~hmac=1145f29b3dfab63298c728b10ceb15c97436b0c40126c2ba5c8e19fe709c1116",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/8e05b442f309b81d22922312dee59648/56x56-000000-80-0-0.jpg"
+        },
         {
           "title": "Frustrated",
           "album": "Frustrated",
           "link": "https://www.deezer.com/track/1989071277",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/2/0/8f219aeebc5101ae858c6dbbbea72713.mp3?hdnea=exp=1794488281~acl=/api/1/1/8/f/2/0/8f219aeebc5101ae858c6dbbbea72713.mp3*~data=user_id=0,application_id=42~hmac=861e8dcaac16e3688d3d997d7e06c81ad12408535b2ed2ead9cba2ec3c8e23fc",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/f/2/0/8f219aeebc5101ae858c6dbbbea72713.mp3?hdnea=exp=1797105217~acl=/api/1/1/8/f/2/0/8f219aeebc5101ae858c6dbbbea72713.mp3*~data=user_id=0,application_id=42~hmac=f28ac43c8ceed60b0cf6ed091fca467db06fa306f9170e72413edd4b6f3d70e7",
           "cover": "https://cdn-images.dzcdn.net/images/cover/e829303cbe7d8bb7d7007324637cee51/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "Lost & Found",
-          "album": "Future",
-          "link": "https://www.deezer.com/track/476934622",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/8/0/9d89e8c95d7ec8b8093ff9e6debb2c9a.mp3?hdnea=exp=1794488281~acl=/api/1/1/9/d/8/0/9d89e8c95d7ec8b8093ff9e6debb2c9a.mp3*~data=user_id=0,application_id=42~hmac=b15bd52903bc800e749dcd6b34401738929291a342d6b5fcdc4da43e24c2b319",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/567d96fb4c6a3f5194b60de83f31446f/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "June",
-          "album": "Moonbootica",
-          "link": "https://www.deezer.com/track/3268455661",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/a/d/0/cad89e48977523adf3624f838db98ddb.mp3?hdnea=exp=1794488281~acl=/api/1/1/c/a/d/0/cad89e48977523adf3624f838db98ddb.mp3*~data=user_id=0,application_id=42~hmac=ca2fcc71a7410bbb986b335573e655aca4645e45f9e3b45b16cd0cea5a126e4c",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/48242c9214da61f90cfd23ccc7396882/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Lost & Found (Edit)",
-          "album": "Lost & Found",
-          "link": "https://www.deezer.com/track/472545712",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/a/0/4baf8654a8e1b3334c4b89f3a6e2816f.mp3?hdnea=exp=1794488281~acl=/api/1/1/4/b/a/0/4baf8654a8e1b3334c4b89f3a6e2816f.mp3*~data=user_id=0,application_id=42~hmac=869e420afd01349ca8d8b296d755fd27b35da42659bec1590dbc604518e9640e",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/912dc878121a49bd5d10e0778d3ef9d0/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Hibernating (Extended)",
-          "album": "Hibernating",
-          "link": "https://www.deezer.com/track/1989069867",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/b/8/0/3b81ce58ba4d378c4cb959a98eefe9ce.mp3?hdnea=exp=1794488281~acl=/api/1/1/3/b/8/0/3b81ce58ba4d378c4cb959a98eefe9ce.mp3*~data=user_id=0,application_id=42~hmac=38fb5c21867ee5ed154dd0f847d0198be742072c1be9c5092dab959e36469509",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/15519a60b31396ff0147e745eb3767fa/56x56-000000-80-0-0.jpg"
+          "album": "Lost & Found (Remixes)",
+          "link": "https://www.deezer.com/track/487915172",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/8/0/9d89e8c95d7ec8b8093ff9e6debb2c9a.mp3?hdnea=exp=1797105217~acl=/api/1/1/9/d/8/0/9d89e8c95d7ec8b8093ff9e6debb2c9a.mp3*~data=user_id=0,application_id=42~hmac=8a2bbd17d9259e745a00c290a14ee90ec0fe2b25cd693a10d3b6a4df79958717",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/15ae23e7a0573a27b123458c781eb9c3/56x56-000000-80-0-0.jpg"
         }
       ]
     }
   },
   "tom novy": {
     "name": "Tom Novy",
-    "updatedAt": "2026-11-12T12:43:02.299Z",
+    "updatedAt": "2026-12-12T19:38:37.456Z",
     "deezer": {
       "id": 767,
       "link": "https://www.deezer.com/artist/767",
       "picture": "https://cdn-images.dzcdn.net/images/artist/e2f2e47712c28b9a10afee53974e166d/250x250-000000-80-0-0.jpg",
-      "fans": 12974,
+      "fans": 13017,
       "top": [
         {
-          "title": "The Right Time",
-          "album": "The Right Time",
-          "link": "https://www.deezer.com/track/4350352812",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/0/6/0/d06b09bffbefc04b0b04c3761519f271.mp3?hdnea=exp=1794488282~acl=/api/1/1/d/0/6/0/d06b09bffbefc04b0b04c3761519f271.mp3*~data=user_id=0,application_id=42~hmac=191488943e34a7e6a111b4bae3e22cddf84ce62bdbe0ef1bb0ec337ab75881ff",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4725a700164bb771b7008f3982d84eae/56x56-000000-80-0-0.jpg"
+          "title": "Your Body (feat. Michael Marshall) (Cat Dealers Radio Edit)",
+          "album": "Your Body (Cat Dealers Remix)",
+          "link": "https://www.deezer.com/track/2126764997",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/8/0/b58abf21a92db52a93afa5d0b38ca6e1.mp3?hdnea=exp=1797105217~acl=/api/1/1/b/5/8/0/b58abf21a92db52a93afa5d0b38ca6e1.mp3*~data=user_id=0,application_id=42~hmac=9d1d486d12707fdb45efab8fe56771261a39dd39e7681ad3c77a43ab7e0a3c75",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6fadb3f6427dbffca725afbec5699e87/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Now or Never (feat. Lima) (Radio Edit)",
-          "album": "Now or Never (feat. Lima)",
-          "link": "https://www.deezer.com/track/2045358497",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/e/0/20e0d55511baef1aa5856cc3374caab6.mp3?hdnea=exp=1794488282~acl=/api/1/1/2/0/e/0/20e0d55511baef1aa5856cc3374caab6.mp3*~data=user_id=0,application_id=42~hmac=139d12c3f9e7fcdf1daa8f6399c59b79586579ed231c5507dcc16e6a98dd778a",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/c418ca67e3eb315059229e0ef5381b16/56x56-000000-80-0-0.jpg"
+          "title": "Feel You Again",
+          "album": "Feel You Again",
+          "link": "https://www.deezer.com/track/4407625661",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/e/f/0/befebd02726db2cbca5178d15ed5d746.mp3?hdnea=exp=1797105217~acl=/api/1/1/b/e/f/0/befebd02726db2cbca5178d15ed5d746.mp3*~data=user_id=0,application_id=42~hmac=ffbb1a817221ec47c5331423ea44c33f15356af687423e7dddfef8ddba8df269",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2805691f42ae1d6b5a0066eac10fbf1d/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Your Body (feat. Michael Marshall) (Radio Edit)",
-          "album": "Superstar",
-          "link": "https://www.deezer.com/track/2045622767",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/2/0/1223b37cab6fc84652b8d058f6cbbc0c.mp3?hdnea=exp=1794488282~acl=/api/1/1/1/2/2/0/1223b37cab6fc84652b8d058f6cbbc0c.mp3*~data=user_id=0,application_id=42~hmac=90fe3d614aa3321c55de9295a49511819bd26ade5286358226ca2b31275a4d01",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/b7304df81b3a761b173045855f91db66/56x56-000000-80-0-0.jpg"
+          "title": "Ready Or Not",
+          "album": "Ready Or Not",
+          "link": "https://www.deezer.com/track/2340889355",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/d/0/d5d63747fbae9d92cdbcc3e4289d6187.mp3?hdnea=exp=1797105217~acl=/api/1/1/d/5/d/0/d5d63747fbae9d92cdbcc3e4289d6187.mp3*~data=user_id=0,application_id=42~hmac=211dfb016f2c823dd379a80dc065412a489c424a4c0f549b2142fc4e694014ec",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/23e178efbc26e081ff432ed19578ac1a/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "Your Body (feat. Michael Marshall)",
           "album": "Your Body (feat. Michael Marshall)",
           "link": "https://www.deezer.com/track/69335956",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/b/0/9abe615f164d861de070d6d6d3e706e8.mp3?hdnea=exp=1794488282~acl=/api/1/1/9/a/b/0/9abe615f164d861de070d6d6d3e706e8.mp3*~data=user_id=0,application_id=42~hmac=cc939d185e45b730a5a04315a6e1df450495e699b9b74efbafe69b6ea7567970",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/a/b/0/9abe615f164d861de070d6d6d3e706e8.mp3?hdnea=exp=1797105217~acl=/api/1/1/9/a/b/0/9abe615f164d861de070d6d6d3e706e8.mp3*~data=user_id=0,application_id=42~hmac=4cb5c92ec75e126bfea7d237925578468d57cb02f0ab35ae263cc9e6fc0ab600",
           "cover": "https://cdn-images.dzcdn.net/images/cover/ea439525681d83e602ee8e09991e3f85/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Smoke Dis (Radio Edit)",
-          "album": "Retrospective",
-          "link": "https://www.deezer.com/track/2045632997",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/8/6/0/7860c2b829ee4df5e44f871317983bba.mp3?hdnea=exp=1794488282~acl=/api/1/1/7/8/6/0/7860c2b829ee4df5e44f871317983bba.mp3*~data=user_id=0,application_id=42~hmac=220b6c5a514e54952794882230adf12c2b1d3b9ee04b5f4c72c8b0693044160c",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/886bd49aa30008dbbb4111833e34c6e2/56x56-000000-80-0-0.jpg"
+          "title": "Disco Wsn",
+          "album": "Mistral Beach Club Summer 2026",
+          "link": "https://www.deezer.com/track/3946390681",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/3/3/0/733d7b8e8050f8134226907d1298cdd6.mp3?hdnea=exp=1797105217~acl=/api/1/1/7/3/3/0/733d7b8e8050f8134226907d1298cdd6.mp3*~data=user_id=0,application_id=42~hmac=e448af10f7d2851fdd6e56771499a09dfb2c3bf4f29d06ff91276f6d6908306d",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/3b889572efeb7769d66b93adfcaeb50d/56x56-000000-80-0-0.jpg"
         }
       ]
     }
   },
   "b zey": {
     "name": "B-ZEY",
-    "updatedAt": "2026-11-12T12:43:03.118Z",
+    "updatedAt": "2026-12-12T19:38:38.160Z",
     "deezer": {
       "id": 277341551,
       "link": "https://www.deezer.com/artist/277341551",
       "picture": "https://cdn-images.dzcdn.net/images/artist/5fbd958b34137edfbacf26869b278a70/250x250-000000-80-0-0.jpg",
-      "fans": 10,
+      "fans": 11,
       "top": []
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:50:29.056Z",
+  "generatedAt": "2026-12-12T19:38:22.042Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,33 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "ra-6828": {
-      "id": "ra-6828",
-      "name": "Pacha",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/6828",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "known-tonhalle": {
       "id": "known-tonhalle",
       "name": "Tonhalle München",
@@ -50,6 +23,15 @@
       "url": "https://ra.co/clubs/302632",
       "lat": 48.1281,
       "lng": 11.6295,
+      "distanceKm": 4
+    },
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
       "distanceKm": 4
     },
     "known-rote-sonne": {
@@ -87,6 +69,15 @@
       "lat": 48.467506,
       "lng": 11.937939,
       "distanceKm": 45
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
     },
     "ra-118360": {
       "id": "ra-118360",
@@ -207,129 +198,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600653",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-11",
-      "title": "ISARBASS",
-      "start": "21:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600653",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Unterwelt\""
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2520640",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-11",
-      "title": "World League with Sven Väth",
-      "start": "22:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2520640",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-6828",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "sven vath",
-          "name": "Sven Vath",
-          "url": "https://ra.co/dj/svenvath",
-          "ig": "svenvaeth_official"
-        },
-        {
-          "key": "maurizio schmitz",
-          "name": "Maurizio Schmitz",
-          "url": "https://ra.co/dj/maurizioschmitz",
-          "ig": "maurizioschmitz"
-        }
-      ]
-    },
-    {
-      "id": "rs-qzb-gest-mc-resc-casco-cyklos-millen",
-      "source": "rotesonne",
-      "sources": [
-        "Rote Sonne"
-      ],
-      "date": "2026-12-11",
-      "title": "SUSTAIN! Club Night w/ QZB, GEST, MC RESC, CASCO, CYKLOS, MILLEN",
-      "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/N30qJAXW/",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "qzb",
-          "name": "QZB",
-          "url": null
-        },
-        {
-          "key": "gest",
-          "name": "GEST",
-          "url": null
-        },
-        {
-          "key": "mc resc",
-          "name": "MC RESC",
-          "url": null
-        },
-        {
-          "key": "casco",
-          "name": "CASCO",
-          "url": null
-        },
-        {
-          "key": "cyklos",
-          "name": "CYKLOS",
-          "url": null
-        },
-        {
-          "key": "millen",
-          "name": "MILLEN",
-          "url": null
-        }
-      ]
-    },
     {
       "id": "ra-2601043",
       "source": "ra",
