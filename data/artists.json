@@ -809,47 +809,47 @@
   },
   "l a x": {
     "name": "L.A.X",
-    "updatedAt": "2026-11-06T20:33:41.797Z",
+    "updatedAt": "2026-12-13T19:04:10.286Z",
     "deezer": {
       "id": 5533863,
       "link": "https://www.deezer.com/artist/5533863",
       "picture": "https://cdn-images.dzcdn.net/images/artist/274275a8c1cf33dadd54534eebd555da/250x250-000000-80-0-0.jpg",
-      "fans": 7852,
+      "fans": 7957,
       "top": [
-        {
-          "title": "Sempe",
-          "album": "ZaZa Vibes",
-          "link": "https://www.deezer.com/track/1087333292",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/3/0/c239f38af1967bb24b92d29605202d27.mp3?hdnea=exp=1793998122~acl=/api/1/1/c/2/3/0/c239f38af1967bb24b92d29605202d27.mp3*~data=user_id=0,application_id=42~hmac=93e6ac08fc0d0b9ed6066c74ccf2db995b0184a3be8f09a78dd1644738430638",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/20a1c65dd00cb6ccfcf570b45234ab46/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "OMO TI O COMMON II",
-          "album": "SOUNDBENDER",
-          "link": "https://www.deezer.com/track/4291625082",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/4/0/4b46e33216dc08b6c5b93b73145629c1.mp3?hdnea=exp=1793998122~acl=/api/1/1/4/b/4/0/4b46e33216dc08b6c5b93b73145629c1.mp3*~data=user_id=0,application_id=42~hmac=bc046ed02fbd1ef790c155707a2d4584c2999fc15e1103dc0806201f4f413f66",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/e229306a5510faa5c0d489b4e67e2883/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "IYAWO",
-          "album": "IYAWO",
-          "link": "https://www.deezer.com/track/4317686952",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/4/2/0/c423117daf45874605be756c6ba36dea.mp3?hdnea=exp=1793998122~acl=/api/1/1/c/4/2/0/c423117daf45874605be756c6ba36dea.mp3*~data=user_id=0,application_id=42~hmac=8ce2b4e40676d9d5bc744d656404151d46e8eb478b55ff4899ac4614a8da6691",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/882c806f1dca39423d3c72d81ea286c4/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Belinda",
-          "album": "Belinda",
-          "link": "https://www.deezer.com/track/3567777901",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/6/e/0/e6e149525f56660645e94fd857edd614.mp3?hdnea=exp=1793998122~acl=/api/1/1/e/6/e/0/e6e149525f56660645e94fd857edd614.mp3*~data=user_id=0,application_id=42~hmac=36758829e578c8da8a8ad9f6378788151079efc3e74bb40a56337a6c908bcc6d",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/3de72e60e894100b1a988b3fcba57d6a/56x56-000000-80-0-0.jpg"
-        },
         {
           "title": "Zaza",
           "album": "Zaza",
           "link": "https://www.deezer.com/track/2160312017",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/3/0/d13f2f878298ceda350421a77453958e.mp3?hdnea=exp=1793998122~acl=/api/1/1/d/1/3/0/d13f2f878298ceda350421a77453958e.mp3*~data=user_id=0,application_id=42~hmac=4e68d077c3783a00efd428f1bf1a4bf0414ae7185ad51d72c13166a27614008c",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/1/3/0/d13f2f878298ceda350421a77453958e.mp3?hdnea=exp=1797189550~acl=/api/1/1/d/1/3/0/d13f2f878298ceda350421a77453958e.mp3*~data=user_id=0,application_id=42~hmac=980b097b42e9d8a830177fff6cda4bf265f5550f956ad88006dfe94be745c71e",
           "cover": "https://cdn-images.dzcdn.net/images/cover/f324acb809a57a96fe0390ea3c5a670c/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Sempe",
+          "album": "ZaZa Vibes",
+          "link": "https://www.deezer.com/track/1087333292",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/2/3/0/c239f38af1967bb24b92d29605202d27.mp3?hdnea=exp=1797189550~acl=/api/1/1/c/2/3/0/c239f38af1967bb24b92d29605202d27.mp3*~data=user_id=0,application_id=42~hmac=550eaeee9c946ed51b6ea14356d75ba2578f87e5beb4dcf1f09a184c92e5b80b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/20a1c65dd00cb6ccfcf570b45234ab46/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Scenes",
+          "album": "Scenes",
+          "link": "https://www.deezer.com/track/3573527231",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/5/0/525101d79dd2f1b1a5bc86cd13f577d1.mp3?hdnea=exp=1797189550~acl=/api/1/1/5/2/5/0/525101d79dd2f1b1a5bc86cd13f577d1.mp3*~data=user_id=0,application_id=42~hmac=07396124ac35bb7cc9f94f4e1fed12aaf7eab59704e029faf6a3ffb0aa6cd9e8",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/54d92ab29fdc9b47e1039fcf7606e421/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Bolonese",
+          "album": "The Only Lover Boy Left (TOLBL)",
+          "link": "https://www.deezer.com/track/4357707582",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/f/0/0/ff031cec6608ea01f8d359159a27fb5b.mp3?hdnea=exp=1797189550~acl=/api/1/1/f/f/0/0/ff031cec6608ea01f8d359159a27fb5b.mp3*~data=user_id=0,application_id=42~hmac=af49c5416a5392f3b34530d141ddaa392ecf188d2a63b135568b95c44bf08841",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/caa4323fb463b127322353e380739ec0/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Run Away",
+          "album": "Run Away",
+          "link": "https://www.deezer.com/track/348186681",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/d/c/0/bdc49bfbcea3b172a1a6220ca9d13f1a.mp3?hdnea=exp=1797189550~acl=/api/1/1/b/d/c/0/bdc49bfbcea3b172a1a6220ca9d13f1a.mp3*~data=user_id=0,application_id=42~hmac=6c067cf47dc5beecb8862ef4836921ec7cc4d4fdd81178ae9132e99944704f2f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/af0ed2fa668c03133bdafd1df4a27801/56x56-000000-80-0-0.jpg"
         }
       ]
     }
@@ -5377,7 +5377,7 @@
   },
   "subcutan": {
     "name": "subcutan",
-    "updatedAt": "2026-11-08T20:29:21.335Z",
+    "updatedAt": "2026-12-13T19:04:12.089Z",
     "deezer": null
   },
   "vaneska": {
@@ -8164,5 +8164,57 @@
         }
       ]
     }
+  },
+  "tona": {
+    "name": "TONA",
+    "updatedAt": "2026-12-13T19:04:11.240Z",
+    "deezer": {
+      "id": 1075556,
+      "link": "https://www.deezer.com/artist/1075556",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/aa7ee539973e6b6087cf956032cfb7a1/250x250-000000-80-0-0.jpg",
+      "fans": 186,
+      "top": [
+        {
+          "title": "Pajala Sunrise",
+          "album": "Pajala Sunrise",
+          "link": "https://www.deezer.com/track/3416971421",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/a/6/0/da66f8c4f9d957d910ef5d6179c1f3e0.mp3?hdnea=exp=1797189551~acl=/api/1/1/d/a/6/0/da66f8c4f9d957d910ef5d6179c1f3e0.mp3*~data=user_id=0,application_id=42~hmac=13639945402a71ee7c2aa75191e6b22b936191ce23998cbe9d10fcd7d4061ff7",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/656454b87df99c479917c3129c448c25/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Loosie",
+          "album": "Loosie",
+          "link": "https://www.deezer.com/track/4039600741",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/a/0/07a5820bc57d29ffa4b6cb25d41961c5.mp3?hdnea=exp=1797189551~acl=/api/1/1/0/7/a/0/07a5820bc57d29ffa4b6cb25d41961c5.mp3*~data=user_id=0,application_id=42~hmac=2376e17b8aeda22759266805abd47680683f976e82eb5ccca63f641ddb71169c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/a1df49b53a3bdfb9ef1eb207e97fd428/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Sniff",
+          "album": "Benefits",
+          "link": "https://www.deezer.com/track/2260203777",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/2/3/0/12361c360750952127fc0d7115af8add.mp3?hdnea=exp=1797189551~acl=/api/1/1/1/2/3/0/12361c360750952127fc0d7115af8add.mp3*~data=user_id=0,application_id=42~hmac=055c3be7e3de6ce0fc942c3434c9c68d3bde6e5cd00481a1cf2888e89fea00f9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2efb593de28d7e8a019427367f4bcc6a/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "U Know It",
+          "album": "The Lost Sessions part 3",
+          "link": "https://www.deezer.com/track/738157552",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/a/a/0/7aaafd95fa041d6a980d35d7101360f9.mp3?hdnea=exp=1797189551~acl=/api/1/1/7/a/a/0/7aaafd95fa041d6a980d35d7101360f9.mp3*~data=user_id=0,application_id=42~hmac=6ea241b42e5916ed980ae51519ce169875351a2d27b132aaabf9edf2c93c4c14",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/76de7cb9b10421315eb53c8a4b99d885/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Paradiset",
+          "album": "Paradiset",
+          "link": "https://www.deezer.com/track/3259049191",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/3/d/0/a3d731711f4af9617a299b374586a895.mp3?hdnea=exp=1797189551~acl=/api/1/1/a/3/d/0/a3d731711f4af9617a299b374586a895.mp3*~data=user_id=0,application_id=42~hmac=a817b0a56491738b51634c93692a4c3e1c1141f23cd8736822da346196667c4b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/2a12c43bc1701ce8008a55ce948a1d8f/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "stutzi": {
+    "name": "Stutzi",
+    "updatedAt": "2026-12-13T19:04:12.762Z",
+    "deezer": null
   }
 }

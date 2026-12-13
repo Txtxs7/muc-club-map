@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:38:22.042Z",
+  "generatedAt": "2026-12-13T19:03:56.726Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,69 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-tonhalle": {
-      "id": "known-tonhalle",
-      "name": "Tonhalle München",
-      "address": "Ateliertrasse 24, 81671 München",
-      "url": "https://ra.co/clubs/227774",
-      "lat": 48.12472,
-      "lng": 11.60611,
-      "distanceKm": 3
-    },
-    "known-printhouse": {
-      "id": "known-printhouse",
-      "name": "Printhouse München",
-      "address": "Dessauerstrasse 10, 80992 München",
-      "url": "https://ra.co/clubs/302632",
-      "lat": 48.1281,
-      "lng": 11.6295,
-      "distanceKm": 4
-    },
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "ra-269143": {
-      "id": "ra-269143",
-      "name": "Kade",
-      "address": "Grasmeierstraße 23, München, 80805, Germany",
-      "url": "https://ra.co/clubs/269143",
-      "lat": 48.181834,
-      "lng": 11.611488,
-      "distanceKm": 6
-    },
-    "ra-140061": {
-      "id": "ra-140061",
-      "name": "Soho Stage",
-      "address": "Ludwigstraße 34, 86152 Augsburg, Germany",
-      "url": "https://ra.co/clubs/140061",
-      "lat": 48.370943,
-      "lng": 10.893155,
-      "distanceKm": 57
-    },
-    "ra-308122": {
-      "id": "ra-308122",
-      "name": "Larifari",
-      "address": "Auf dem Gries 4, 85368 Moosburg an der Isar",
-      "url": "https://ra.co/clubs/308122",
-      "lat": 48.467506,
-      "lng": 11.937939,
-      "distanceKm": 45
-    },
     "known-palais": {
       "id": "known-palais",
       "name": "Palais Club",
@@ -106,6 +43,24 @@
       "lng": 11.554813,
       "distanceKm": 2
     },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
+    },
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
+      "distanceKm": 4
+    },
     "ra-8425": {
       "id": "ra-8425",
       "name": "Kesselhaus",
@@ -114,6 +69,15 @@
       "lat": 48.194698,
       "lng": 11.60786,
       "distanceKm": 7
+    },
+    "ra-140061": {
+      "id": "ra-140061",
+      "name": "Soho Stage",
+      "address": "Ludwigstraße 34, 86152 Augsburg, Germany",
+      "url": "https://ra.co/clubs/140061",
+      "lat": 48.370943,
+      "lng": 10.893155,
+      "distanceKm": 57
     },
     "ra-308084": {
       "id": "ra-308084",
@@ -132,6 +96,15 @@
       "lat": 48.153057,
       "lng": 11.477986,
       "distanceKm": 7
+    },
+    "known-printhouse": {
+      "id": "known-printhouse",
+      "name": "Printhouse München",
+      "address": "Dessauerstrasse 10, 80992 München",
+      "url": "https://ra.co/clubs/302632",
+      "lat": 48.1281,
+      "lng": 11.6295,
+      "distanceKm": 4
     },
     "ra-217480": {
       "id": "ra-217480",
@@ -198,423 +171,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2601043",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "Casual Tunes X Synaptica",
-      "start": "13:00",
-      "end": "10:00",
-      "url": "https://ra.co/events/2601043",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-269143",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "alles andere",
-          "name": "Alles Andere",
-          "url": "https://ra.co/dj/allesandere"
-        },
-        {
-          "key": "buuo",
-          "name": "buuo",
-          "url": "https://ra.co/dj/buuo"
-        },
-        {
-          "key": "goiaba",
-          "name": "Goiaba",
-          "url": "https://ra.co/dj/goiaba"
-        },
-        {
-          "key": "gaaston",
-          "name": "Gaaston",
-          "url": "https://ra.co/dj/gaaston",
-          "ig": "gaaston.casualtunes"
-        },
-        {
-          "key": "jaime enaar",
-          "name": "jaime enaar",
-          "url": "https://ra.co/dj/jaimeenaar"
-        },
-        {
-          "key": "kareem el morr",
-          "name": "Kareem El Morr",
-          "url": "https://ra.co/dj/kareemelmorr"
-        },
-        {
-          "key": "reduks",
-          "name": "Reduks",
-          "url": "https://ra.co/dj/reduks"
-        },
-        {
-          "key": "vssl",
-          "name": "VSSL",
-          "url": "https://ra.co/dj/vssl"
-        }
-      ]
-    },
-    {
-      "id": "ra-2374690",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "Schrotthagen Neue Welt Tour @Tonhalle München",
-      "start": "19:00",
-      "end": "23:59",
-      "url": "https://ra.co/events/2374690",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-tonhalle",
-      "genres": [
-        "Techno",
-        "Electronica"
-      ],
-      "styles": [
-        "industrial",
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Act: Schrotthagen"
-      ],
-      "artists": [
-        {
-          "key": "schrotthagen",
-          "name": "Schrotthagen",
-          "url": "https://ra.co/dj/schrotthagen",
-          "ig": "schrotthagen"
-        }
-      ]
-    },
-    {
-      "id": "ra-2590624",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "Printhouse Edition 0004",
-      "start": "20:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2590624",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-printhouse",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "bennet",
-          "name": "Bennet",
-          "url": "https://ra.co/dj/bennet-de",
-          "ig": "bennet__0"
-        },
-        {
-          "key": "blanka",
-          "name": "BLANKA",
-          "url": "https://ra.co/dj/blanka",
-          "ig": "i.am.blanka"
-        },
-        {
-          "key": "budino",
-          "name": "Budino",
-          "url": "https://ra.co/dj/budino",
-          "ig": "budinodj"
-        },
-        {
-          "key": "euphrat",
-          "name": "Euphrat",
-          "url": "https://ra.co/dj/euphrat",
-          "ig": "euphrat__"
-        },
-        {
-          "key": "gabrielle kwarteng",
-          "name": "Gabrielle Kwarteng",
-          "url": "https://ra.co/dj/gabriellekwarteng",
-          "ig": "gabriellekwarteng"
-        },
-        {
-          "key": "inox traxx",
-          "name": "Inox Traxx",
-          "url": "https://ra.co/dj/inoxtraxx",
-          "ig": "inox_traxx"
-        },
-        {
-          "key": "julya karma",
-          "name": "Julya Karma",
-          "url": "https://ra.co/dj/julyakarma",
-          "ig": "julya_karma"
-        }
-      ]
-    },
-    {
-      "id": "ra-2600971",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "HEX:A",
-      "start": "21:00",
-      "end": "03:00",
-      "url": "https://ra.co/events/2600971",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "New Wave"
-      ],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Dark Techno\""
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2585176",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "11 Years Escon Anniversary – Weekender",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2585176",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-lieberscholli",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "dont blink",
-          "name": "DONT BLINK",
-          "url": "https://ra.co/dj/dontblink",
-          "ig": "dontblinkmusic"
-        },
-        {
-          "key": "gizmo",
-          "name": "Gizmo",
-          "url": "https://ra.co/dj/gizmo",
-          "ig": "gizmoandmac"
-        },
-        {
-          "key": "roman adam",
-          "name": "Roman Adam",
-          "url": "https://ra.co/dj/romanadam",
-          "ig": "roman_adam_ofc"
-        },
-        {
-          "key": "zwie tech",
-          "name": "Zwie:Tech",
-          "url": "https://ra.co/dj/zwietech",
-          "ig": "zwietech"
-        },
-        {
-          "key": "kerry gold",
-          "name": "Kerry Gold",
-          "url": "https://ra.co/dj/kerrygold",
-          "ig": "kergold_"
-        },
-        {
-          "key": "nina hepburn",
-          "name": "Nina Hepburn",
-          "url": "https://ra.co/dj/ninahepburn",
-          "ig": "ninahepburn_"
-        },
-        {
-          "key": "frida darko",
-          "name": "Frida Darko",
-          "url": "https://ra.co/dj/fridadarko",
-          "ig": "frida.darko"
-        },
-        {
-          "key": "mr ciao",
-          "name": "Mr.Ciao",
-          "url": "https://ra.co/dj/mr.ciao",
-          "ig": "mr.ciao_music"
-        },
-        {
-          "key": "sayuara",
-          "name": "sayuara",
-          "url": "https://ra.co/dj/sayuara",
-          "ig": "sayuara_"
-        }
-      ]
-    },
-    {
-      "id": "ra-2598218",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-12",
-      "title": "Sachsentrance w/ GI.O, Kirk, MBREKK, MARYLINE K",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2598218",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "gi o",
-          "name": "GI.O",
-          "url": "https://ra.co/dj/gio",
-          "ig": "_giomusic"
-        },
-        {
-          "key": "maryline k",
-          "name": "Maryline K",
-          "url": "https://ra.co/dj/marylinek",
-          "ig": "maryline_k_"
-        },
-        {
-          "key": "mbrekk",
-          "name": "MBREKK",
-          "url": "https://ra.co/dj/mbrekk",
-          "ig": "m.brekk"
-        },
-        {
-          "key": "kirk",
-          "name": "Kirk",
-          "url": null
-        }
-      ]
-    },
-    {
-      "id": "ra-2596034",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "3Y PLAYDIRTY",
-      "start": "23:00",
-      "end": "07:00",
-      "url": "https://ra.co/events/2596034",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-140061",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "algerics",
-          "name": "Algerics",
-          "url": "https://ra.co/dj/algerics"
-        },
-        {
-          "key": "emma s",
-          "name": "EMMA S.",
-          "url": "https://ra.co/dj/emmas.-2"
-        },
-        {
-          "key": "sods",
-          "name": "SODS",
-          "url": "https://ra.co/dj/sods",
-          "ig": "sods_music"
-        },
-        {
-          "key": "explicit",
-          "name": "EXPLICIT",
-          "url": "https://ra.co/dj/explicit",
-          "ig": "explicitmuzique"
-        },
-        {
-          "key": "fj",
-          "name": "FJ",
-          "url": "https://ra.co/dj/fj-2",
-          "ig": "irmerfelipe"
-        }
-      ]
-    },
-    {
-      "id": "ra-2589643",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-12",
-      "title": "ECHØR x Larifari",
-      "start": "23:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2589643",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-308122",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"hardgroove\""
-      ],
-      "artists": []
-    },
     {
       "id": "ra-2600922",
       "source": "ra",
@@ -969,6 +525,68 @@
           "name": "Till Antonio",
           "url": "https://ra.co/dj/tillantonio",
           "ig": "till.antonio"
+        }
+      ]
+    },
+    {
+      "id": "ra-2607949",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "Polymorph",
+      "start": "20:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2607949",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-289122",
+      "genres": [
+        "Techno",
+        "EBM"
+      ],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Genre: EBM"
+      ],
+      "artists": [
+        {
+          "key": "punktmidi",
+          "name": "Punktmidi",
+          "url": "https://ra.co/dj/punktmidi",
+          "ig": "punktmidi"
+        },
+        {
+          "key": "montague",
+          "name": "Montague",
+          "url": "https://ra.co/dj/montague",
+          "ig": "lucafromspain"
+        },
+        {
+          "key": "l a x",
+          "name": "L.A.X",
+          "url": "https://ra.co/dj/l.a.x",
+          "ig": "lax_ableton"
+        },
+        {
+          "key": "tona",
+          "name": "TONA",
+          "url": "https://ra.co/dj/tona-2"
+        },
+        {
+          "key": "subcutan",
+          "name": "subcutan",
+          "url": "https://ra.co/dj/subcutan"
+        },
+        {
+          "key": "stutzi",
+          "name": "Stutzi",
+          "url": "https://ra.co/dj/stutzi",
+          "ig": "stz.alex"
         }
       ]
     },
