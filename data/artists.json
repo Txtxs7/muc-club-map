@@ -5722,8 +5722,14 @@
   },
   "reduks": {
     "name": "Reduks",
-    "updatedAt": "2026-11-13T21:59:24.872Z",
-    "deezer": null
+    "updatedAt": "2026-12-14T20:50:50.573Z",
+    "deezer": {
+      "id": 323109271,
+      "link": "https://www.deezer.com/artist/323109271",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/387e7e9141e5657ec15f4c855432eeee/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
   },
   "reka zalan": {
     "name": "Reka Zalan",
@@ -5779,8 +5785,14 @@
   },
   "sarica": {
     "name": "Sarica",
-    "updatedAt": "2026-11-13T21:59:26.526Z",
-    "deezer": null
+    "updatedAt": "2026-12-14T20:50:53.489Z",
+    "deezer": {
+      "id": 173508747,
+      "link": "https://www.deezer.com/artist/173508747",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/04d98b8e699e4def46114583d5dd7e62/250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
+    }
   },
   "shaleen": {
     "name": "Shaleen",
@@ -5795,50 +5807,8 @@
   },
   "gizmo": {
     "name": "Gizmo",
-    "updatedAt": "2026-11-13T21:59:27.851Z",
-    "deezer": {
-      "id": 351710,
-      "link": "https://www.deezer.com/artist/351710",
-      "picture": "https://cdn-images.dzcdn.net/images/artist/b9e8e9d35f169d2401895712a4dd7e0c/250x250-000000-80-0-0.jpg",
-      "fans": 4756,
-      "top": [
-        {
-          "title": "Necromancer",
-          "album": "Tales Of A Necromancer",
-          "link": "https://www.deezer.com/track/2872460432",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/6/9/0/7697d1b139fd49ca5dcd1c87ccfc1e11.mp3?hdnea=exp=1794608068~acl=/api/1/1/7/6/9/0/7697d1b139fd49ca5dcd1c87ccfc1e11.mp3*~data=user_id=0,application_id=42~hmac=221cceb2623cb709818d3e9d1c5f75ebd4db6bd8972548bc0cc1213377c1438f",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/263884a2956809bc4ebf6f53ae78c9cc/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "$moke Halation",
-          "album": "Otakuslam​♡​Animecide",
-          "link": "https://www.deezer.com/track/2232246817",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/b/1/0/0b1888fee023f23432b1828b1d0478b6.mp3?hdnea=exp=1794608068~acl=/api/1/1/0/b/1/0/0b1888fee023f23432b1828b1d0478b6.mp3*~data=user_id=0,application_id=42~hmac=b670d9f47ee85b746e48697315fe38c6d6ea0bd4686531d95ba0e99ed54d85a5",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/11a204444a93f4fb6aecb2d8166ef71e/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "Numb My Mind",
-          "album": "Numb My Mind",
-          "link": "https://www.deezer.com/track/2201570127",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/0/d/0/40dbd6e582584720352106d7e45c4185.mp3?hdnea=exp=1794608068~acl=/api/1/1/4/0/d/0/40dbd6e582584720352106d7e45c4185.mp3*~data=user_id=0,application_id=42~hmac=44cbc633e41b4b92de745d1e461b79ab926313d1c2508848e1b8bf924c7a60ec",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/21069fde50efe3cb416e756103e841d2/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "BITCH FACE",
-          "album": "BITCH FACE",
-          "link": "https://www.deezer.com/track/4364430671",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/3/7/0/e375755dfe7cf2a6d268e9a8f13063da.mp3?hdnea=exp=1794608068~acl=/api/1/1/e/3/7/0/e375755dfe7cf2a6d268e9a8f13063da.mp3*~data=user_id=0,application_id=42~hmac=680619fd5932d23a230502aa0a33e165d3164d84236b9b78480fa24bf01447aa",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/94c55601ec7a8f6c11491f71826a09a3/56x56-000000-80-0-0.jpg"
-        },
-        {
-          "title": "CYANIDE",
-          "album": "CYANIDE",
-          "link": "https://www.deezer.com/track/2129227917",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/8/7/0/b8724f41873893cd71e47352f4ffb4cc.mp3?hdnea=exp=1794608068~acl=/api/1/1/b/8/7/0/b8724f41873893cd71e47352f4ffb4cc.mp3*~data=user_id=0,application_id=42~hmac=12e35eaf5ded96b2519e0bc1593a4ceb572a192ffd5666d6c57b0316c2e003ad",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/7a2553a4ea7decddff0c029df26415cd/56x56-000000-80-0-0.jpg"
-        }
-      ]
-    }
+    "updatedAt": "2026-12-14T20:50:52.971Z",
+    "deezer": null
   },
   "o h m": {
     "name": "O/H/M",
@@ -5847,7 +5817,7 @@
   },
   "thilo who": {
     "name": "Thilo Who",
-    "updatedAt": "2026-11-13T21:59:28.992Z",
+    "updatedAt": "2026-12-14T20:50:54.366Z",
     "deezer": null
   },
   "dont blink": {
@@ -8216,5 +8186,36 @@
     "name": "Stutzi",
     "updatedAt": "2026-12-13T19:04:12.762Z",
     "deezer": null
+  },
+  "fran tomas": {
+    "name": "Fran Tomas",
+    "updatedAt": "2026-12-14T20:50:51.567Z",
+    "deezer": null
+  },
+  "vivi909": {
+    "name": "VIVI909",
+    "updatedAt": "2026-12-14T20:50:52.233Z",
+    "deezer": {
+      "id": 389423561,
+      "link": "https://www.deezer.com/artist/389423561",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/370bb3e31af89f2ecd0b834c03bea077/250x250-000000-80-0-0.jpg",
+      "fans": 49,
+      "top": [
+        {
+          "title": "Are U Ready? (Radio Edit)",
+          "album": "Are U Ready?",
+          "link": "https://www.deezer.com/track/4177021312",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/2/0/4e2a1189d07e9880d232ec44e072837f.mp3?hdnea=exp=1797282352~acl=/api/1/1/4/e/2/0/4e2a1189d07e9880d232ec44e072837f.mp3*~data=user_id=0,application_id=42~hmac=828eb483496eadecc46286f50a9f693ad90d71e0d97dc8c3f42447ef36b1dee3",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/f41da94dd64138050321a2ac571730a1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "wdym you don‘t like hardgroove?",
+          "album": "wdym you don‘t like hardgroove?",
+          "link": "https://www.deezer.com/track/4004718701",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/b/5/0/fb5f82f25f83dc8f7de8eb130d5353c3.mp3?hdnea=exp=1797282352~acl=/api/1/1/f/b/5/0/fb5f82f25f83dc8f7de8eb130d5353c3.mp3*~data=user_id=0,application_id=42~hmac=4b2a7c19207c836cc12e15936cace027123ca4de6b50d1a4d647afe15d75dfb9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7c4fa7ab62e6d6d8fa39c19f9f899b3e/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }

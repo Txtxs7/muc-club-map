@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:03:56.726Z",
+  "generatedAt": "2026-12-14T20:50:37.244Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "ra-118360": {
       "id": "ra-118360",
       "name": "Unter Deck",
@@ -52,6 +43,15 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
+    },
     "known-lieberscholli": {
       "id": "known-lieberscholli",
       "name": "Lieberscholli",
@@ -79,6 +79,24 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
+    "ra-289122": {
+      "id": "ra-289122",
+      "name": "Bizarradies",
+      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
+      "url": "https://ra.co/clubs/289122",
+      "lat": 48.153057,
+      "lng": 11.477986,
+      "distanceKm": 7
+    },
+    "ra-249064": {
+      "id": "ra-249064",
+      "name": "NY.Club",
+      "address": "Elisenstraße 3, 80335 München",
+      "url": "https://ra.co/clubs/249064",
+      "lat": 48.141466,
+      "lng": 11.561779,
+      "distanceKm": 1
+    },
     "ra-308084": {
       "id": "ra-308084",
       "name": "Kinowerkstatt Wasserburg",
@@ -88,14 +106,14 @@
       "lng": 12.22696,
       "distanceKm": 49
     },
-    "ra-289122": {
-      "id": "ra-289122",
-      "name": "Bizarradies",
-      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
-      "url": "https://ra.co/clubs/289122",
-      "lat": 48.153057,
-      "lng": 11.477986,
-      "distanceKm": 7
+    "ra-309869": {
+      "id": "ra-309869",
+      "name": "Sonder Munich",
+      "address": "Speicherstraße 22, 81671 München, Deutschland",
+      "url": "https://ra.co/clubs/309869",
+      "lat": 48.123959,
+      "lng": 11.606232,
+      "distanceKm": 3
     },
     "known-printhouse": {
       "id": "known-printhouse",
@@ -171,51 +189,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600922",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-13",
-      "title": "DON'T TELL MOM",
-      "start": "03:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600922",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "gizmo",
-          "name": "Gizmo",
-          "url": "https://ra.co/dj/gizmo",
-          "ig": "gizmoandmac"
-        },
-        {
-          "key": "lazykid",
-          "name": "Lazykid",
-          "url": "https://ra.co/dj/lazykid",
-          "ig": "lazykid.music"
-        },
-        {
-          "key": "shabiki",
-          "name": "Shabiki",
-          "url": "https://ra.co/dj/shabiki"
-        }
-      ]
-    },
     {
       "id": "ra-2554470",
       "source": "ra",
@@ -784,6 +757,77 @@
         "Stichwort: \"Hardgroove\""
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2609076",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "DARK /// MEN ONLY feat. Fran Tomas",
+      "start": "23:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2609076",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-249064",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "fran tomas",
+          "name": "Fran Tomas",
+          "url": "https://ra.co/dj/frantomas",
+          "ig": "frantomaas"
+        },
+        {
+          "key": "dj manu munich",
+          "name": "DJ MANU (MUNICH)",
+          "url": "https://ra.co/dj/djmanumunich"
+        }
+      ]
+    },
+    {
+      "id": "ra-2608691",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "DNA pres. PSYCO, ŚTÈFKA, TURRO, VIVI909",
+      "start": "23:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2608691",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-309869",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "vivi909",
+          "name": "VIVI909",
+          "url": "https://ra.co/dj/vivi909",
+          "ig": "vivi909.dj"
+        }
+      ]
     },
     {
       "id": "ra-2600935",
