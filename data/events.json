@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:50:37.244Z",
+  "generatedAt": "2026-12-16T00:21:43.344Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "ra-118360": {
-      "id": "ra-118360",
-      "name": "Unter Deck",
-      "address": "Oberanger 26, 80331 München",
-      "url": "https://ra.co/clubs/118360",
-      "lat": 48.13509,
-      "lng": 11.57111,
-      "distanceKm": 0
-    },
     "ra-55343": {
       "id": "ra-55343",
       "name": "Import Export",
@@ -52,6 +43,15 @@
       "lng": 11.558182,
       "distanceKm": 1
     },
+    "ra-177939": {
+      "id": "ra-177939",
+      "name": "Prygoshin Backroom",
+      "address": "Dachauer Str. 14, 80335 München, Germany",
+      "url": "https://ra.co/clubs/177939",
+      "lat": 48.143093,
+      "lng": 11.560309,
+      "distanceKm": 1
+    },
     "known-lieberscholli": {
       "id": "known-lieberscholli",
       "name": "Lieberscholli",
@@ -79,15 +79,6 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
-    "ra-289122": {
-      "id": "ra-289122",
-      "name": "Bizarradies",
-      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
-      "url": "https://ra.co/clubs/289122",
-      "lat": 48.153057,
-      "lng": 11.477986,
-      "distanceKm": 7
-    },
     "ra-249064": {
       "id": "ra-249064",
       "name": "NY.Club",
@@ -96,6 +87,15 @@
       "lat": 48.141466,
       "lng": 11.561779,
       "distanceKm": 1
+    },
+    "ra-289122": {
+      "id": "ra-289122",
+      "name": "Bizarradies",
+      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
+      "url": "https://ra.co/clubs/289122",
+      "lat": 48.153057,
+      "lng": 11.477986,
+      "distanceKm": 7
     },
     "ra-308084": {
       "id": "ra-308084",
@@ -114,6 +114,15 @@
       "lat": 48.123959,
       "lng": 11.606232,
       "distanceKm": 3
+    },
+    "ra-301212": {
+      "id": "ra-301212",
+      "name": "Dings",
+      "address": "Sendlinger-tor-platz 11, 80336 München",
+      "url": "https://ra.co/clubs/301212",
+      "lat": 48.134017,
+      "lng": 11.566994,
+      "distanceKm": 1
     },
     "known-printhouse": {
       "id": "known-printhouse",
@@ -150,6 +159,15 @@
       "lat": 48.36545,
       "lng": 10.89514,
       "distanceKm": 56
+    },
+    "ra-118360": {
+      "id": "ra-118360",
+      "name": "Unter Deck",
+      "address": "Oberanger 26, 80331 München",
+      "url": "https://ra.co/clubs/118360",
+      "lat": 48.13509,
+      "lng": 11.57111,
+      "distanceKm": 0
     },
     "known-backstage": {
       "id": "known-backstage",
@@ -189,46 +207,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2554470",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-15",
-      "title": "Tuesday in love mit DJ Freund und Die Tektonische Plattenverschiebung",
-      "start": "20:00",
-      "end": "01:00",
-      "url": "https://ra.co/events/2554470",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-118360",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "die tektonische plattenverschiebung",
-          "name": "Die Tektonische Plattenverschiebung",
-          "url": "https://ra.co/dj/dietektonischeplattenverschiebung",
-          "ig": "tekto_tekto"
-        },
-        {
-          "key": "dj fm dj freund",
-          "name": "DJ FM & DJ FREUND",
-          "url": "https://ra.co/dj/djfmdjfreund",
-          "ig": "electroamore_muc"
-        }
-      ]
-    },
     {
       "id": "ra-2600068",
       "source": "ra",
@@ -351,6 +329,39 @@
         "Act: VNV Nation"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2610004",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-18",
+      "title": "Charity Disco",
+      "start": "22:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2610004",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-177939",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "maxage",
+          "name": "Maxâge",
+          "url": "https://ra.co/dj/maxage"
+        }
+      ]
     },
     {
       "id": "ra-2598222",
@@ -654,6 +665,39 @@
           "key": "jan ehret",
           "name": "Jan Ehret",
           "url": "https://ra.co/dj/janehret"
+        }
+      ]
+    },
+    {
+      "id": "ra-2609976",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "GØLDEN - Home for Christmas",
+      "start": "22:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2609976",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-301212",
+      "genres": [
+        "Techno",
+        "Disco"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "max dubowy",
+          "name": "Max Dubowy",
+          "url": "https://ra.co/dj/maxdubowy"
         }
       ]
     },
@@ -1415,7 +1459,7 @@
       "date": "2026-12-31",
       "title": "Silvester Special - 3 Floors - Studio B7 x CFU x ISARBASS",
       "start": "22:00",
-      "end": "06:00",
+      "end": "07:00",
       "url": "https://ra.co/events/2579539",
       "igUrl": null,
       "flyer": null,
@@ -1634,6 +1678,53 @@
           "key": "slushhkitten",
           "name": "Slushhkitten",
           "url": null
+        }
+      ]
+    },
+    {
+      "id": "ra-2609938",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-08",
+      "title": "135+ mit Grooveraiderz & Sonara",
+      "start": "22:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2609938",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-bahnwaerter-thiel",
+      "genres": [],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"135+\""
+      ],
+      "artists": [
+        {
+          "key": "avely",
+          "name": "avely",
+          "url": "https://ra.co/dj/avely-de",
+          "ig": "jsmn.avely"
+        },
+        {
+          "key": "dj hot",
+          "name": "DJ HOT",
+          "url": "https://ra.co/dj/djhot"
+        },
+        {
+          "key": "leon haller",
+          "name": "Leon Haller",
+          "url": "https://ra.co/dj/leonhaller",
+          "ig": "leonhalller"
+        },
+        {
+          "key": "philipp lueers",
+          "name": "Philipp Lüers",
+          "url": "https://ra.co/dj/philippluers"
         }
       ]
     },
@@ -1916,6 +2007,33 @@
       "artists": []
     },
     {
+      "id": "ra-2609566",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-06",
+      "title": "Different Times x D INGS",
+      "start": "15:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2609566",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-301212",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
       "id": "ra-2602743",
       "source": "ra",
       "sources": [
@@ -2063,6 +2181,33 @@
           "ig": "schrotthagen"
         }
       ]
+    },
+    {
+      "id": "ra-2609569",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-03-13",
+      "title": "Different times x D INGS",
+      "start": "15:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2609569",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-301212",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
     }
   ]
 }

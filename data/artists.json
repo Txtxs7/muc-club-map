@@ -4719,7 +4719,7 @@
   },
   "leon haller": {
     "name": "Leon Haller",
-    "updatedAt": "2026-11-06T22:04:34.746Z",
+    "updatedAt": "2026-12-16T00:22:02.221Z",
     "deezer": null
   },
   "spk": {
@@ -8217,5 +8217,56 @@
         }
       ]
     }
+  },
+  "maxage": {
+    "name": "Maxâge",
+    "updatedAt": "2026-12-16T00:21:59.403Z",
+    "deezer": {
+      "id": 1657532,
+      "link": "https://www.deezer.com/artist/1657532",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/54db50ffc2a3a661a70566b934a443f4/250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "max dubowy": {
+    "name": "Max Dubowy",
+    "updatedAt": "2026-12-16T00:22:00.274Z",
+    "deezer": null
+  },
+  "avely": {
+    "name": "avely",
+    "updatedAt": "2026-12-16T00:22:00.743Z",
+    "deezer": {
+      "id": 433112,
+      "link": "https://www.deezer.com/artist/433112",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/f2036b72e854e51efaa061d3413cccd3/250x250-000000-80-0-0.jpg",
+      "fans": 81,
+      "top": [
+        {
+          "title": "it hurts, i know",
+          "album": "Saturday In Heaven (2019)",
+          "link": "https://www.deezer.com/track/1656792242",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/7/0/fc7a8c09568cb21b1fb1a6a432972067.mp3?hdnea=exp=1797381421~acl=/api/1/1/f/c/7/0/fc7a8c09568cb21b1fb1a6a432972067.mp3*~data=user_id=0,application_id=42~hmac=3d1dddfa1ff192504803e5d0f1060ae9764c7bf4c389d7ecb4d5755c5dc691e6",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7561b3cecf17ef90495dda271d828f99/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "dj hot": {
+    "name": "DJ HOT",
+    "updatedAt": "2026-12-16T00:22:01.539Z",
+    "deezer": {
+      "id": 10885598,
+      "link": "https://www.deezer.com/artist/10885598",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/b32041312b2e9833190c455f21a7d5d1/250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
+    }
+  },
+  "philipp lueers": {
+    "name": "Philipp Lüers",
+    "updatedAt": "2026-12-16T00:22:02.685Z",
+    "deezer": null
   }
 }
