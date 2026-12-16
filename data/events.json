@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:21:43.344Z",
+  "generatedAt": "2026-12-16T15:23:12.864Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -88,6 +88,15 @@
       "lng": 11.561779,
       "distanceKm": 1
     },
+    "ra-301212": {
+      "id": "ra-301212",
+      "name": "Dings",
+      "address": "Sendlinger-tor-platz 11, 80336 München",
+      "url": "https://ra.co/clubs/301212",
+      "lat": 48.134017,
+      "lng": 11.566994,
+      "distanceKm": 1
+    },
     "ra-289122": {
       "id": "ra-289122",
       "name": "Bizarradies",
@@ -96,15 +105,6 @@
       "lat": 48.153057,
       "lng": 11.477986,
       "distanceKm": 7
-    },
-    "ra-308084": {
-      "id": "ra-308084",
-      "name": "Kinowerkstatt Wasserburg",
-      "address": "Bahnhofsplatz 14, 83512 Wasserburg am Inn",
-      "url": "https://ra.co/clubs/308084",
-      "lat": 48.062644,
-      "lng": 12.22696,
-      "distanceKm": 49
     },
     "ra-309869": {
       "id": "ra-309869",
@@ -115,14 +115,14 @@
       "lng": 11.606232,
       "distanceKm": 3
     },
-    "ra-301212": {
-      "id": "ra-301212",
-      "name": "Dings",
-      "address": "Sendlinger-tor-platz 11, 80336 München",
-      "url": "https://ra.co/clubs/301212",
-      "lat": 48.134017,
-      "lng": 11.566994,
-      "distanceKm": 1
+    "ra-308084": {
+      "id": "ra-308084",
+      "name": "Kinowerkstatt Wasserburg",
+      "address": "Bahnhofsplatz 14, 83512 Wasserburg am Inn",
+      "url": "https://ra.co/clubs/308084",
+      "lat": 48.062644,
+      "lng": 12.22696,
+      "distanceKm": 49
     },
     "known-printhouse": {
       "id": "known-printhouse",
@@ -2132,7 +2132,7 @@
         "Resident Advisor"
       ],
       "date": "2027-02-28",
-      "title": "Paraçek INVITES",
+      "title": "Paracek INVITES",
       "start": "16:00",
       "end": "23:59",
       "url": "https://ra.co/events/2589239",
