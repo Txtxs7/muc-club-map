@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:23:12.864Z",
+  "generatedAt": "2026-12-16T23:03:48.623Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "ra-55343": {
-      "id": "ra-55343",
-      "name": "Import Export",
-      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
-      "url": "https://ra.co/clubs/55343",
-      "lat": 48.159515,
-      "lng": 11.549886,
-      "distanceKm": 3
-    },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
       "name": "Bahnwärter Thiel",
@@ -70,6 +61,15 @@
       "lng": 11.60786,
       "distanceKm": 7
     },
+    "ra-55343": {
+      "id": "ra-55343",
+      "name": "Import Export",
+      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
+      "url": "https://ra.co/clubs/55343",
+      "lat": 48.159515,
+      "lng": 11.549886,
+      "distanceKm": 3
+    },
     "ra-140061": {
       "id": "ra-140061",
       "name": "Soho Stage",
@@ -86,15 +86,6 @@
       "url": "https://ra.co/clubs/249064",
       "lat": 48.141466,
       "lng": 11.561779,
-      "distanceKm": 1
-    },
-    "ra-301212": {
-      "id": "ra-301212",
-      "name": "Dings",
-      "address": "Sendlinger-tor-platz 11, 80336 München",
-      "url": "https://ra.co/clubs/301212",
-      "lat": 48.134017,
-      "lng": 11.566994,
       "distanceKm": 1
     },
     "ra-289122": {
@@ -169,6 +160,15 @@
       "lng": 11.57111,
       "distanceKm": 0
     },
+    "ra-301212": {
+      "id": "ra-301212",
+      "name": "Dings",
+      "address": "Sendlinger-tor-platz 11, 80336 München",
+      "url": "https://ra.co/clubs/301212",
+      "lat": 48.134017,
+      "lng": 11.566994,
+      "distanceKm": 1
+    },
     "known-backstage": {
       "id": "known-backstage",
       "name": "Backstage München",
@@ -207,30 +207,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600068",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-16",
-      "title": "Sound and Experiment SAE002 Release",
-      "start": "19:30",
-      "end": "23:30",
-      "url": "https://ra.co/events/2600068",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-55343",
-      "genres": [],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Industrial\""
-      ],
-      "artists": []
-    },
     {
       "id": "rs-unannounced-line-up-4",
       "source": "rotesonne",
@@ -665,39 +641,6 @@
           "key": "jan ehret",
           "name": "Jan Ehret",
           "url": "https://ra.co/dj/janehret"
-        }
-      ]
-    },
-    {
-      "id": "ra-2609976",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "GØLDEN - Home for Christmas",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2609976",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-301212",
-      "genres": [
-        "Techno",
-        "Disco"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "max dubowy",
-          "name": "Max Dubowy",
-          "url": "https://ra.co/dj/maxdubowy"
         }
       ]
     },
