@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:03:48.623Z",
+  "generatedAt": "2026-12-17T10:57:23.833Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -52,6 +52,15 @@
       "lng": 11.51594,
       "distanceKm": 4
     },
+    "ra-249064": {
+      "id": "ra-249064",
+      "name": "NY.Club",
+      "address": "Elisenstraße 3, 80335 München",
+      "url": "https://ra.co/clubs/249064",
+      "lat": 48.141466,
+      "lng": 11.561779,
+      "distanceKm": 1
+    },
     "ra-8425": {
       "id": "ra-8425",
       "name": "Kesselhaus",
@@ -78,15 +87,6 @@
       "lat": 48.370943,
       "lng": 10.893155,
       "distanceKm": 57
-    },
-    "ra-249064": {
-      "id": "ra-249064",
-      "name": "NY.Club",
-      "address": "Elisenstraße 3, 80335 München",
-      "url": "https://ra.co/clubs/249064",
-      "lat": 48.141466,
-      "lng": 11.561779,
-      "distanceKm": 1
     },
     "ra-289122": {
       "id": "ra-289122",
@@ -645,6 +645,44 @@
       ]
     },
     {
+      "id": "ra-2609076",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-19",
+      "title": "DARK /// MEN ONLY feat. Fran Tomas",
+      "start": "23:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2609076",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-249064",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "fran tomas",
+          "name": "Fran Tomas",
+          "url": "https://ra.co/dj/frantomas",
+          "ig": "frantomaas"
+        },
+        {
+          "key": "dj manu munich",
+          "name": "DJ MANU (MUNICH)",
+          "url": "https://ra.co/dj/djmanumunich"
+        }
+      ]
+    },
+    {
       "id": "ra-2598227",
       "source": "ra",
       "sources": [
@@ -744,44 +782,6 @@
         "Stichwort: \"Hardgroove\""
       ],
       "artists": []
-    },
-    {
-      "id": "ra-2609076",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "DARK /// MEN ONLY feat. Fran Tomas",
-      "start": "23:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2609076",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-249064",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "fran tomas",
-          "name": "Fran Tomas",
-          "url": "https://ra.co/dj/frantomas",
-          "ig": "frantomaas"
-        },
-        {
-          "key": "dj manu munich",
-          "name": "DJ MANU (MUNICH)",
-          "url": "https://ra.co/dj/djmanumunich"
-        }
-      ]
     },
     {
       "id": "ra-2608691",
