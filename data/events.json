@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:57:23.833Z",
+  "generatedAt": "2026-12-17T20:34:26.513Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -25,15 +25,6 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "ra-177939": {
       "id": "ra-177939",
       "name": "Prygoshin Backroom",
@@ -41,6 +32,15 @@
       "url": "https://ra.co/clubs/177939",
       "lat": 48.143093,
       "lng": 11.560309,
+      "distanceKm": 1
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
       "distanceKm": 1
     },
     "known-lieberscholli": {
