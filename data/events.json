@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:34:26.513Z",
+  "generatedAt": "2026-12-18T10:32:02.419Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,15 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-bahnwaerter-thiel": {
-      "id": "known-bahnwaerter-thiel",
-      "name": "Bahnwärter Thiel",
-      "address": "Tumblingerstraße 29, 80333 München",
-      "url": "https://ra.co/clubs/112682",
-      "lat": 48.123198,
-      "lng": 11.554813,
-      "distanceKm": 2
-    },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
       "name": "Rote Sonne",
@@ -88,15 +79,6 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
-    "ra-289122": {
-      "id": "ra-289122",
-      "name": "Bizarradies",
-      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
-      "url": "https://ra.co/clubs/289122",
-      "lat": 48.153057,
-      "lng": 11.477986,
-      "distanceKm": 7
-    },
     "ra-309869": {
       "id": "ra-309869",
       "name": "Sonder Munich",
@@ -105,6 +87,15 @@
       "lat": 48.123959,
       "lng": 11.606232,
       "distanceKm": 3
+    },
+    "ra-289122": {
+      "id": "ra-289122",
+      "name": "Bizarradies",
+      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
+      "url": "https://ra.co/clubs/289122",
+      "lat": 48.153057,
+      "lng": 11.477986,
+      "distanceKm": 7
     },
     "ra-308084": {
       "id": "ra-308084",
@@ -141,6 +132,15 @@
       "lat": 48.102189,
       "lng": 11.531332,
       "distanceKm": 5
+    },
+    "known-bahnwaerter-thiel": {
+      "id": "known-bahnwaerter-thiel",
+      "name": "Bahnwärter Thiel",
+      "address": "Tumblingerstraße 29, 80333 München",
+      "url": "https://ra.co/clubs/112682",
+      "lat": 48.123198,
+      "lng": 11.554813,
+      "distanceKm": 2
     },
     "ra-69972": {
       "id": "ra-69972",
@@ -207,75 +207,6 @@
     }
   },
   "events": [
-    {
-      "id": "rs-unannounced-line-up-4",
-      "source": "rotesonne",
-      "sources": [
-        "Rote Sonne"
-      ],
-      "date": "2026-12-17",
-      "title": "Sapphix FLINTA* Club Night",
-      "start": "19:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/TLTn33j4/",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2587205",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Instagram @nuketekk"
-      ],
-      "date": "2026-12-17",
-      "title": "135+ mit Nuketekk & Tanzwut Kollektiv",
-      "start": "22:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2587205",
-      "igUrl": "https://www.instagram.com/p/Df40FIZI7qK/",
-      "flyer": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/916022337_18027258263930138_6879889570575655729_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_DqZubcqh9YQ7kNvwElG3ah&_nc_oc=AdqvBgJ5m4mRKHxtZKFQ8Ju6ObvhTcmgOFEgGB75TSERpLuVV10z6jRuonUA-aXs8jQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=ybkAtv8rRgXtwG5TVYW2ng&_nc_ss=7c789&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUAKOoZl46jN9jDZV9SGQVbDfHXN_niE6TRFmD9o8LW2w&oe=6B192A78",
-      "venueId": "known-bahnwaerter-thiel",
-      "genres": [],
-      "styles": [
-        "hardtechno",
-        "uptempo",
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Nuketekk\"",
-        "Stichwort: \"135+\"",
-        "Kollektiv: @nuketekk",
-        "Stichwort: \"NUKETEKK\"",
-        "Act: Bollmann"
-      ],
-      "artists": [
-        {
-          "key": "overload",
-          "name": "Overload",
-          "url": "https://ra.co/dj/overload"
-        },
-        {
-          "key": "n3dd1z",
-          "name": "N3DD1Z",
-          "url": null,
-          "ig": "rave_or_die_collective"
-        }
-      ]
-    },
     {
       "id": "ra-2600989",
       "source": "ra",
@@ -1402,7 +1333,7 @@
       "date": "2026-12-31",
       "title": "Silvester Special - 3 Floors - Studio B7 x CFU x ISARBASS",
       "start": "22:00",
-      "end": "07:00",
+      "end": "08:00",
       "url": "https://ra.co/events/2579539",
       "igUrl": null,
       "flyer": null,
@@ -1434,6 +1365,11 @@
           "key": "marcel dusk",
           "name": "Marcel Dusk",
           "url": "https://ra.co/dj/marceldusk"
+        },
+        {
+          "key": "mawu",
+          "name": "Mawu",
+          "url": "https://ra.co/dj/mawu"
         }
       ]
     },
