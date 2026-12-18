@@ -8268,5 +8268,16 @@
     "name": "Philipp Lüers",
     "updatedAt": "2026-12-16T00:22:02.685Z",
     "deezer": null
+  },
+  "mawu": {
+    "name": "Mawu",
+    "updatedAt": "2026-12-18T20:32:17.422Z",
+    "deezer": {
+      "id": 12748911,
+      "link": "https://www.deezer.com/artist/12748911",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/0c710223f8625ccb522a598f886aeec7/250x250-000000-80-0-0.jpg",
+      "fans": 19,
+      "top": []
+    }
   }
 }
