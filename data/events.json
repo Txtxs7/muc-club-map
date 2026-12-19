@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:32:02.244Z",
+  "generatedAt": "2026-12-19T10:01:03.458Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,33 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "ra-177939": {
-      "id": "ra-177939",
-      "name": "Prygoshin Backroom",
-      "address": "Dachauer Str. 14, 80335 München, Germany",
-      "url": "https://ra.co/clubs/177939",
-      "lat": 48.143093,
-      "lng": 11.560309,
-      "distanceKm": 1
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "known-lieberscholli": {
       "id": "known-lieberscholli",
       "name": "Lieberscholli",
@@ -52,6 +25,15 @@
       "lng": 11.561779,
       "distanceKm": 1
     },
+    "ra-55343": {
+      "id": "ra-55343",
+      "name": "Import Export",
+      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
+      "url": "https://ra.co/clubs/55343",
+      "lat": 48.159515,
+      "lng": 11.549886,
+      "distanceKm": 3
+    },
     "ra-8425": {
       "id": "ra-8425",
       "name": "Kesselhaus",
@@ -61,14 +43,14 @@
       "lng": 11.60786,
       "distanceKm": 7
     },
-    "ra-55343": {
-      "id": "ra-55343",
-      "name": "Import Export",
-      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
-      "url": "https://ra.co/clubs/55343",
-      "lat": 48.159515,
-      "lng": 11.549886,
-      "distanceKm": 3
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
     },
     "ra-140061": {
       "id": "ra-140061",
@@ -79,15 +61,6 @@
       "lng": 10.893155,
       "distanceKm": 57
     },
-    "ra-309869": {
-      "id": "ra-309869",
-      "name": "Sonder Munich",
-      "address": "Speicherstraße 22, 81671 München, Deutschland",
-      "url": "https://ra.co/clubs/309869",
-      "lat": 48.123959,
-      "lng": 11.606232,
-      "distanceKm": 3
-    },
     "ra-289122": {
       "id": "ra-289122",
       "name": "Bizarradies",
@@ -97,6 +70,15 @@
       "lng": 11.477986,
       "distanceKm": 7
     },
+    "ra-309869": {
+      "id": "ra-309869",
+      "name": "Sonder Munich",
+      "address": "Speicherstraße 22, 81671 München, Deutschland",
+      "url": "https://ra.co/clubs/309869",
+      "lat": 48.123959,
+      "lng": 11.606232,
+      "distanceKm": 3
+    },
     "ra-308084": {
       "id": "ra-308084",
       "name": "Kinowerkstatt Wasserburg",
@@ -105,6 +87,15 @@
       "lat": 48.062644,
       "lng": 12.22696,
       "distanceKm": 49
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
     },
     "known-printhouse": {
       "id": "known-printhouse",
@@ -207,124 +198,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600989",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Schwarzes München"
-      ],
-      "date": "2026-12-18",
-      "title": "SYNTH INVASION - From Depeche Mode to VNV Nation",
-      "start": "21:00",
-      "end": "03:00",
-      "url": "https://ra.co/events/2600989",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Industrial",
-        "New Wave"
-      ],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Genre: Industrial",
-        "Stichwort: \"VNV Nation\"",
-        "Act: VNV Nation"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2610004",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-18",
-      "title": "Charity Disco",
-      "start": "22:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2610004",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-177939",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "maxage",
-          "name": "Maxâge",
-          "url": "https://ra.co/dj/maxage"
-        }
-      ]
-    },
-    {
-      "id": "ra-2598222",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-18",
-      "title": "Rote Sonne pres. w/ Karina Schneider b2b Reduks, Tauceti, VSSL",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2598222",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "karina schneider",
-          "name": "Karina Schneider",
-          "url": "https://ra.co/dj/karinaschneider",
-          "ig": "karinasndr"
-        },
-        {
-          "key": "reduks",
-          "name": "Reduks",
-          "url": "https://ra.co/dj/reduks"
-        },
-        {
-          "key": "tauceti",
-          "name": "Tauceti",
-          "url": "https://ra.co/dj/taucetifr",
-          "ig": "_tauceti_"
-        },
-        {
-          "key": "vssl",
-          "name": "VSSL",
-          "url": "https://ra.co/dj/vssl"
-        },
-        {
-          "key": "karina schneider b2b reduks",
-          "name": "Karina Schneider b2b Reduks",
-          "url": null
-        }
-      ]
-    },
     {
       "id": "ra-2600924",
       "source": "ra",
