@@ -5382,7 +5382,7 @@
   },
   "vaneska": {
     "name": "Vaneska",
-    "updatedAt": "2026-11-08T20:29:21.784Z",
+    "updatedAt": "2026-12-20T20:04:37.253Z",
     "deezer": null
   },
   "starkiller de": {
@@ -6233,8 +6233,14 @@
   },
   "mbrekk": {
     "name": "MBREKK",
-    "updatedAt": "2026-11-18T13:02:30.518Z",
-    "deezer": null
+    "updatedAt": "2026-12-20T20:04:37.844Z",
+    "deezer": {
+      "id": 184838247,
+      "link": "https://www.deezer.com/artist/184838247",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/3bc108ff168855fb24f13315ce2b8d05/250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
+    }
   },
   "maryline k": {
     "name": "MARYLINE K",
@@ -8354,6 +8360,17 @@
       "link": "https://www.deezer.com/artist/161739212",
       "picture": "https://cdn-images.dzcdn.net/images/artist/eaf60c880f5597c6273bca1ecf60c7cc/250x250-000000-80-0-0.jpg",
       "fans": 2,
+      "top": []
+    }
+  },
+  "9laley": {
+    "name": "9LALEY",
+    "updatedAt": "2026-12-20T20:04:36.412Z",
+    "deezer": {
+      "id": 262256231,
+      "link": "https://www.deezer.com/artist/262256231",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/ab12de1b297d469196badd165c666939/250x250-000000-80-0-0.jpg",
+      "fans": 5,
       "top": []
     }
   }

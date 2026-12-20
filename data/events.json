@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:07:57.489Z",
+  "generatedAt": "2026-12-20T20:04:24.300Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -25,6 +25,15 @@
       "lng": 11.51594,
       "distanceKm": 4
     },
+    "ra-310310": {
+      "id": "ra-310310",
+      "name": "Xolo Club",
+      "address": "Leopoldstraße 13 80802 München",
+      "url": "https://ra.co/clubs/310310",
+      "lat": 48.156265,
+      "lng": 11.582564,
+      "distanceKm": 2
+    },
     "known-printhouse": {
       "id": "known-printhouse",
       "name": "Printhouse München",
@@ -43,15 +52,6 @@
       "lng": 11.477986,
       "distanceKm": 7
     },
-    "ra-217480": {
-      "id": "ra-217480",
-      "name": "MH5 Rooftop",
-      "address": "Atelierstraße 10, 81671 München, Germany",
-      "url": "https://ra.co/clubs/217480",
-      "lat": 48.125174,
-      "lng": 11.605659,
-      "distanceKm": 3
-    },
     "ra-305534": {
       "id": "ra-305534",
       "name": "StudioB7",
@@ -60,6 +60,15 @@
       "lat": 48.102189,
       "lng": 11.531332,
       "distanceKm": 5
+    },
+    "ra-217480": {
+      "id": "ra-217480",
+      "name": "MH5 Rooftop",
+      "address": "Atelierstraße 10, 81671 München, Germany",
+      "url": "https://ra.co/clubs/217480",
+      "lat": 48.125174,
+      "lng": 11.605659,
+      "distanceKm": 3
     },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
@@ -528,6 +537,52 @@
           "key": "alessia cattani",
           "name": "Alessia Cattani",
           "url": "https://ra.co/dj/alessiacattani"
+        }
+      ]
+    },
+    {
+      "id": "ra-2602340",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2026-12-26",
+      "title": "Bounce Babes Invite",
+      "start": "21:00",
+      "end": "04:00",
+      "url": "https://ra.co/events/2602340",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-310310",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "9laley",
+          "name": "9LALEY",
+          "url": "https://ra.co/dj/9laley",
+          "ig": "ich6pjuow7f81vmw7"
+        },
+        {
+          "key": "vaneska",
+          "name": "Vaneska",
+          "url": "https://ra.co/dj/vaneska",
+          "ig": "vaneska.dj"
+        },
+        {
+          "key": "mbrekk",
+          "name": "MBREKK",
+          "url": "https://ra.co/dj/mbrekk",
+          "ig": "m.brekk"
         }
       ]
     },
