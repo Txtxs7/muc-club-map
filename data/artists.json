@@ -6253,7 +6253,7 @@
   },
   "safahs": {
     "name": "Safahs",
-    "updatedAt": "2026-11-19T23:03:14.814Z",
+    "updatedAt": "2026-12-20T10:08:09.987Z",
     "deezer": {
       "id": 246730542,
       "link": "https://www.deezer.com/artist/246730542",
@@ -8277,6 +8277,83 @@
       "link": "https://www.deezer.com/artist/12748911",
       "picture": "https://cdn-images.dzcdn.net/images/artist/0c710223f8625ccb522a598f886aeec7/250x250-000000-80-0-0.jpg",
       "fans": 19,
+      "top": []
+    }
+  },
+  "gravagerz": {
+    "name": "Gravagerz",
+    "updatedAt": "2026-12-20T10:08:10.884Z",
+    "deezer": {
+      "id": 68476122,
+      "link": "https://www.deezer.com/artist/68476122",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/ee3412fed03a543c03c00e474e924fa8/250x250-000000-80-0-0.jpg",
+      "fans": 4092,
+      "top": [
+        {
+          "title": "Chihiro",
+          "album": "Chihiro",
+          "link": "https://www.deezer.com/track/2858772942",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/7/1/0/3715e69804d3453d1c005dd10b627ca6.mp3?hdnea=exp=1797762191~acl=/api/1/1/3/7/1/0/3715e69804d3453d1c005dd10b627ca6.mp3*~data=user_id=0,application_id=42~hmac=119cd74cf54fc96be4444cb716ac1bb21b79c080e1cca808b52a9c7df5952ddc",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/8701072bc44d5e829512ac01623eb4aa/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Pool (Gravagerz Version)",
+          "album": "Pool (Gravagerz Version)",
+          "link": "https://www.deezer.com/track/3316801281",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/7/e/0/e7e457e3e1580d02f1b646e1b753dfa3.mp3?hdnea=exp=1797762191~acl=/api/1/1/e/7/e/0/e7e457e3e1580d02f1b646e1b753dfa3.mp3*~data=user_id=0,application_id=42~hmac=c1bc505e9d7002ae82b93e9229e3e7b631e30813cf385dafdc8831788d743349",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/76100a37b51aa8546d0b35d9ea4a0c54/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Help Me Lose My Mind",
+          "album": "Help Me Lose My Mind",
+          "link": "https://www.deezer.com/track/3064347821",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/5/6/0/f565959cc33d21e5bb5bc08f64e98973.mp3?hdnea=exp=1797762191~acl=/api/1/1/f/5/6/0/f565959cc33d21e5bb5bc08f64e98973.mp3*~data=user_id=0,application_id=42~hmac=7bbae93976cde45c00ee1da0a46376a4cfd711a18122d9347dac6cbde07b75db",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/93a987b39fbd199bfde55c3368cc5f08/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Self Aware",
+          "album": "Self Aware",
+          "link": "https://www.deezer.com/track/4264853372",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/1/a/0/c1a6f7cc87fd8e3c75f08851225c52e0.mp3?hdnea=exp=1797762191~acl=/api/1/1/c/1/a/0/c1a6f7cc87fd8e3c75f08851225c52e0.mp3*~data=user_id=0,application_id=42~hmac=3ffe83f746f21a222d68afb009cfff87a52353bd3d44aeefdc1baa175741eab4",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/edc10d6b7f65371fd48c1a13d1dfdd15/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Tough (Gravagerz Remix)",
+          "album": "Tough (Gravagerz Remix)",
+          "link": "https://www.deezer.com/track/3029916111",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/0/3/0/50336c9775f443824cb07be7679ef703.mp3?hdnea=exp=1797762191~acl=/api/1/1/5/0/3/0/50336c9775f443824cb07be7679ef703.mp3*~data=user_id=0,application_id=42~hmac=700b699970c3ea7175dcc7d79b78a729f9b1c0abe50556ea37813ef1ce0cd535",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/abaeb0613005a5ae594e273d687c69c2/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "markus klee": {
+    "name": "Markus Klee",
+    "updatedAt": "2026-12-20T10:08:11.627Z",
+    "deezer": {
+      "id": 9197034,
+      "link": "https://www.deezer.com/artist/9197034",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/fd34cea518497da0c16caa7d9cae0ede/250x250-000000-80-0-0.jpg",
+      "fans": 91,
+      "top": [
+        {
+          "title": "Nitenine (Pavel Petrov Remix)",
+          "album": "Haze / Nitenine",
+          "link": "https://www.deezer.com/track/3546399821",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/1/e/0/41e3c4c5a1996cff8e03085c63195a81.mp3?hdnea=exp=1797762192~acl=/api/1/1/4/1/e/0/41e3c4c5a1996cff8e03085c63195a81.mp3*~data=user_id=0,application_id=42~hmac=67ef4275a59235101ff73c5fd1bb6ed4e4e73b38c70e38733a9de8a2577e2c13",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7fe91b57d821007fc88166a0a94ec36a/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "malouna": {
+    "name": "Malouna",
+    "updatedAt": "2026-12-20T10:08:12.391Z",
+    "deezer": {
+      "id": 161739212,
+      "link": "https://www.deezer.com/artist/161739212",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/eaf60c880f5597c6273bca1ecf60c7cc/250x250-000000-80-0-0.jpg",
+      "fans": 2,
       "top": []
     }
   }

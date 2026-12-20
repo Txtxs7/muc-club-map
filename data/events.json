@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:50:14.525Z",
+  "generatedAt": "2026-12-20T10:07:57.489Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,87 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
-    },
-    "ra-249064": {
-      "id": "ra-249064",
-      "name": "NY.Club",
-      "address": "Elisenstraße 3, 80335 München",
-      "url": "https://ra.co/clubs/249064",
-      "lat": 48.141466,
-      "lng": 11.561779,
-      "distanceKm": 1
-    },
-    "ra-55343": {
-      "id": "ra-55343",
-      "name": "Import Export",
-      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
-      "url": "https://ra.co/clubs/55343",
-      "lat": 48.159515,
-      "lng": 11.549886,
-      "distanceKm": 3
-    },
-    "ra-8425": {
-      "id": "ra-8425",
-      "name": "Kesselhaus",
-      "address": "Lilienthalallee 29, 80939 München",
-      "url": "https://ra.co/clubs/8425",
-      "lat": 48.194698,
-      "lng": 11.60786,
-      "distanceKm": 7
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "ra-140061": {
-      "id": "ra-140061",
-      "name": "Soho Stage",
-      "address": "Ludwigstraße 34, 86152 Augsburg, Germany",
-      "url": "https://ra.co/clubs/140061",
-      "lat": 48.370943,
-      "lng": 10.893155,
-      "distanceKm": 57
-    },
-    "ra-289122": {
-      "id": "ra-289122",
-      "name": "Bizarradies",
-      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
-      "url": "https://ra.co/clubs/289122",
-      "lat": 48.153057,
-      "lng": 11.477986,
-      "distanceKm": 7
-    },
-    "ra-309869": {
-      "id": "ra-309869",
-      "name": "Sonder Munich",
-      "address": "Speicherstraße 22, 81671 München, Deutschland",
-      "url": "https://ra.co/clubs/309869",
-      "lat": 48.123959,
-      "lng": 11.606232,
-      "distanceKm": 3
-    },
-    "ra-308084": {
-      "id": "ra-308084",
-      "name": "Kinowerkstatt Wasserburg",
-      "address": "Bahnhofsplatz 14, 83512 Wasserburg am Inn",
-      "url": "https://ra.co/clubs/308084",
-      "lat": 48.062644,
-      "lng": 12.22696,
-      "distanceKm": 49
-    },
     "known-palais": {
       "id": "known-palais",
       "name": "Palais Club",
@@ -97,6 +16,15 @@
       "lng": 11.558182,
       "distanceKm": 1
     },
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
+      "distanceKm": 4
+    },
     "known-printhouse": {
       "id": "known-printhouse",
       "name": "Printhouse München",
@@ -105,6 +33,15 @@
       "lat": 48.1281,
       "lng": 11.6295,
       "distanceKm": 4
+    },
+    "ra-289122": {
+      "id": "ra-289122",
+      "name": "Bizarradies",
+      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
+      "url": "https://ra.co/clubs/289122",
+      "lat": 48.153057,
+      "lng": 11.477986,
+      "distanceKm": 7
     },
     "ra-217480": {
       "id": "ra-217480",
@@ -132,6 +69,15 @@
       "lat": 48.123198,
       "lng": 11.554813,
       "distanceKm": 2
+    },
+    "ra-55343": {
+      "id": "ra-55343",
+      "name": "Import Export",
+      "address": "Schwere-Reiter-Str. 2h, 80636 Munich, Germany",
+      "url": "https://ra.co/clubs/55343",
+      "lat": 48.159515,
+      "lng": 11.549886,
+      "distanceKm": 3
     },
     "ra-69972": {
       "id": "ra-69972",
@@ -178,6 +124,15 @@
       "lng": 11.608399,
       "distanceKm": 7
     },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5, 80333 München",
+      "url": "https://www.rote-sonne.com/",
+      "lat": 48.142465,
+      "lng": 11.57027,
+      "distanceKm": 1
+    },
     "known-feierwerk": {
       "id": "known-feierwerk",
       "name": "Feierwerk (Sunny Red / Kranhalle / Hansa 39)",
@@ -198,428 +153,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600924",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "THIS IS TECHNOPUNK #03 MORNING GLITCH",
-      "start": "01:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600924",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "synta",
-          "name": "SYNTA",
-          "url": "https://ra.co/dj/synta",
-          "ig": "syntasizer"
-        }
-      ]
-    },
-    {
-      "id": "ra-2563321",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "TeamTURBO presents Kaufmann (Day & Night)",
-      "start": "15:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2563321",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-lieberscholli",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "kaufmann",
-          "name": "Kaufmann",
-          "url": "https://ra.co/dj/kaufmann",
-          "ig": "kaufmann.unofficial"
-        },
-        {
-          "key": "karlo kurbel",
-          "name": "Karlo Kurbel",
-          "url": "https://ra.co/dj/karlokurbel"
-        },
-        {
-          "key": "lazykid",
-          "name": "Lazykid",
-          "url": "https://ra.co/dj/lazykid",
-          "ig": "lazykid.music"
-        },
-        {
-          "key": "rad lez",
-          "name": "Rad.Lez",
-          "url": "https://ra.co/dj/rad.lez"
-        },
-        {
-          "key": "shabiki",
-          "name": "Shabiki",
-          "url": "https://ra.co/dj/shabiki"
-        },
-        {
-          "key": "till antonio",
-          "name": "Till Antonio",
-          "url": "https://ra.co/dj/tillantonio",
-          "ig": "till.antonio"
-        }
-      ]
-    },
-    {
-      "id": "ra-2607949",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "Polymorph",
-      "start": "20:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2607949",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-289122",
-      "genres": [
-        "Techno",
-        "EBM"
-      ],
-      "styles": [
-        "industrial"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Genre: EBM"
-      ],
-      "artists": [
-        {
-          "key": "punktmidi",
-          "name": "Punktmidi",
-          "url": "https://ra.co/dj/punktmidi",
-          "ig": "punktmidi"
-        },
-        {
-          "key": "montague",
-          "name": "Montague",
-          "url": "https://ra.co/dj/montague",
-          "ig": "lucafromspain"
-        },
-        {
-          "key": "l a x",
-          "name": "L.A.X",
-          "url": "https://ra.co/dj/l.a.x",
-          "ig": "lax_ableton"
-        },
-        {
-          "key": "tona",
-          "name": "TONA",
-          "url": "https://ra.co/dj/tona-2"
-        },
-        {
-          "key": "subcutan",
-          "name": "subcutan",
-          "url": "https://ra.co/dj/subcutan"
-        },
-        {
-          "key": "stutzi",
-          "name": "Stutzi",
-          "url": "https://ra.co/dj/stutzi",
-          "ig": "stz.alex"
-        }
-      ]
-    },
-    {
-      "id": "ra-2600261",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "Realität verschwimmt- Liebe bleibt Vol. 4",
-      "start": "21:00",
-      "end": "03:30",
-      "url": "https://ra.co/events/2600261",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-55343",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2591019",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "Dizzy Delon LIVE! at Kinowerkstatt",
-      "start": "21:00",
-      "end": "03:00",
-      "url": "https://ra.co/events/2591019",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-308084",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "dizzy delon",
-          "name": "Dizzy Delon",
-          "url": "https://ra.co/dj/dizzydelon",
-          "ig": "dizzy_delon"
-        }
-      ]
-    },
-    {
-      "id": "ra-2557911",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "KINKY GALORE München",
-      "start": "22:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2557911",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-8425",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "jan ehret",
-          "name": "Jan Ehret",
-          "url": "https://ra.co/dj/janehret"
-        }
-      ]
-    },
-    {
-      "id": "ra-2609076",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "DARK /// MEN ONLY feat. Fran Tomas",
-      "start": "23:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2609076",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-249064",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "fran tomas",
-          "name": "Fran Tomas",
-          "url": "https://ra.co/dj/frantomas",
-          "ig": "frantomaas"
-        },
-        {
-          "key": "dj manu munich",
-          "name": "DJ MANU (MUNICH)",
-          "url": "https://ra.co/dj/djmanumunich"
-        }
-      ]
-    },
-    {
-      "id": "ra-2598227",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-19",
-      "title": "slippy series CARGO & Jacky invites w/ CARGO b2b Jacky Ickx, DJ Yugo b2b Jan minnerup, NIA, nordcorreia.mp3",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2598227",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "cargo",
-          "name": "CARGO",
-          "url": "https://ra.co/dj/cargo-2",
-          "ig": "cargo.dj"
-        },
-        {
-          "key": "jacky ickx",
-          "name": "Jacky Ickx",
-          "url": "https://ra.co/dj/jackyickx",
-          "ig": "jacky__ickx"
-        },
-        {
-          "key": "dj yugo",
-          "name": "DJ Yugo",
-          "url": "https://ra.co/dj/djyugo",
-          "ig": "djyugoo"
-        },
-        {
-          "key": "jan minnerup",
-          "name": "Jan Minnerup",
-          "url": "https://ra.co/dj/janminnerup",
-          "ig": "j_minnerup"
-        },
-        {
-          "key": "nia",
-          "name": "NIA",
-          "url": "https://ra.co/dj/nia-4"
-        },
-        {
-          "key": "nordcorreia mp3",
-          "name": "nordcorreia.mp3",
-          "url": "https://ra.co/dj/nordcorreia.mp3",
-          "ig": "nordcorreia.mp3"
-        },
-        {
-          "key": "cargo b2b jacky ickx",
-          "name": "CARGO b2b Jacky Ickx",
-          "url": null
-        },
-        {
-          "key": "dj yugo b2b jan minnerup",
-          "name": "DJ Yugo b2b Jan minnerup",
-          "url": null
-        }
-      ]
-    },
-    {
-      "id": "ra-2589621",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "ECHØR x Soho Stage",
-      "start": "23:00",
-      "end": "07:00",
-      "url": "https://ra.co/events/2589621",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-140061",
-      "genres": [
-        "Techno",
-        "Electro"
-      ],
-      "styles": [
-        "hardtechno"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"Hardgroove\""
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2608691",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-19",
-      "title": "DNA pres. PSYCO, ŚTÈFKA, TURRO, VIVI909",
-      "start": "23:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2608691",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-309869",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "vivi909",
-          "name": "VIVI909",
-          "url": "https://ra.co/dj/vivi909",
-          "ig": "vivi909.dj"
-        }
-      ]
-    },
     {
       "id": "ra-2600935",
       "source": "ra",
@@ -1960,6 +1493,49 @@
         "Genre: Techno"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2611000",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-03-20",
+      "title": "Gravagerz",
+      "start": "23:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2611000",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-lieberscholli",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "gravagerz",
+          "name": "Gravagerz",
+          "url": "https://ra.co/dj/gravagerz"
+        },
+        {
+          "key": "markus klee",
+          "name": "Markus Klee",
+          "url": "https://ra.co/dj/markusklee"
+        },
+        {
+          "key": "malouna",
+          "name": "Malouna",
+          "url": "https://ra.co/dj/malouna",
+          "ig": "malouna_music"
+        }
+      ]
     }
   ]
 }
