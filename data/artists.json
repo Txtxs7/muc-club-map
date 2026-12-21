@@ -4366,12 +4366,12 @@
   },
   "starkiller": {
     "name": "STARKILLER",
-    "updatedAt": "2026-11-06T22:04:27.753Z",
+    "updatedAt": "2026-12-21T23:00:54.812Z",
     "deezer": {
       "id": 1150762,
       "link": "https://www.deezer.com/artist/1150762",
       "picture": "https://cdn-images.dzcdn.net/images/artist/6c875fc1e9a723aebb782c7d48adeb63/250x250-000000-80-0-0.jpg",
-      "fans": 139,
+      "fans": 141,
       "top": []
     }
   },
@@ -8372,6 +8372,212 @@
       "picture": "https://cdn-images.dzcdn.net/images/artist/ab12de1b297d469196badd165c666939/250x250-000000-80-0-0.jpg",
       "fans": 5,
       "top": []
+    }
+  },
+  "steffen lengler": {
+    "name": "Steffen Lengler",
+    "updatedAt": "2026-12-21T23:00:49.442Z",
+    "deezer": {
+      "id": 155386722,
+      "link": "https://www.deezer.com/artist/155386722",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/bbfe4e9642b9a6882d870768b442dc6b/250x250-000000-80-0-0.jpg",
+      "fans": 3,
+      "top": []
+    }
+  },
+  "iamluie": {
+    "name": "iamluie",
+    "updatedAt": "2026-12-21T23:00:50.471Z",
+    "deezer": {
+      "id": 169428767,
+      "link": "https://www.deezer.com/artist/169428767",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/b832942fb30cd876ff5995bc55b0db8b/250x250-000000-80-0-0.jpg",
+      "fans": 1,
+      "top": []
+    }
+  },
+  "juan caballo": {
+    "name": "Juan.Caballo",
+    "updatedAt": "2026-12-21T23:00:51.275Z",
+    "deezer": null
+  },
+  "pablo": {
+    "name": "PABLØ",
+    "updatedAt": "2026-12-21T23:00:51.771Z",
+    "deezer": {
+      "id": 5859499,
+      "link": "https://www.deezer.com/artist/5859499",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/23740665aec9c4dcc9153bb12b8d313d/250x250-000000-80-0-0.jpg",
+      "fans": 684253,
+      "top": [
+        {
+          "title": "Tomara (Ao Vivo)",
+          "album": "Pablo 20 ANOS, Pt.1 (Ao Vivo)",
+          "link": "https://www.deezer.com/track/2527279761",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/c/0/2cc3c3fa0ca985f618ff7fbff6ae8f1f.mp3?hdnea=exp=1797894952~acl=/api/1/1/2/c/c/0/2cc3c3fa0ca985f618ff7fbff6ae8f1f.mp3*~data=user_id=0,application_id=42~hmac=af7f294b686643e7b30accbfed45de011522dd500cbee6f6a4c6a4f26b8bea23",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4b8d65bef8923a608ac7da6299ae973f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "A Cena",
+          "album": "A Cena",
+          "link": "https://www.deezer.com/track/3836019251",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/b/1/0/7b1007e0f18a1e6ece6ae4663fee5c9c.mp3?hdnea=exp=1797894952~acl=/api/1/1/7/b/1/0/7b1007e0f18a1e6ece6ae4663fee5c9c.mp3*~data=user_id=0,application_id=42~hmac=6685644703245d3274bff9b2f14a65593bad0c88c670e4b60123112e5a588d2b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/017d49f0f363b9b201a9a9df8910ca2d/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Mega Sena (Ao Vivo)",
+          "album": "Pablo 20 ANOS, Pt.1 (Ao Vivo)",
+          "link": "https://www.deezer.com/track/2527279831",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/b/3/0/4b35e7d8667c07d2ab1ec024d0ce694f.mp3?hdnea=exp=1797894952~acl=/api/1/1/4/b/3/0/4b35e7d8667c07d2ab1ec024d0ce694f.mp3*~data=user_id=0,application_id=42~hmac=7f92a07e8f54e45fa197d368fe71470c2c7797d93efb012102b852c152ed8566",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/4b8d65bef8923a608ac7da6299ae973f/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Quem ama não machuca (Ao Vivo)",
+          "album": "Bodega do Pablo, Vol.1 (Ao Vivo)",
+          "link": "https://www.deezer.com/track/3275767831",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/a/0/63a467bf33a1669fa80186399b32ca51.mp3?hdnea=exp=1797894952~acl=/api/1/1/6/3/a/0/63a467bf33a1669fa80186399b32ca51.mp3*~data=user_id=0,application_id=42~hmac=5b1b5828b8c2947d6a132eb92eee91575e5c5a294ddfc21dc723fb13e21749d2",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/506669a788a42bec0cbaae87c8d976c6/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Saudade Inconveniente (Ao Vivo)",
+          "album": "Saudade Inconveniente (Ao Vivo)",
+          "link": "https://www.deezer.com/track/4081294521",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/9/5/0/d957aae1522978ad74d1503837b83b30.mp3?hdnea=exp=1797894952~acl=/api/1/1/d/9/5/0/d957aae1522978ad74d1503837b83b30.mp3*~data=user_id=0,application_id=42~hmac=1d875e8bb03d95c21989749cfd297b3465b6c9878786fbc0b6d51fb48cf0cdda",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b6f8b65f941b4e47c3e755a8966ede5d/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "rio": {
+    "name": "RIØ",
+    "updatedAt": "2026-12-21T23:00:52.598Z",
+    "deezer": {
+      "id": 50221912,
+      "link": "https://www.deezer.com/artist/50221912",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/dc4a873ddfc8dd0af9db201e0819209f/250x250-000000-80-0-0.jpg",
+      "fans": 6328,
+      "top": [
+        {
+          "title": "La Empiezo a Odiar",
+          "album": "Donde Vamos a Parar (Remasterizado)",
+          "link": "https://www.deezer.com/track/3223330311",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/2/3/0/9238351d904085742b47f610b44fbae4.mp3?hdnea=exp=1797894953~acl=/api/1/1/9/2/3/0/9238351d904085742b47f610b44fbae4.mp3*~data=user_id=0,application_id=42~hmac=413648ae6309662bdd353a19414b64a027a784936b98efd8bc812422a30fdd65",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6fabbad0ad454b907eb5dde9179f66bc/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "La Universidad (cosa de Locos)",
+          "album": "Lo Peor de Todo (Remasterizado)",
+          "link": "https://www.deezer.com/track/3223330591",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/d/f/0/3df3c4bdbe13b5f69969f82e414c9a89.mp3?hdnea=exp=1797894953~acl=/api/1/1/3/d/f/0/3df3c4bdbe13b5f69969f82e414c9a89.mp3*~data=user_id=0,application_id=42~hmac=3b5ddd4b8e805a1a02612c0d31d23d878eebbd780d6748b23898858309ee95c6",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/07e2d199b32a89a0a07dea8c9ad32fb7/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Todo Estaba Bien",
+          "album": "Donde Vamos a Parar (Remasterizado)",
+          "link": "https://www.deezer.com/track/3223330391",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/a/a/0/1aa833a6cd39498c5b5717df92202621.mp3?hdnea=exp=1797894953~acl=/api/1/1/1/a/a/0/1aa833a6cd39498c5b5717df92202621.mp3*~data=user_id=0,application_id=42~hmac=e39f9b09e5a538877454b21db8db15637c43fd3493dc894787e5ff9963acdfc9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6fabbad0ad454b907eb5dde9179f66bc/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Lo Peor de Todo",
+          "album": "Lo Peor de Todo (Remasterizado)",
+          "link": "https://www.deezer.com/track/3223330541",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/4/5/0/045976d7b8b3a7638e524cfd21cc10bf.mp3?hdnea=exp=1797894953~acl=/api/1/1/0/4/5/0/045976d7b8b3a7638e524cfd21cc10bf.mp3*~data=user_id=0,application_id=42~hmac=0d7f9b00ab3999deba3526ca4e57d5333a55f2ca70143170c508acc0c48524ef",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/07e2d199b32a89a0a07dea8c9ad32fb7/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Contéstame",
+          "album": "Donde Vamos a Parar (Remasterizado)",
+          "link": "https://www.deezer.com/track/3223330341",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/c/e/0/fce57e40ed1213becaccf0a81617412c.mp3?hdnea=exp=1797894953~acl=/api/1/1/f/c/e/0/fce57e40ed1213becaccf0a81617412c.mp3*~data=user_id=0,application_id=42~hmac=36bae77e80cdac380f570c2fd1df0bc9aa5a6c69e086d202079f9a399654cae9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6fabbad0ad454b907eb5dde9179f66bc/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "j3lll": {
+    "name": "J3LLL",
+    "updatedAt": "2026-12-21T23:00:53.558Z",
+    "deezer": null
+  },
+  "mute": {
+    "name": "MUTE",
+    "updatedAt": "2026-12-21T23:00:54.066Z",
+    "deezer": {
+      "id": 250989,
+      "link": "https://www.deezer.com/artist/250989",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d6a5f7f821472f4cc00db855d247aa9e/250x250-000000-80-0-0.jpg",
+      "fans": 4120,
+      "top": [
+        {
+          "title": "Vibes (Gerd Janson Edit)",
+          "album": "Direct Cuts II",
+          "link": "https://www.deezer.com/track/2935405421",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/8/0/5389f037f817371798da81bd10a0b39c.mp3?hdnea=exp=1797894954~acl=/api/1/1/5/3/8/0/5389f037f817371798da81bd10a0b39c.mp3*~data=user_id=0,application_id=42~hmac=94632383a316e98a9f1b5b20906b6de838ee43d8a0dd9622e5d6eaf32ab47117",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/284e49b922cacded2094b8ca496a9026/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Lost (Gerd Janson Edit)",
+          "album": "Lost (Gerd Janson Edit)",
+          "link": "https://www.deezer.com/track/2927227171",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/6/0/89616eaf40ca9c6f933d5c27fcb4a659.mp3?hdnea=exp=1797894954~acl=/api/1/1/8/9/6/0/89616eaf40ca9c6f933d5c27fcb4a659.mp3*~data=user_id=0,application_id=42~hmac=b0a4b28e80f30e1971d4637a256e9676ffc3475adc1a6d4ebc527796d3881a08",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/284e49b922cacded2094b8ca496a9026/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Never (Gerd Janson Edit)",
+          "album": "Direct Cuts Redux",
+          "link": "https://www.deezer.com/track/2637096142",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/9/5/0/e95eadcc3753c122d21fb0e82ab96a07.mp3?hdnea=exp=1797894954~acl=/api/1/1/e/9/5/0/e95eadcc3753c122d21fb0e82ab96a07.mp3*~data=user_id=0,application_id=42~hmac=6d8a2e91fd279e932e5b02647053152e2525dd9e5d1348d8417bb396d63d983f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/f6d818a0bd002e80c76158c2ee74bf3a/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "umwelt": {
+    "name": "Umwelt",
+    "updatedAt": "2026-12-21T23:00:55.576Z",
+    "deezer": {
+      "id": 300681,
+      "link": "https://www.deezer.com/artist/300681",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/54360ec7cb54d7dc05a97eaed92b2853/250x250-000000-80-0-0.jpg",
+      "fans": 1340,
+      "top": [
+        {
+          "title": "Quadrasonic",
+          "album": "Quadrasonic",
+          "link": "https://www.deezer.com/track/4078424301",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/b/0/a0b499bfec3cd9687f8e19d7e5512348.mp3?hdnea=exp=1797894955~acl=/api/1/1/a/0/b/0/a0b499bfec3cd9687f8e19d7e5512348.mp3*~data=user_id=0,application_id=42~hmac=f4a2c158c8dc11ca390af407288d752ccac94f26aabcf9810ada63615403fd41",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/47180356ecee00b053ae1ee79b9ef720/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Days of Dissent",
+          "album": "Days of Dissent",
+          "link": "https://www.deezer.com/track/133158700",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/0/0/a00403e6a02ac2d73bbde4312a1c533f.mp3?hdnea=exp=1797894955~acl=/api/1/1/a/0/0/0/a00403e6a02ac2d73bbde4312a1c533f.mp3*~data=user_id=0,application_id=42~hmac=4d00fa21e6bbf5d7db5d3241f03e1556d92e9dca65abba858b6d5767e184d73f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/8262b6a7a4d3580c79b73dfa3b03b3c0/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Parable Of Power",
+          "album": "Parable of Power",
+          "link": "https://www.deezer.com/track/4378768411",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/1/5/0/615db511cc748bae359917e28736c1ca.mp3?hdnea=exp=1797894955~acl=/api/1/1/6/1/5/0/615db511cc748bae359917e28736c1ca.mp3*~data=user_id=0,application_id=42~hmac=de28205a1c22e0610bd8293493f4503fdd0bcc4b3df44fcd3f5de0658fa5b3f5",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7deaba5e6bb2df5547893d644e56ce1c/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Mind War Acid",
+          "album": "RAVEXISTENCE",
+          "link": "https://www.deezer.com/track/2302428585",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/2/8/0/6288588ecd4c7bde56d28ea85eace233.mp3?hdnea=exp=1797894955~acl=/api/1/1/6/2/8/0/6288588ecd4c7bde56d28ea85eace233.mp3*~data=user_id=0,application_id=42~hmac=aee6d32f1cfec29f1acbb0c33c1af9e50925a41bb3217ef4d643e9f8c939e51f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/662ba5fbf7dfae6a0138ac54f5fb46af/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Initialize Login",
+          "album": "Parable of Power",
+          "link": "https://www.deezer.com/track/4378768431",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/c/0/abc85d2d2287c7cea9a0f371d18f9c41.mp3?hdnea=exp=1797894955~acl=/api/1/1/a/b/c/0/abc85d2d2287c7cea9a0f371d18f9c41.mp3*~data=user_id=0,application_id=42~hmac=381e4ce6cf0b31c05ac824c962a0db4df90af3b58b79a111fcea68a5e04f347f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7deaba5e6bb2df5547893d644e56ce1c/56x56-000000-80-0-0.jpg"
+        }
+      ]
     }
   }
 }
