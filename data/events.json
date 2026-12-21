@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:04:24.300Z",
+  "generatedAt": "2026-12-21T11:47:32.531Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -106,6 +106,15 @@
       "lng": 11.57111,
       "distanceKm": 0
     },
+    "ra-254906": {
+      "id": "ra-254906",
+      "name": "TAM TAM Treppenbar",
+      "address": "Hildegardstraße 1, 80539 München",
+      "url": "https://ra.co/clubs/254906",
+      "lat": 48.137668,
+      "lng": 11.581877,
+      "distanceKm": 0
+    },
     "ra-301212": {
       "id": "ra-301212",
       "name": "Dings",
@@ -162,40 +171,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2600935",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-20",
-      "title": "BAVARIABEATS CLUB NIGHT",
-      "start": "03:00",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600935",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "uptempo"
-      ],
-      "confidence": "high",
-      "reasons": [
-        "Stichwort: \"146 BPM\""
-      ],
-      "artists": [
-        {
-          "key": "marc antero",
-          "name": "Marc Antero",
-          "url": "https://ra.co/dj/marcantero",
-          "ig": "marc_antero"
-        }
-      ]
-    },
     {
       "id": "rs-unannounced-line-up-5",
       "source": "rotesonne",
@@ -1296,6 +1271,33 @@
       ]
     },
     {
+      "id": "ra-2613416",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-22",
+      "title": "Break it Down pres. Tiefseetreppe #8",
+      "start": "21:30",
+      "end": "04:00",
+      "url": "https://ra.co/events/2613416",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-254906",
+      "genres": [
+        "Drum & Bass",
+        "Dubstep"
+      ],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"175 BPM\""
+      ],
+      "artists": []
+    },
+    {
       "id": "ra-2601037",
       "source": "ra",
       "sources": [
@@ -1370,6 +1372,31 @@
       "confidence": "low",
       "reasons": [
         "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
+      "id": "sm-e2163",
+      "source": "schwarzes-muenchen",
+      "sources": [
+        "Schwarzes München"
+      ],
+      "date": "2027-02-06",
+      "title": "SYNTH INVASION - From Depeche Mode to VNV Nation",
+      "start": "21:00",
+      "end": null,
+      "url": "https://schwarzes-muenchen.de/events/details/2163-synth-invasion-from-depeche-mode-to-vnv-nation",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-palais",
+      "genres": [],
+      "styles": [
+        "industrial"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"VNV Nation\"",
+        "Act: VNV Nation"
       ],
       "artists": []
     },
