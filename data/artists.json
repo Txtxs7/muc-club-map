@@ -295,7 +295,7 @@
   },
   "atzlina": {
     "name": "Atzlina",
-    "updatedAt": "2026-11-06T20:33:28.313Z",
+    "updatedAt": "2026-12-22T21:27:51.601Z",
     "deezer": null
   },
   "danuschek": {
@@ -8576,6 +8576,211 @@
           "link": "https://www.deezer.com/track/4378768431",
           "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/b/c/0/abc85d2d2287c7cea9a0f371d18f9c41.mp3?hdnea=exp=1797894955~acl=/api/1/1/a/b/c/0/abc85d2d2287c7cea9a0f371d18f9c41.mp3*~data=user_id=0,application_id=42~hmac=381e4ce6cf0b31c05ac824c962a0db4df90af3b58b79a111fcea68a5e04f347f",
           "cover": "https://cdn-images.dzcdn.net/images/cover/7deaba5e6bb2df5547893d644e56ce1c/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "back2beanie": {
+    "name": "back2beanie",
+    "updatedAt": "2026-12-22T21:27:52.106Z",
+    "deezer": {
+      "id": 360469312,
+      "link": "https://www.deezer.com/artist/360469312",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "danilo": {
+    "name": "Danilo",
+    "updatedAt": "2026-12-22T21:27:52.779Z",
+    "deezer": {
+      "id": 308861661,
+      "link": "https://www.deezer.com/artist/308861661",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/0b1460ef295f5f66739dafe3be7f1fc3/250x250-000000-80-0-0.jpg",
+      "fans": 936,
+      "top": [
+        {
+          "title": "VIBE",
+          "album": "VIBE",
+          "link": "https://www.deezer.com/track/3270759971",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/9/d/0/a9db42eed18cd830d2edd8ccce5f0425.mp3?hdnea=exp=1797975773~acl=/api/1/1/a/9/d/0/a9db42eed18cd830d2edd8ccce5f0425.mp3*~data=user_id=0,application_id=42~hmac=32a168b7aa40595b7dea62ffaf94a7184d376e4b59bc8eeb3d8b32ac75643e2f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/e042afa4f996247c07e107a0f42f0532/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Manger la vie",
+          "album": "Manger la vie",
+          "link": "https://www.deezer.com/track/3648375302",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/3/1/0/53166ba335406c455ad7ead94e179b75.mp3?hdnea=exp=1797975773~acl=/api/1/1/5/3/1/0/53166ba335406c455ad7ead94e179b75.mp3*~data=user_id=0,application_id=42~hmac=56aaf0d4d21d3abfc5218978ac31b615ec28e9b33a1e3bcee4d9b960fe6ad837",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0b1460ef295f5f66739dafe3be7f1fc3/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Juste un peu",
+          "album": "Juste un peu",
+          "link": "https://www.deezer.com/track/3610828932",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/7/1/0/071aa8e0eed6e8c10b5a9ba5c3d7fa3e.mp3?hdnea=exp=1797975773~acl=/api/1/1/0/7/1/0/071aa8e0eed6e8c10b5a9ba5c3d7fa3e.mp3*~data=user_id=0,application_id=42~hmac=2f9f61a9d292826f9f4e1c672b09557d59208808c4f851da0a413581799f74a5",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/806ee4e22baeb30bb8bc5c51b7db3745/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "MARGIELA",
+          "album": "MARGIELA",
+          "link": "https://www.deezer.com/track/2575883952",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/1/6/4/0/16469ced393d679c567c0edc4a405195.mp3?hdnea=exp=1797975773~acl=/api/1/1/1/6/4/0/16469ced393d679c567c0edc4a405195.mp3*~data=user_id=0,application_id=42~hmac=36614707d6af28f5e8c30d10f529310fa253b52ff9e2c6d8c985a94639afffa8",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/d1bcdee5ec44b547542f92b2720f1655/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "knallplatten": {
+    "name": "Knallplatten",
+    "updatedAt": "2026-12-22T21:27:53.333Z",
+    "deezer": {
+      "id": 319425981,
+      "link": "https://www.deezer.com/artist/319425981",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/25ce50b7531414fb96d8dfceda6778e1/250x250-000000-80-0-0.jpg",
+      "fans": 7,
+      "top": []
+    }
+  },
+  "linz grell": {
+    "name": "Linz (Grell)",
+    "updatedAt": "2026-12-22T21:27:54.004Z",
+    "deezer": null
+  },
+  "nox": {
+    "name": "nox",
+    "updatedAt": "2026-12-22T21:27:54.477Z",
+    "deezer": {
+      "id": 3470,
+      "link": "https://www.deezer.com/artist/3470",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/266bea915d2cbd565a2bd44a1041b6b9/250x250-000000-80-0-0.jpg",
+      "fans": 7894,
+      "top": [
+        {
+          "title": "HA ÉN RÓZSA VOLNÉK",
+          "album": "Csendes",
+          "link": "https://www.deezer.com/track/4232713",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/b/0/b5b9009aacbcd780be2ba8c59c74dd2a.mp3?hdnea=exp=1797975774~acl=/api/1/1/b/5/b/0/b5b9009aacbcd780be2ba8c59c74dd2a.mp3*~data=user_id=0,application_id=42~hmac=7e486eaae8d7b01b3f50e3a4f6ba86a90a582149183e0c885956326c51afcd1c",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/933e5e57d87747953ad9bab06294a8e5/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Százszor ölelj Még!",
+          "album": "A Legnagyobb Slágerek",
+          "link": "https://www.deezer.com/track/1371726352",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/7/5/d/0/75db8d5d9b89a194e14cad211d9ec64a.mp3?hdnea=exp=1797975774~acl=/api/1/1/7/5/d/0/75db8d5d9b89a194e14cad211d9ec64a.mp3*~data=user_id=0,application_id=42~hmac=fec58b6be1aa87add87268148910acb8e4fa097a3472aaf1636dff9008f69399",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/51f2fcc9c3a692fed88e54c91bcb1655/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Man To Man",
+          "album": "TROPHY",
+          "link": "https://www.deezer.com/track/2507848811",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/c/c/0/2ccd618d31f62fc30d270863fd537ccf.mp3?hdnea=exp=1797975774~acl=/api/1/1/2/c/c/0/2ccd618d31f62fc30d270863fd537ccf.mp3*~data=user_id=0,application_id=42~hmac=6f5ec89b53e75c3ee5cbf651b7ee66c875703c1517781f50051a7b03713c716e",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/9eb558974df0f87e08be5ef204e6836a/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Forogj Világ!",
+          "album": "Ragyogás",
+          "link": "https://www.deezer.com/track/4246176",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/2/2/0/52270397e509cb7b2dd19d9cd3e622ed.mp3?hdnea=exp=1797975774~acl=/api/1/1/5/2/2/0/52270397e509cb7b2dd19d9cd3e622ed.mp3*~data=user_id=0,application_id=42~hmac=e77ae8f75fc3da21c71e11493cf0d6f9a0a9b09501d9d39f3b8f532118f2c6f8",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/e95fdc61c1350d5a249c013ce0472454/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "stilli": {
+    "name": "stilli",
+    "updatedAt": "2026-12-22T21:27:55.085Z",
+    "deezer": {
+      "id": 8990900,
+      "link": "https://www.deezer.com/artist/8990900",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/f8aee157ac3a155009960f4e4bb24a92/250x250-000000-80-0-0.jpg",
+      "fans": 1,
+      "top": []
+    }
+  },
+  "bonde": {
+    "name": "BONDE",
+    "updatedAt": "2026-12-22T21:27:55.787Z",
+    "deezer": {
+      "id": 328022621,
+      "link": "https://www.deezer.com/artist/328022621",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/e8cd2e3372929c6fb9420e3eeb88931a/250x250-000000-80-0-0.jpg",
+      "fans": 4,
+      "top": []
+    }
+  },
+  "sir pitch a lot": {
+    "name": "Sir Pitch a lot",
+    "updatedAt": "2026-12-22T21:27:56.371Z",
+    "deezer": null
+  },
+  "tony casanova": {
+    "name": "Tony Casanova",
+    "updatedAt": "2026-12-22T21:27:56.808Z",
+    "deezer": {
+      "id": 319143,
+      "link": "https://www.deezer.com/artist/319143",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/5af1ace13b7bed3cac6f1ae2aa3eba43/250x250-000000-80-0-0.jpg",
+      "fans": 538,
+      "top": [
+        {
+          "title": "Point of View",
+          "album": "43 Katzen tanzen auf'm Tisch - Heinz Hopper (Pt. 2)",
+          "link": "https://www.deezer.com/track/1155380662",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/c/4/0/8c4fe649b8351c69fa73bf7bf13fc632.mp3?hdnea=exp=1797975777~acl=/api/1/1/8/c/4/0/8c4fe649b8351c69fa73bf7bf13fc632.mp3*~data=user_id=0,application_id=42~hmac=27c30ba49554a96dc42c9f079a47743cccc5cd267d61ec21b01de4c62a12f79f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/340a1fa3b2c4ad7b27d3317a1cd112b1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Dreaming of Space (Lukas Endhardt Remix)",
+          "album": "Dreaming of Space",
+          "link": "https://www.deezer.com/track/362687781",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/b/8/0/6b87e7af2cba5e6f3738bbce8de676f5.mp3?hdnea=exp=1797975777~acl=/api/1/1/6/b/8/0/6b87e7af2cba5e6f3738bbce8de676f5.mp3*~data=user_id=0,application_id=42~hmac=6716e338a483fa6d02ca8584d691c01a667e30ff954bcbd418d1b822b450c6b9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/5af1ace13b7bed3cac6f1ae2aa3eba43/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "ruben coslada": {
+    "name": "Ruben Coslada",
+    "updatedAt": "2026-12-22T21:27:57.525Z",
+    "deezer": {
+      "id": 76966062,
+      "link": "https://www.deezer.com/artist/76966062",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/0ee66e61e6ace7c589c137111d2fde47/250x250-000000-80-0-0.jpg",
+      "fans": 23,
+      "top": [
+        {
+          "title": "Stay and Dance",
+          "album": "Stay and Dance",
+          "link": "https://www.deezer.com/track/4307287062",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/0/0/0/200876ddfb743bad94e4311e5555cdc7.mp3?hdnea=exp=1797975777~acl=/api/1/1/2/0/0/0/200876ddfb743bad94e4311e5555cdc7.mp3*~data=user_id=0,application_id=42~hmac=4ec668c168e38b2574390a12d57d8d2e7b489965e7fc645c37f0ab07cfa2d85a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/c8fe440aa5725fd137fd8b1aaa54cf40/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "nothing but love": {
+    "name": "Nothing But Love",
+    "updatedAt": "2026-12-22T21:27:58.157Z",
+    "deezer": {
+      "id": 267303782,
+      "link": "https://www.deezer.com/artist/267303782",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/48789db1b543949bf353c529948b0152/250x250-000000-80-0-0.jpg",
+      "fans": 20,
+      "top": [
+        {
+          "title": "The End",
+          "album": "The End",
+          "link": "https://www.deezer.com/track/4441469471",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/f/d/8/0/fd8c85a55a04fadce1c97e546cc1721c.mp3?hdnea=exp=1797975778~acl=/api/1/1/f/d/8/0/fd8c85a55a04fadce1c97e546cc1721c.mp3*~data=user_id=0,application_id=42~hmac=e65f5b2edc8f325b50837f5adcddd4cc6de69dde55320eab15e4b72d5c0e7bef",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/df7ba2a4d369397dac7e5d5f0213e108/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Dark Sun",
+          "album": "Dark Sun",
+          "link": "https://www.deezer.com/track/3064592561",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/e/1/0/0e13a3a4a370e76a6b1d7c13790ced4e.mp3?hdnea=exp=1797975778~acl=/api/1/1/0/e/1/0/0e13a3a4a370e76a6b1d7c13790ced4e.mp3*~data=user_id=0,application_id=42~hmac=167b440511c02570636a4c5e25c96b22317942028bf22fa00f830e2ade7eda71",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/e403b636ee98e58dc97190c47a9428c0/56x56-000000-80-0-0.jpg"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:34:19.683Z",
+  "generatedAt": "2026-12-22T21:27:39.962Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -1209,6 +1209,67 @@
       ]
     },
     {
+      "id": "ra-2614826",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-09",
+      "title": "135+ mit Beats vom Kietz & Grell",
+      "start": "22:00",
+      "end": "06:00",
+      "url": "https://ra.co/events/2614826",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-bahnwaerter-thiel",
+      "genres": [],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"135+\""
+      ],
+      "artists": [
+        {
+          "key": "atzlina",
+          "name": "Atzlina",
+          "url": "https://ra.co/dj/atzlina",
+          "ig": "atzlina.mp3"
+        },
+        {
+          "key": "back2beanie",
+          "name": "back2beanie",
+          "url": "https://ra.co/dj/back2beanie"
+        },
+        {
+          "key": "danilo",
+          "name": "Danilo",
+          "url": "https://ra.co/dj/danilo"
+        },
+        {
+          "key": "knallplatten",
+          "name": "Knallplatten",
+          "url": "https://ra.co/dj/knallplatten"
+        },
+        {
+          "key": "linz grell",
+          "name": "Linz (Grell)",
+          "url": "https://ra.co/dj/linzgrell"
+        },
+        {
+          "key": "nox",
+          "name": "nox",
+          "url": "https://ra.co/dj/nox"
+        },
+        {
+          "key": "stilli",
+          "name": "stilli",
+          "url": "https://ra.co/dj/stilli"
+        }
+      ]
+    },
+    {
       "id": "ra-2598366",
       "source": "ra",
       "sources": [
@@ -1343,6 +1404,47 @@
       ]
     },
     {
+      "id": "ra-2615076",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-21",
+      "title": "135+ mit Unikat & DERAILED",
+      "start": "22:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2615076",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-bahnwaerter-thiel",
+      "genres": [],
+      "styles": [
+        "uptempo"
+      ],
+      "confidence": "high",
+      "reasons": [
+        "Stichwort: \"135+\""
+      ],
+      "artists": [
+        {
+          "key": "bonde",
+          "name": "BONDE",
+          "url": "https://ra.co/dj/bonde"
+        },
+        {
+          "key": "cotti larje",
+          "name": "Cottí Larje",
+          "url": "https://ra.co/dj/cottilarje",
+          "ig": "cotti.larje"
+        },
+        {
+          "key": "sir pitch a lot",
+          "name": "Sir Pitch a lot",
+          "url": "https://ra.co/dj/sirpitchalot"
+        }
+      ]
+    },
+    {
       "id": "ra-2613416",
       "source": "ra",
       "sources": [
@@ -1394,7 +1496,28 @@
       "reasons": [
         "Genre: Techno"
       ],
-      "artists": []
+      "artists": [
+        {
+          "key": "tony casanova",
+          "name": "Tony Casanova",
+          "url": "https://ra.co/dj/tonycasanova"
+        },
+        {
+          "key": "ruben coslada",
+          "name": "Ruben Coslada",
+          "url": "https://ra.co/dj/rubencoslada"
+        },
+        {
+          "key": "nothing but love",
+          "name": "Nothing But Love",
+          "url": "https://ra.co/dj/nothingbutlove"
+        },
+        {
+          "key": "sashty",
+          "name": "SASHTY",
+          "url": "https://ra.co/dj/sashty"
+        }
+      ]
     },
     {
       "id": "sm-e2157",
