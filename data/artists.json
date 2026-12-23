@@ -6254,7 +6254,7 @@
   },
   "erhyc": {
     "name": "Erhyc",
-    "updatedAt": "2026-11-19T23:03:14.131Z",
+    "updatedAt": "2026-12-23T21:19:44.756Z",
     "deezer": null
   },
   "safahs": {
@@ -8783,6 +8783,237 @@
           "cover": "https://cdn-images.dzcdn.net/images/cover/e403b636ee98e58dc97190c47a9428c0/56x56-000000-80-0-0.jpg"
         }
       ]
+    }
+  },
+  "dj handbag": {
+    "name": "Dj handbag",
+    "updatedAt": "2026-12-23T21:19:44.131Z",
+    "deezer": null
+  },
+  "alicea": {
+    "name": "Alicea",
+    "updatedAt": "2026-12-23T21:19:45.349Z",
+    "deezer": {
+      "id": 6084664,
+      "link": "https://www.deezer.com/artist/6084664",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/d36076cdb3e504d25f2c243646ff4f00/250x250-000000-80-0-0.jpg",
+      "fans": 126,
+      "top": []
+    }
+  },
+  "schott": {
+    "name": "Schott",
+    "updatedAt": "2026-12-23T21:19:46.158Z",
+    "deezer": {
+      "id": 4735786,
+      "link": "https://www.deezer.com/artist/4735786",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/ded449248c056f7345ddc48aba66cac2/250x250-000000-80-0-0.jpg",
+      "fans": 1,
+      "top": [
+        {
+          "title": "Can't Get it Out of my Head",
+          "album": "Treasury of Memory",
+          "link": "https://www.deezer.com/track/3657436452",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/a/a/0/baa8d0dbed58eb7117f2e006ff811a2a.mp3?hdnea=exp=1798061686~acl=/api/1/1/b/a/a/0/baa8d0dbed58eb7117f2e006ff811a2a.mp3*~data=user_id=0,application_id=42~hmac=e919af47f86c7ad004ffc5d612aa4c91ba9e2950191ef49c280f4e33b3be0eab",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/496b8bf8cc1e03265ab931f145d80e11/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "glia": {
+    "name": "GLIA",
+    "updatedAt": "2026-12-23T21:19:46.904Z",
+    "deezer": {
+      "id": 13111707,
+      "link": "https://www.deezer.com/artist/13111707",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/8f74bf7278f8a8e76ff7688ce25ad1e3/250x250-000000-80-0-0.jpg",
+      "fans": 29,
+      "top": []
+    }
+  },
+  "mathys lenne": {
+    "name": "Mathys Lenne",
+    "updatedAt": "2026-12-23T21:19:47.521Z",
+    "deezer": {
+      "id": 5912685,
+      "link": "https://www.deezer.com/artist/5912685",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/f385e4c48536e2b631d943c952060eaf/250x250-000000-80-0-0.jpg",
+      "fans": 245,
+      "top": [
+        {
+          "title": "The Moon Speaks (Mixed)",
+          "album": "fabric presents Rødhåd (DJ Mix) (Mixed)",
+          "link": "https://www.deezer.com/track/2947328841",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/3/8/c/0/38cb8b573f3b82793d7221ce148832fa.mp3?hdnea=exp=1798061687~acl=/api/1/1/3/8/c/0/38cb8b573f3b82793d7221ce148832fa.mp3*~data=user_id=0,application_id=42~hmac=887a60f557f401ca2b3637f7313439f9e75bca0533ee1572d8fadf4f6573697f",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b15653cfa15236300973b52b5507a7ca/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Nap",
+          "album": "Transient I",
+          "link": "https://www.deezer.com/track/4287242382",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/9/3/0/89303d8fe134a66cc04c5b386b6c0f26.mp3?hdnea=exp=1798061687~acl=/api/1/1/8/9/3/0/89303d8fe134a66cc04c5b386b6c0f26.mp3*~data=user_id=0,application_id=42~hmac=12672a038dd699e13644878dfe112745e27dfbdfcb5964beec327143342396fa",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6e56d562511ef47031de7ec97f7b63f6/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "206 Turbo (Original Mix)",
+          "album": "Point Of View Vol. 3",
+          "link": "https://www.deezer.com/track/1841267287",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/e/f/8/0/ef839d78ea50fa4342d492b51d9de1c0.mp3?hdnea=exp=1798061687~acl=/api/1/1/e/f/8/0/ef839d78ea50fa4342d492b51d9de1c0.mp3*~data=user_id=0,application_id=42~hmac=47a57eb76d95deedade8b927935444b0256286b2561080e353f1f041f96e71eb",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/620429420e086ffabff07fb87b49002c/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Osaka",
+          "album": "Callgroove",
+          "link": "https://www.deezer.com/track/2298315735",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/9/d/e/0/9de9188915cbbf9e81bad33ae0f56e66.mp3?hdnea=exp=1798061687~acl=/api/1/1/9/d/e/0/9de9188915cbbf9e81bad33ae0f56e66.mp3*~data=user_id=0,application_id=42~hmac=02d49c0054e25731879638cb9f293f2ba08cb8d7ca01e7508cb0d2115f27c3c9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/014f00dfe30758e7993101e387973f12/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Crack",
+          "album": "Reckon",
+          "link": "https://www.deezer.com/track/1962850327",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/6/a/0/26af504014ca1199fdb0900c773cd339.mp3?hdnea=exp=1798061687~acl=/api/1/1/2/6/a/0/26af504014ca1199fdb0900c773cd339.mp3*~data=user_id=0,application_id=42~hmac=2737e423512e85b84418c3a36926708dd1fbcf246a78ae7e914c70e2d9d1e667",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/9b0f909d02b3c423ad28a2a5a7770ab4/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "introversion": {
+    "name": "Introversion",
+    "updatedAt": "2026-12-23T21:19:48.240Z",
+    "deezer": {
+      "id": 10787016,
+      "link": "https://www.deezer.com/artist/10787016",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/c5d9c75236e635077a8607c6a37fe13b/250x250-000000-80-0-0.jpg",
+      "fans": 1318,
+      "top": [
+        {
+          "title": "Dystopia",
+          "album": "Dystopia",
+          "link": "https://www.deezer.com/track/371613741",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/f/a/0/bfab66c26b631aaad5f2a51a7c7db6de.mp3?hdnea=exp=1798061688~acl=/api/1/1/b/f/a/0/bfab66c26b631aaad5f2a51a7c7db6de.mp3*~data=user_id=0,application_id=42~hmac=343dfb78cb46ad5ef5e390e00f434934fcd22ff1cfa906c43d48b3d7716edf65",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/43f7ebb1d7f8792fca4f6f86f36dc1d1/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Onryo (Obscure Shape & SHDW Remix)",
+          "album": "Onryo",
+          "link": "https://www.deezer.com/track/759178602",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/5/b/0/b5b56dc4c01a37ab3e674683f12aa11a.mp3?hdnea=exp=1798061688~acl=/api/1/1/b/5/b/0/b5b56dc4c01a37ab3e674683f12aa11a.mp3*~data=user_id=0,application_id=42~hmac=4847e9294855ac6a4a179ddd1076f867d6155783c5b53a348b69052aa100f829",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6599cbe6f4714e91e19c509cd7eb4018/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Sea Of Life",
+          "album": "Sea Of Life",
+          "link": "https://www.deezer.com/track/2728893591",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/e/8/0/de8b3bc7a33b4c630f19eb92a93f8285.mp3?hdnea=exp=1798061688~acl=/api/1/1/d/e/8/0/de8b3bc7a33b4c630f19eb92a93f8285.mp3*~data=user_id=0,application_id=42~hmac=ab1093c867f1b57df72e587c8014c925d55321b02845010b1fc573db431c5c47",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/16e7d08e162c724c22de9456ddbec518/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Touch Me",
+          "album": "RISE Vol. 2",
+          "link": "https://www.deezer.com/track/3003878431",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/4/e/c/0/4eccb9de3f5165baf6baef52fe40d0e9.mp3?hdnea=exp=1798061688~acl=/api/1/1/4/e/c/0/4eccb9de3f5165baf6baef52fe40d0e9.mp3*~data=user_id=0,application_id=42~hmac=5ffc80261fe8f407487ce7c45de47990824b1b09fcc4e3fa8e6294ba8f2abc8a",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/edb19f33f154159168ec94829ea027d4/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Stab Theory",
+          "album": "RAW Summer Hits 7",
+          "link": "https://www.deezer.com/track/4057509401",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/9/5/0/6959b513db63da0d47b5e2b822e2dad6.mp3?hdnea=exp=1798061688~acl=/api/1/1/6/9/5/0/6959b513db63da0d47b5e2b822e2dad6.mp3*~data=user_id=0,application_id=42~hmac=ff90b99b482008c199ad949e7ae4efaffb8b91cf4893685d59e0694046341c76",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/0c07fc0a99d59ad76b015cc83c160987/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "arcann": {
+    "name": "Arcann",
+    "updatedAt": "2026-12-23T21:19:48.881Z",
+    "deezer": {
+      "id": 347124871,
+      "link": "https://www.deezer.com/artist/347124871",
+      "picture": "https://cdn-images.dzcdn.net/images/artist//250x250-000000-80-0-0.jpg",
+      "fans": 0,
+      "top": []
+    }
+  },
+  "131bpm": {
+    "name": "131bpm",
+    "updatedAt": "2026-12-23T21:19:49.738Z",
+    "deezer": {
+      "id": 82373132,
+      "link": "https://www.deezer.com/artist/82373132",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/7dddf9a51b06808eca5179cfbcc21ab9/250x250-000000-80-0-0.jpg",
+      "fans": 65,
+      "top": [
+        {
+          "title": "Fuck Me Pumps",
+          "album": "COUNTER ATTACK",
+          "link": "https://www.deezer.com/track/1564262902",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/0/1/0/a0127a4d3b17a1edc025c691aed5a167.mp3?hdnea=exp=1798061690~acl=/api/1/1/a/0/1/0/a0127a4d3b17a1edc025c691aed5a167.mp3*~data=user_id=0,application_id=42~hmac=477b2b65509f35efa2cbb28c3b6f8c39264d71fbb2b67d93cecfb2f87ab7bca9",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/16b0624814fdc8b574605d76bb8514ce/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Awake",
+          "album": "No More",
+          "link": "https://www.deezer.com/track/2542668751",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/d/e/0/ddec3490b4797679bac57b563f5c5450.mp3?hdnea=exp=1798061690~acl=/api/1/1/d/d/e/0/ddec3490b4797679bac57b563f5c5450.mp3*~data=user_id=0,application_id=42~hmac=079f21c1a57aa05c7321cf811a06e1ed056aba520030fe494ac555346aaf90c5",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/6005b21695e71f6afb79ce9135719213/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Good Boy",
+          "album": "Power Dance Traxxx, Vol. 1",
+          "link": "https://www.deezer.com/track/4198782612",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/d/5/7/0/d570890fa8ed8dc37d63a632e7483b0c.mp3?hdnea=exp=1798061690~acl=/api/1/1/d/5/7/0/d570890fa8ed8dc37d63a632e7483b0c.mp3*~data=user_id=0,application_id=42~hmac=661db6ebea3b4433bc5b224ee6128d4b209d38cba4968df100eb619ee5138c13",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b13120fb5c1d87fb38e4ec6c30405cbf/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "Anoyx (BASHKKA's Sex Siren Mix)",
+          "album": "Another World Remixes",
+          "link": "https://www.deezer.com/track/2718934062",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/b/9/0/bb9379a841d379392db0b321ca819f7a.mp3?hdnea=exp=1798061690~acl=/api/1/1/b/b/9/0/bb9379a841d379392db0b321ca819f7a.mp3*~data=user_id=0,application_id=42~hmac=ff618478290eb821b047e3849c8ec218895c681921fc504b10f19aea04774c30",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7dddf9a51b06808eca5179cfbcc21ab9/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "F.O.D.E.",
+          "album": "It's Always A Gemini",
+          "link": "https://www.deezer.com/track/4075944871",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/2/e/7/0/2e7285801ff4d24b2f31841cb1cea412.mp3?hdnea=exp=1798061690~acl=/api/1/1/2/e/7/0/2e7285801ff4d24b2f31841cb1cea412.mp3*~data=user_id=0,application_id=42~hmac=f31a82caed3760b0bf9f0290f278955f10a662ead61f4d46c723c5a42309e52b",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/02ce1e0d916bdcfc5319380422403e87/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
+  },
+  "alina viktoria": {
+    "name": "Alina Viktoria",
+    "updatedAt": "2026-12-23T21:19:50.439Z",
+    "deezer": {
+      "id": 124585062,
+      "link": "https://www.deezer.com/artist/124585062",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/1b8c50c93910b0ac493b65b6639ecb38/250x250-000000-80-0-0.jpg",
+      "fans": 5,
+      "top": []
+    }
+  },
+  "slomo": {
+    "name": "SloMo",
+    "updatedAt": "2026-12-23T21:19:51.167Z",
+    "deezer": {
+      "id": 4697133,
+      "link": "https://www.deezer.com/artist/4697133",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/6351cb4f01a4400ffe762fdfe5f420f2/250x250-000000-80-0-0.jpg",
+      "fans": 400,
+      "top": []
+    }
+  },
+  "spoove": {
+    "name": "SPOOVE",
+    "updatedAt": "2026-12-23T21:19:51.908Z",
+    "deezer": {
+      "id": 15217257,
+      "link": "https://www.deezer.com/artist/15217257",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/9594c9bae8c67a3c53a2cdce0750ce3f/250x250-000000-80-0-0.jpg",
+      "fans": 2,
+      "top": []
     }
   }
 }

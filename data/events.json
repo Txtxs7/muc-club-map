@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:27:51.226Z",
+  "generatedAt": "2026-12-23T21:19:30.941Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -14,6 +14,15 @@
       "url": "https://ra.co/clubs/8036",
       "lat": 48.141923,
       "lng": 11.558182,
+      "distanceKm": 1
+    },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
       "distanceKm": 1
     },
     "known-lieberscholli": {
@@ -124,6 +133,15 @@
       "lng": 11.566994,
       "distanceKm": 1
     },
+    "known-hallo-werner": {
+      "id": "known-hallo-werner",
+      "name": "Hallo Werner Augsburg",
+      "address": "Schrannenstraße 8, 86150 Augsburg",
+      "url": "https://ra.co/clubs/98032",
+      "lat": 48.365375,
+      "lng": 10.890775,
+      "distanceKm": 57
+    },
     "known-backstage": {
       "id": "known-backstage",
       "name": "Backstage München",
@@ -141,15 +159,6 @@
       "lat": 48.194183,
       "lng": 11.608399,
       "distanceKm": 7
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5, 80333 München",
-      "url": "https://www.rote-sonne.com/",
-      "lat": 48.142465,
-      "lng": 11.57027,
-      "distanceKm": 1
     },
     "known-feierwerk": {
       "id": "known-feierwerk",
@@ -172,16 +181,17 @@
   },
   "events": [
     {
-      "id": "rs-unannounced-line-up-5",
-      "source": "rotesonne",
+      "id": "ra-2615719",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2026-12-24",
-      "title": "RS:CommunityNight pres. by Unknown Future",
+      "title": "Community Night (pres. by Unknown Future)",
       "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/8s6qQNyx/",
+      "end": "08:00",
+      "url": "https://ra.co/events/2615719",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
@@ -338,21 +348,23 @@
       "artists": []
     },
     {
-      "id": "rs-callherdog-colectivo-racha-erhyc-b2b-dj-handbag-meg10",
-      "source": "rotesonne",
+      "id": "ra-2615722",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2026-12-25",
       "title": "Supergarryklein w/ CALLHERDOG, Colectivo Racha, Erhyc b2b DJ handbag, Meg10",
       "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/UzU2v6Cu/",
+      "end": "08:00",
+      "url": "https://ra.co/events/2615722",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
       "genres": [
-        "Techno"
+        "Techno",
+        "House"
       ],
       "styles": [
         "techno"
@@ -363,9 +375,27 @@
       ],
       "artists": [
         {
+          "key": "meg10",
+          "name": "Meg10",
+          "url": "https://ra.co/dj/meg10",
+          "ig": "heymeg10"
+        },
+        {
+          "key": "dj handbag",
+          "name": "Dj handbag",
+          "url": "https://ra.co/dj/djhandbag",
+          "ig": "handbag_dj"
+        },
+        {
+          "key": "erhyc",
+          "name": "Erhyc",
+          "url": "https://ra.co/dj/erhyc",
+          "ig": "erhyc.music"
+        },
+        {
           "key": "callherdog",
-          "name": "CALLHERDOG",
-          "url": null
+          "name": "Callherdog",
+          "url": "https://ra.co/dj/callherdog"
         },
         {
           "key": "colectivo racha",
@@ -375,11 +405,6 @@
         {
           "key": "erhyc b2b dj handbag",
           "name": "Erhyc b2b DJ handbag",
-          "url": null
-        },
-        {
-          "key": "meg10",
-          "name": "Meg10",
           "url": null
         }
       ]
@@ -562,20 +587,22 @@
       ]
     },
     {
-      "id": "rs-bonde-b2b-niob-tantal-massagio-spacer-woman",
-      "source": "rotesonne",
+      "id": "ra-2615728",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2026-12-26",
       "title": "Lucid Glow w/ BONDE b2b Niob & Tantal, Massagio, Spacer Woman",
       "start": "23:00",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/MBq2RKqk/",
+      "end": "08:00",
+      "url": "https://ra.co/events/2615728",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
       "genres": [
+        "Trance",
         "Techno"
       ],
       "styles": [
@@ -587,18 +614,25 @@
       ],
       "artists": [
         {
-          "key": "bonde b2b niob tantal",
-          "name": "BONDE b2b Niob & Tantal",
-          "url": null
+          "key": "spacer woman",
+          "name": "Spacer Woman",
+          "url": "https://ra.co/dj/spacerwoman",
+          "ig": "spacerwomann"
         },
         {
           "key": "massagio",
-          "name": "Massagio",
-          "url": null
+          "name": "MASSAGIO",
+          "url": "https://ra.co/dj/massagio",
+          "ig": "_massagio_"
         },
         {
-          "key": "spacer woman",
-          "name": "Spacer Woman",
+          "key": "bonde",
+          "name": "BONDE",
+          "url": "https://ra.co/dj/bonde"
+        },
+        {
+          "key": "bonde b2b niob tantal",
+          "name": "BONDE b2b Niob & Tantal",
           "url": null
         }
       ]
@@ -810,21 +844,23 @@
       ]
     },
     {
-      "id": "rs-line-up-tba",
-      "source": "rotesonne",
+      "id": "ra-2615778",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
         "Rote Sonne"
       ],
       "date": "2027-01-01",
       "title": "Rote Sonne NYE/NYD Special w/ Line-up TBA",
       "start": "00:30",
-      "end": null,
-      "url": "https://rotesonne.ticket.io/RxlLweBE/",
+      "end": "20:00",
+      "url": "https://ra.co/events/2615778",
       "igUrl": null,
       "flyer": null,
       "venueId": "known-rote-sonne",
       "genres": [
-        "Techno"
+        "Techno",
+        "House"
       ],
       "styles": [
         "techno"
@@ -833,7 +869,70 @@
       "reasons": [
         "Genre: Techno"
       ],
-      "artists": []
+      "artists": [
+        {
+          "key": "alicea",
+          "name": "Alicea",
+          "url": "https://ra.co/dj/alicea",
+          "ig": "alicea_music"
+        },
+        {
+          "key": "schott",
+          "name": "Schott",
+          "url": "https://ra.co/dj/schott",
+          "ig": "schott.music"
+        },
+        {
+          "key": "glia",
+          "name": "GLIA",
+          "url": "https://ra.co/dj/glia"
+        },
+        {
+          "key": "mathys lenne",
+          "name": "Mathys Lenne",
+          "url": "https://ra.co/dj/mathyslenne"
+        },
+        {
+          "key": "introversion",
+          "name": "Introversion",
+          "url": "https://ra.co/dj/introversion-1"
+        },
+        {
+          "key": "arcann",
+          "name": "Arcann",
+          "url": "https://ra.co/dj/arcann",
+          "ig": "arcann_de"
+        },
+        {
+          "key": "131bpm",
+          "name": "131bpm",
+          "url": "https://ra.co/dj/131bpm",
+          "ig": "131bpm"
+        },
+        {
+          "key": "leon haller",
+          "name": "Leon Haller",
+          "url": "https://ra.co/dj/leonhaller",
+          "ig": "leonhalller"
+        },
+        {
+          "key": "dj yugo",
+          "name": "DJ Yugo",
+          "url": "https://ra.co/dj/djyugo",
+          "ig": "djyugoo"
+        },
+        {
+          "key": "alina viktoria",
+          "name": "Alina Viktoria",
+          "url": "https://ra.co/dj/alinaviktoria",
+          "ig": "alina.viktoria"
+        },
+        {
+          "key": "slomo",
+          "name": "SloMo",
+          "url": "https://ra.co/dj/slomo"
+        }
+      ]
     },
     {
       "id": "ra-2614365",
@@ -1666,6 +1765,51 @@
         "Act: VNV Nation"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2616018",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-06",
+      "title": "Groove Raiderz x Hallo Werner",
+      "start": "23:00",
+      "end": "07:00",
+      "url": "https://ra.co/events/2616018",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-hallo-werner",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "spoove",
+          "name": "SPOOVE",
+          "url": "https://ra.co/dj/spoove",
+          "ig": "spoov.e"
+        },
+        {
+          "key": "avely",
+          "name": "avely",
+          "url": "https://ra.co/dj/avely-de",
+          "ig": "jsmn.avely"
+        },
+        {
+          "key": "sarica",
+          "name": "Sarica",
+          "url": "https://ra.co/dj/sarica",
+          "ig": "sarica_"
+        }
+      ]
     },
     {
       "id": "ra-2602743",
