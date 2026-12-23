@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:27:39.962Z",
+  "generatedAt": "2026-12-23T11:27:51.226Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -70,6 +70,15 @@
       "lng": 11.605659,
       "distanceKm": 3
     },
+    "ra-118360": {
+      "id": "ra-118360",
+      "name": "Unter Deck",
+      "address": "Oberanger 26, 80331 München",
+      "url": "https://ra.co/clubs/118360",
+      "lat": 48.13509,
+      "lng": 11.57111,
+      "distanceKm": 0
+    },
     "known-bahnwaerter-thiel": {
       "id": "known-bahnwaerter-thiel",
       "name": "Bahnwärter Thiel",
@@ -96,15 +105,6 @@
       "lat": 48.36545,
       "lng": 10.89514,
       "distanceKm": 56
-    },
-    "ra-118360": {
-      "id": "ra-118360",
-      "name": "Unter Deck",
-      "address": "Oberanger 26, 80331 München",
-      "url": "https://ra.co/clubs/118360",
-      "lat": 48.13509,
-      "lng": 11.57111,
-      "distanceKm": 0
     },
     "ra-254906": {
       "id": "ra-254906",
@@ -886,6 +886,33 @@
       ]
     },
     {
+      "id": "ra-2615682",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-01-02",
+      "title": "Isarbass x Sound Salon im Unter Deck",
+      "start": "20:00",
+      "end": "04:00",
+      "url": "https://ra.co/events/2615682",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-118360",
+      "genres": [
+        "Techno",
+        "Tech House"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
       "id": "rs-bambam-breakbeat-action-break-it-down-eisbach-callin-sustain-time-tripping",
       "source": "rotesonne",
       "sources": [
@@ -1555,7 +1582,7 @@
       "end": "08:00",
       "url": "https://rotesonne.ticket.io/6nwgC78v/",
       "igUrl": null,
-      "flyer": "https://cdn.ticket.io/companies/kbaxtQHy/events/6nwgC78v/img/holder-1080.jpg?cd4d2f49",
+      "flyer": "https://cdn.ticket.io/companies/kbaxtQHy/events/6nwgC78v/img/holder-1080.jpg?c23f2d0",
       "venueId": "known-rote-sonne",
       "genres": [],
       "styles": [
