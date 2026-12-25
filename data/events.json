@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:30:36.374Z",
+  "generatedAt": "2026-12-25T21:19:14.187Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -1673,6 +1673,63 @@
         "Genre: Techno"
       ],
       "artists": []
+    },
+    {
+      "id": "ra-2617049",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-02-06",
+      "title": "Rad.Lez Invites (Day & Night)",
+      "start": "16:00",
+      "end": "05:00",
+      "url": "https://ra.co/events/2617049",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-lieberscholli",
+      "genres": [
+        "Techno",
+        "Minimal Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno",
+        "Genre: Minimal Techno"
+      ],
+      "artists": [
+        {
+          "key": "rad lez",
+          "name": "Rad.Lez",
+          "url": "https://ra.co/dj/rad.lez"
+        },
+        {
+          "key": "moto moto",
+          "name": "Moto Moto",
+          "url": "https://ra.co/dj/motomoto",
+          "ig": "motomoto_music"
+        },
+        {
+          "key": "shabiki",
+          "name": "Shabiki",
+          "url": "https://ra.co/dj/shabiki"
+        },
+        {
+          "key": "tala berg",
+          "name": "Tala Berg",
+          "url": "https://ra.co/dj/talaberg",
+          "ig": "tala.berg.music"
+        },
+        {
+          "key": "marie claire",
+          "name": "MARIE CLAIRE",
+          "url": "https://ra.co/dj/marieclaire",
+          "ig": "marieclaire.wav"
+        }
+      ]
     },
     {
       "id": "sm-e2163",

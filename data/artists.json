@@ -9059,5 +9059,40 @@
       "fans": 2,
       "top": []
     }
+  },
+  "moto moto": {
+    "name": "Moto Moto",
+    "updatedAt": "2026-12-25T21:19:25.961Z",
+    "deezer": {
+      "id": 59714552,
+      "link": "https://www.deezer.com/artist/59714552",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/690fc2b77131a6a9a8e0ef24f96b63d8/250x250-000000-80-0-0.jpg",
+      "fans": 74,
+      "top": []
+    }
+  },
+  "tala berg": {
+    "name": "Tala Berg",
+    "updatedAt": "2026-12-25T21:19:26.626Z",
+    "deezer": null
+  },
+  "marie claire": {
+    "name": "MARIE CLAIRE",
+    "updatedAt": "2026-12-25T21:19:27.125Z",
+    "deezer": {
+      "id": 666572,
+      "link": "https://www.deezer.com/artist/666572",
+      "picture": "https://cdn-images.dzcdn.net/images/artist/045234d3d2c0a60581cce199063f3582/250x250-000000-80-0-0.jpg",
+      "fans": 45,
+      "top": [
+        {
+          "title": "You Lose",
+          "album": "Mafia & Fluxy Presents Music for Lovers, Vol. 4",
+          "link": "https://www.deezer.com/track/117763416",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/1/7/0/517ae6cdd7c8e5e38bfc1f3a4ed9504d.mp3?hdnea=exp=1798234467~acl=/api/1/1/5/1/7/0/517ae6cdd7c8e5e38bfc1f3a4ed9504d.mp3*~data=user_id=0,application_id=42~hmac=09be29e2c0f29c212c20db1b7ffedec782855e3753bb75bdbdf3f275a46f64d3",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/dad697768bd4826cec179af2dddd5c8d/56x56-000000-80-0-0.jpg"
+        }
+      ]
+    }
   }
 }
