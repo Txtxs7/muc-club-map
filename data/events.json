@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:18:18.956Z",
+  "generatedAt": "2026-12-25T11:30:36.374Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,14 +7,14 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
+      "distanceKm": 4
     },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
@@ -25,14 +25,14 @@
       "lng": 11.570342,
       "distanceKm": 1
     },
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
     },
     "ra-310310": {
       "id": "ra-310310",
@@ -124,15 +124,6 @@
       "lng": 11.581877,
       "distanceKm": 0
     },
-    "ra-301212": {
-      "id": "ra-301212",
-      "name": "Dings",
-      "address": "Sendlinger-tor-platz 11, 80336 München",
-      "url": "https://ra.co/clubs/301212",
-      "lat": 48.134017,
-      "lng": 11.566994,
-      "distanceKm": 1
-    },
     "known-hallo-werner": {
       "id": "known-hallo-werner",
       "name": "Hallo Werner Augsburg",
@@ -141,6 +132,15 @@
       "lat": 48.365375,
       "lng": 10.890775,
       "distanceKm": 57
+    },
+    "ra-301212": {
+      "id": "ra-301212",
+      "name": "Dings",
+      "address": "Sendlinger-tor-platz 11, 80336 München",
+      "url": "https://ra.co/clubs/301212",
+      "lat": 48.134017,
+      "lng": 11.566994,
+      "distanceKm": 1
     },
     "known-backstage": {
       "id": "known-backstage",
@@ -180,73 +180,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2615719",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-24",
-      "title": "Community Night (pres. by Unknown Future)",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2615719",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2600941",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-24",
-      "title": "WEIHNACHTSFEIER",
-      "start": "23:59",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600941",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "basti rauch",
-          "name": "Basti Rauch",
-          "url": "https://ra.co/dj/bastirauch",
-          "ig": "bastirauch_music"
-        },
-        {
-          "key": "george bleicher",
-          "name": "George Bleicher",
-          "url": "https://ra.co/dj/georgebleicher",
-          "ig": "georgebleicher"
-        }
-      ]
-    },
     {
       "id": "ra-2594770",
       "source": "ra",
