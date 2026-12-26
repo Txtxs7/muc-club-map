@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:19:14.187Z",
+  "generatedAt": "2026-12-26T10:58:28.293Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,33 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-lieberscholli": {
-      "id": "known-lieberscholli",
-      "name": "Lieberscholli",
-      "address": "Landsberger Str. 212, 80687 München, Germany",
-      "url": "https://ra.co/clubs/226763",
-      "lat": 48.14198,
-      "lng": 11.51594,
-      "distanceKm": 4
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "ra-310310": {
       "id": "ra-310310",
       "name": "Xolo Club",
@@ -60,6 +33,33 @@
       "lat": 48.153057,
       "lng": 11.477986,
       "distanceKm": 7
+    },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
+      "distanceKm": 1
+    },
+    "known-lieberscholli": {
+      "id": "known-lieberscholli",
+      "name": "Lieberscholli",
+      "address": "Landsberger Str. 212, 80687 München, Germany",
+      "url": "https://ra.co/clubs/226763",
+      "lat": 48.14198,
+      "lng": 11.51594,
+      "distanceKm": 4
     },
     "ra-305534": {
       "id": "ra-305534",
@@ -168,213 +168,9 @@
       "lat": 48.12921,
       "lng": 11.52905,
       "distanceKm": 4
-    },
-    "tio-venue-lieberscholli": {
-      "id": "tio-venue-lieberscholli",
-      "name": "Landsberger Str. 212",
-      "address": "Landsberger Straße 212, 80687 München",
-      "url": null,
-      "lat": 48.142283,
-      "lng": 11.515998,
-      "distanceKm": 4
     }
   },
   "events": [
-    {
-      "id": "ra-2594770",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-25",
-      "title": "Ritual II / Rhythm is Ritual",
-      "start": "15:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2594770",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-lieberscholli",
-      "genres": [
-        "Techno",
-        "Dub Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "ignez",
-          "name": "Ignez",
-          "url": "https://ra.co/dj/ignez",
-          "ig": "ignez__"
-        },
-        {
-          "key": "izzya",
-          "name": "IZZYA",
-          "url": "https://ra.co/dj/izzya",
-          "ig": "izzya._"
-        },
-        {
-          "key": "melchiorr",
-          "name": "Melchiorr",
-          "url": "https://ra.co/dj/melchiorr"
-        },
-        {
-          "key": "montague",
-          "name": "Montague",
-          "url": "https://ra.co/dj/montague",
-          "ig": "lucafromspain"
-        },
-        {
-          "key": "punktmidi",
-          "name": "Punktmidi",
-          "url": "https://ra.co/dj/punktmidi",
-          "ig": "punktmidi"
-        },
-        {
-          "key": "nepomuk",
-          "name": "Nepōmuk",
-          "url": "https://ra.co/dj/nepomuk5"
-        },
-        {
-          "key": "seva rosendorfer",
-          "name": "Seva Rosendorfer",
-          "url": "https://ra.co/dj/sevarosendorfer",
-          "ig": "sevarosendorfer"
-        },
-        {
-          "key": "tanjuesch",
-          "name": "tanjuesch",
-          "url": "https://ra.co/dj/tanjuesch",
-          "ig": "tanjuesch"
-        }
-      ]
-    },
-    {
-      "id": "tio-lieberscholli-LYcGKfDv",
-      "source": "ticket.io",
-      "sources": [
-        "lieberscholli.ticket.io"
-      ],
-      "date": "2026-12-25",
-      "title": "Ritual II by Rhythm is Ritual",
-      "start": "15:00",
-      "end": "05:00",
-      "url": "https://lieberscholli.ticket.io/LYcGKfDv/",
-      "igUrl": null,
-      "flyer": "https://cdn.ticket.io/companies/ysGZsUgk/events/LYcGKfDv/img/holder-1080.jpg?23b9dd3d",
-      "venueId": "tio-venue-lieberscholli",
-      "genres": [
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": []
-    },
-    {
-      "id": "ra-2615722",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-25",
-      "title": "Supergarryklein w/ CALLHERDOG, Colectivo Racha, Erhyc b2b DJ handbag, Meg10",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2615722",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "meg10",
-          "name": "Meg10",
-          "url": "https://ra.co/dj/meg10",
-          "ig": "heymeg10"
-        },
-        {
-          "key": "dj handbag",
-          "name": "Dj handbag",
-          "url": "https://ra.co/dj/djhandbag",
-          "ig": "handbag_dj"
-        },
-        {
-          "key": "erhyc",
-          "name": "Erhyc",
-          "url": "https://ra.co/dj/erhyc",
-          "ig": "erhyc.music"
-        },
-        {
-          "key": "callherdog",
-          "name": "Callherdog",
-          "url": "https://ra.co/dj/callherdog"
-        },
-        {
-          "key": "colectivo racha",
-          "name": "Colectivo Racha",
-          "url": null
-        },
-        {
-          "key": "erhyc b2b dj handbag",
-          "name": "Erhyc b2b DJ handbag",
-          "url": null
-        }
-      ]
-    },
-    {
-      "id": "ra-2600943",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-25",
-      "title": "CALIFORNIA DREAMING X PERMANENT TON",
-      "start": "23:59",
-      "end": "11:00",
-      "url": "https://ra.co/events/2600943",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "karim",
-          "name": "Karim",
-          "url": "https://ra.co/dj/karim"
-        }
-      ]
-    },
     {
       "id": "ra-2592935",
       "source": "ra",
@@ -784,7 +580,7 @@
         "Rote Sonne"
       ],
       "date": "2027-01-01",
-      "title": "Rote Sonne NYE/NYD Special w/ Line-up TBA",
+      "title": "Rote Sonne NYE/NYD Special w/ 131bpm, Alicea b2b Schott, Alina Viktoria, Arcann, DJ Yugo b2b Leon Haller, Glia, Introversion, Mathys Lenne, SloMo",
       "start": "00:30",
       "end": "20:00",
       "url": "https://ra.co/events/2615778",
@@ -864,6 +660,16 @@
           "key": "slomo",
           "name": "SloMo",
           "url": "https://ra.co/dj/slomo"
+        },
+        {
+          "key": "alicea b2b schott",
+          "name": "Alicea b2b Schott",
+          "url": null
+        },
+        {
+          "key": "dj yugo b2b leon haller",
+          "name": "DJ Yugo b2b Leon Haller",
+          "url": null
         }
       ]
     },
@@ -1051,36 +857,66 @@
       ]
     },
     {
-      "id": "tio-rotesonne-ngH8Wgct",
-      "source": "ticket.io",
+      "id": "ra-2617319",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
+        "Rote Sonne",
         "rotesonne.ticket.io"
       ],
       "date": "2027-01-05",
       "title": "Rote Sonne x Gabber Industries Berlin w/ DJ Cvntface aka Viscerale | Ema Leo | IceLipzz*live | Lealx | LØUS | Slushhkitten",
       "start": "23:00",
       "end": "08:00",
-      "url": "https://rotesonne.ticket.io/ngH8Wgct/",
+      "url": "https://ra.co/events/2617319",
       "igUrl": null,
       "flyer": "https://cdn.ticket.io/companies/kbaxtQHy/events/ngH8Wgct/img/holder-1080.jpg?f1dba05f",
       "venueId": "known-rote-sonne",
-      "genres": [],
+      "genres": [
+        "Hardcore",
+        "Gabber",
+        "Techno"
+      ],
       "styles": [
         "uptempo"
       ],
       "confidence": "high",
       "reasons": [
+        "Genre: Hardcore",
+        "Genre: Gabber",
         "Stichwort: \"Gabber\""
       ],
       "artists": [
         {
-          "key": "dj cvntface aka viscerale",
-          "name": "DJ Cvntface aka Viscerale",
-          "url": null
+          "key": "dj cvntface",
+          "name": "Dj Cvntface",
+          "url": "https://ra.co/dj/djcvntface"
+        },
+        {
+          "key": "viscerale",
+          "name": "Viscerale",
+          "url": "https://ra.co/dj/viscerale",
+          "ig": "_viscerale_"
         },
         {
           "key": "ema leo",
           "name": "Ema Leo",
+          "url": "https://ra.co/dj/emaleo"
+        },
+        {
+          "key": "icelipzz",
+          "name": "IceLipzz",
+          "url": "https://ra.co/dj/icelipzz"
+        },
+        {
+          "key": "lous",
+          "name": "LØUS",
+          "url": "https://ra.co/dj/lous",
+          "ig": "lous.concrete"
+        },
+        {
+          "key": "dj cvntface aka viscerale",
+          "name": "DJ Cvntface aka Viscerale",
           "url": null
         },
         {
@@ -1091,11 +927,6 @@
         {
           "key": "lealx",
           "name": "Lealx",
-          "url": null
-        },
-        {
-          "key": "lous",
-          "name": "LØUS",
           "url": null
         },
         {
@@ -1171,6 +1002,51 @@
           "name": "RIØ",
           "url": "https://ra.co/dj/riodj",
           "ig": "_r_i_o_dj"
+        }
+      ]
+    },
+    {
+      "id": "ra-2617320",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-08",
+      "title": "Rote Sonne pres. w/ Daniel S., HUJUS, SYNTA",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617320",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "daniel s",
+          "name": "Daniel S.",
+          "url": "https://ra.co/dj/daniels."
+        },
+        {
+          "key": "hujus",
+          "name": "HUJUS",
+          "url": "https://ra.co/dj/hujus",
+          "ig": "hujus.pace"
+        },
+        {
+          "key": "synta",
+          "name": "SYNTA",
+          "url": "https://ra.co/dj/synta",
+          "ig": "syntasizer"
         }
       ]
     },
@@ -1329,6 +1205,52 @@
       ]
     },
     {
+      "id": "ra-2617321",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-09",
+      "title": "HOLEY w/ Leon Haller, Lolsnake, Ruslan Mays",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617321",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "leon haller",
+          "name": "Leon Haller",
+          "url": "https://ra.co/dj/leonhaller",
+          "ig": "leonhalller"
+        },
+        {
+          "key": "lolsnake",
+          "name": "LOLSNAKE",
+          "url": "https://ra.co/dj/lolsnake",
+          "ig": "_lolsnake_"
+        },
+        {
+          "key": "ruslan mays",
+          "name": "Ruslan Mays",
+          "url": "https://ra.co/dj/ruslanmays",
+          "ig": "ruslanmays"
+        }
+      ]
+    },
+    {
       "id": "ra-2598366",
       "source": "ra",
       "sources": [
@@ -1380,6 +1302,33 @@
       ]
     },
     {
+      "id": "ra-2617322",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-15",
+      "title": "RS:CommunityNight",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617322",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": []
+    },
+    {
       "id": "ra-2599374",
       "source": "ra",
       "sources": [
@@ -1414,6 +1363,57 @@
           "key": "funka04",
           "name": "FUNKA04",
           "url": "https://ra.co/dj/funka04"
+        }
+      ]
+    },
+    {
+      "id": "ra-2617323",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-16",
+      "title": "slippy series w/ cravings320, Energy Tape, Lizthium, Panteros666",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617323",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "cravings320",
+          "name": "cravings320",
+          "url": "https://ra.co/dj/cravings320"
+        },
+        {
+          "key": "energy tape",
+          "name": "ENERGY TAPE",
+          "url": "https://ra.co/dj/energytape",
+          "ig": "closure.energytape"
+        },
+        {
+          "key": "panteros666",
+          "name": "Panteros666",
+          "url": "https://ra.co/dj/panteros666",
+          "ig": "panteros666"
+        },
+        {
+          "key": "lizthium",
+          "name": "Lizthium",
+          "url": null
         }
       ]
     },
@@ -1531,6 +1531,51 @@
       "artists": []
     },
     {
+      "id": "ra-2617324",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-22",
+      "title": "Rote Sonne x KHIDI w/ Dual Pistols, NEUX, Vulkanski",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617324",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "dual pistols",
+          "name": "Dual Pistols",
+          "url": "https://ra.co/dj/dualpistols",
+          "ig": "gelazzz"
+        },
+        {
+          "key": "neux",
+          "name": "NEUX",
+          "url": "https://ra.co/dj/neux",
+          "ig": "__neux"
+        },
+        {
+          "key": "vulkanski",
+          "name": "Vulkanski",
+          "url": "https://ra.co/dj/vulkanski"
+        }
+      ]
+    },
+    {
       "id": "ra-2601037",
       "source": "ra",
       "sources": [
@@ -1603,20 +1648,126 @@
       "artists": []
     },
     {
-      "id": "tio-rotesonne-6nwgC78v",
-      "source": "ticket.io",
+      "id": "ra-2617325",
+      "source": "ra",
       "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-23",
+      "title": "Klubromantik w/ 3LEEZA, DJ Yugo, EMBY b2b SCLR, PEGGY, TRACK8",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617325",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "3leeza",
+          "name": "3LEEZA",
+          "url": "https://ra.co/dj/3leeza",
+          "ig": "3leeza_"
+        },
+        {
+          "key": "dj yugo",
+          "name": "DJ Yugo",
+          "url": "https://ra.co/dj/djyugo",
+          "ig": "djyugoo"
+        },
+        {
+          "key": "emby b2b sclr",
+          "name": "EMBY b2b SCLR",
+          "url": null
+        },
+        {
+          "key": "peggy",
+          "name": "PEGGY",
+          "url": null
+        },
+        {
+          "key": "track8",
+          "name": "TRACK8",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ra-2617327",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne"
+      ],
+      "date": "2027-01-29",
+      "title": "Lucid Glow w/ Alicea, Cottí Larje, Frederic.",
+      "start": "23:00",
+      "end": "08:00",
+      "url": "https://ra.co/events/2617327",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "known-rote-sonne",
+      "genres": [
+        "Trance",
+        "Techno"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Techno"
+      ],
+      "artists": [
+        {
+          "key": "alicea",
+          "name": "Alicea",
+          "url": "https://ra.co/dj/alicea",
+          "ig": "alicea_music"
+        },
+        {
+          "key": "cotti larje",
+          "name": "Cottí Larje",
+          "url": "https://ra.co/dj/cottilarje",
+          "ig": "cotti.larje"
+        },
+        {
+          "key": "frederic",
+          "name": "Frederic.",
+          "url": "https://ra.co/dj/frederic-de",
+          "ig": "frederic.selected"
+        }
+      ]
+    },
+    {
+      "id": "ra-2617328",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor",
+        "Rote Sonne",
         "rotesonne.ticket.io"
       ],
       "date": "2027-01-30",
       "title": "UNTREATED w/ J3LLL | MUTE | STARKILLER | Umwelt",
       "start": "23:00",
       "end": "08:00",
-      "url": "https://rotesonne.ticket.io/6nwgC78v/",
+      "url": "https://ra.co/events/2617328",
       "igUrl": null,
       "flyer": "https://cdn.ticket.io/companies/kbaxtQHy/events/6nwgC78v/img/holder-1080.jpg?c23f2d0",
       "venueId": "known-rote-sonne",
-      "genres": [],
+      "genres": [
+        "Techno"
+      ],
       "styles": [
         "industrial"
       ],
@@ -1626,23 +1777,31 @@
       ],
       "artists": [
         {
+          "key": "mute",
+          "name": "Mute.",
+          "url": "https://ra.co/dj/mute.",
+          "ig": "mute_vinylonly"
+        },
+        {
+          "key": "starkiller de",
+          "name": "STARKILLER.DE",
+          "url": "https://ra.co/dj/starkiller.de",
+          "ig": "starkiller.official"
+        },
+        {
+          "key": "umwelt",
+          "name": "Umwelt",
+          "url": "https://ra.co/dj/umwelt",
+          "ig": "fredumwelt"
+        },
+        {
           "key": "j3lll",
           "name": "J3LLL",
           "url": null
         },
         {
-          "key": "mute",
-          "name": "MUTE",
-          "url": null
-        },
-        {
           "key": "starkiller",
           "name": "STARKILLER",
-          "url": null
-        },
-        {
-          "key": "umwelt",
-          "name": "Umwelt",
           "url": null
         }
       ]
