@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:07:46.075Z",
+  "generatedAt": "2026-12-27T11:09:32.482Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,42 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "ra-310310": {
-      "id": "ra-310310",
-      "name": "Xolo Club",
-      "address": "Leopoldstraße 13 80802 München",
-      "url": "https://ra.co/clubs/310310",
-      "lat": 48.156265,
-      "lng": 11.582564,
-      "distanceKm": 2
-    },
-    "known-printhouse": {
-      "id": "known-printhouse",
-      "name": "Printhouse München",
-      "address": "Dessauerstrasse 10, 80992 München",
-      "url": "https://ra.co/clubs/302632",
-      "lat": 48.1281,
-      "lng": 11.6295,
-      "distanceKm": 4
-    },
-    "ra-289122": {
-      "id": "ra-289122",
-      "name": "Bizarradies",
-      "address": "Peter-Anders-Straße 4b, 81245 München, Deutschland",
-      "url": "https://ra.co/clubs/289122",
-      "lat": 48.153057,
-      "lng": 11.477986,
-      "distanceKm": 7
-    },
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
     "known-palais": {
       "id": "known-palais",
       "name": "Palais Club",
@@ -79,6 +43,15 @@
       "lng": 11.605659,
       "distanceKm": 3
     },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
+    },
     "ra-118360": {
       "id": "ra-118360",
       "name": "Unter Deck",
@@ -96,6 +69,15 @@
       "lat": 48.123198,
       "lng": 11.554813,
       "distanceKm": 2
+    },
+    "known-printhouse": {
+      "id": "known-printhouse",
+      "name": "Printhouse München",
+      "address": "Dessauerstrasse 10, 80992 München",
+      "url": "https://ra.co/clubs/302632",
+      "lat": 48.1281,
+      "lng": 11.6295,
+      "distanceKm": 4
     },
     "ra-55343": {
       "id": "ra-55343",
@@ -171,201 +153,6 @@
     }
   },
   "events": [
-    {
-      "id": "ra-2592935",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-26",
-      "title": "Printhouse Edition 0005",
-      "start": "20:00",
-      "end": "05:00",
-      "url": "https://ra.co/events/2592935",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-printhouse",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "adi",
-          "name": "Adi",
-          "url": "https://ra.co/dj/adi"
-        },
-        {
-          "key": "chami",
-          "name": "Chami",
-          "url": "https://ra.co/dj/chami"
-        },
-        {
-          "key": "dj dustin",
-          "name": "DJ Dustin",
-          "url": "https://ra.co/dj/dustin"
-        },
-        {
-          "key": "laure croft",
-          "name": "Laure Croft",
-          "url": "https://ra.co/dj/laurecroft",
-          "ig": "laurecroft_"
-        },
-        {
-          "key": "len faki",
-          "name": "Len Faki",
-          "url": "https://ra.co/dj/lenfaki"
-        },
-        {
-          "key": "unai trotti",
-          "name": "Unai Trotti",
-          "url": "https://ra.co/dj/unaitrotti"
-        },
-        {
-          "key": "zenker brothers",
-          "name": "Zenker Brothers",
-          "url": "https://ra.co/dj/zenkerbrothers",
-          "ig": "zenker_brothers"
-        }
-      ]
-    },
-    {
-      "id": "ra-2590071",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-26",
-      "title": "Knky Icons - Iconic X-Mas",
-      "start": "20:00",
-      "end": "06:00",
-      "url": "https://ra.co/events/2590071",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-289122",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "alessia cattani",
-          "name": "Alessia Cattani",
-          "url": "https://ra.co/dj/alessiacattani"
-        }
-      ]
-    },
-    {
-      "id": "ra-2602340",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2026-12-26",
-      "title": "Bounce Babes Invite",
-      "start": "21:00",
-      "end": "04:00",
-      "url": "https://ra.co/events/2602340",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "ra-310310",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "9laley",
-          "name": "9LALEY",
-          "url": "https://ra.co/dj/9laley",
-          "ig": "ich6pjuow7f81vmw7"
-        },
-        {
-          "key": "vaneska",
-          "name": "Vaneska",
-          "url": "https://ra.co/dj/vaneska",
-          "ig": "vaneska.dj"
-        },
-        {
-          "key": "mbrekk",
-          "name": "MBREKK",
-          "url": "https://ra.co/dj/mbrekk",
-          "ig": "m.brekk"
-        }
-      ]
-    },
-    {
-      "id": "ra-2615728",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor",
-        "Rote Sonne"
-      ],
-      "date": "2026-12-26",
-      "title": "Lucid Glow w/ BONDE b2b Niob & Tantal, Massagio, Spacer Woman",
-      "start": "23:00",
-      "end": "08:00",
-      "url": "https://ra.co/events/2615728",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Trance",
-        "Techno"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "spacer woman",
-          "name": "Spacer Woman",
-          "url": "https://ra.co/dj/spacerwoman",
-          "ig": "spacerwomann"
-        },
-        {
-          "key": "massagio",
-          "name": "MASSAGIO",
-          "url": "https://ra.co/dj/massagio",
-          "ig": "_massagio_"
-        },
-        {
-          "key": "bonde",
-          "name": "BONDE",
-          "url": "https://ra.co/dj/bonde"
-        },
-        {
-          "key": "bonde b2b niob tantal",
-          "name": "BONDE b2b Niob & Tantal",
-          "url": null
-        }
-      ]
-    },
     {
       "id": "ra-2600948",
       "source": "ra",
