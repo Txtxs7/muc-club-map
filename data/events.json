@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:38:00.982Z",
+  "generatedAt": "2026-12-29T12:30:13.241Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -34,15 +34,6 @@
       "lng": 11.605659,
       "distanceKm": 3
     },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "known-rote-sonne": {
       "id": "known-rote-sonne",
       "name": "Rote Sonne",
@@ -50,6 +41,15 @@
       "url": "https://ra.co/clubs/4829",
       "lat": 48.142272,
       "lng": 11.570342,
+      "distanceKm": 1
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
+      "url": "https://ra.co/clubs/8036",
+      "lat": 48.141923,
+      "lng": 11.558182,
       "distanceKm": 1
     },
     "ra-118360": {
@@ -312,11 +312,6 @@
           "key": "marcel dusk",
           "name": "Marcel Dusk",
           "url": "https://ra.co/dj/marceldusk"
-        },
-        {
-          "key": "mawu",
-          "name": "Mawu",
-          "url": "https://ra.co/dj/mawu"
         }
       ]
     },
