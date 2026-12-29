@@ -7136,47 +7136,47 @@
   },
   "fantasm": {
     "name": "Fantasm",
-    "updatedAt": "2026-11-29T13:22:43.187Z",
+    "updatedAt": "2026-12-29T22:13:38.732Z",
     "deezer": {
       "id": 1616452,
       "link": "https://www.deezer.com/artist/1616452",
       "picture": "https://cdn-images.dzcdn.net/images/artist/46113cd356f09d9ea02f2e33a415abc5/250x250-000000-80-0-0.jpg",
-      "fans": 11395,
+      "fans": 11733,
       "top": [
-        {
-          "title": "HIT IT BOY",
-          "album": "HIT IT BOY",
-          "link": "https://www.deezer.com/track/3569088581",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/b/3/b/0/b3b9a1d740e022b769d7d937e6616624.mp3?hdnea=exp=1795959463~acl=/api/1/1/b/3/b/0/b3b9a1d740e022b769d7d937e6616624.mp3*~data=user_id=0,application_id=42~hmac=49b5498065e3e0fa648d537ed259110501159b1bc7a1f987579edf99a0bc4897",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4e428e6039606b707b0c36c2a2c9d61c/56x56-000000-80-0-0.jpg"
-        },
         {
           "title": "On Fire",
           "album": "On Fire",
           "link": "https://www.deezer.com/track/3239929121",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3?hdnea=exp=1795959463~acl=/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3*~data=user_id=0,application_id=42~hmac=cc0417ed80c643018921a374517a18d6a0a33c4363463a1e8a7f8fdc891c915c",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3?hdnea=exp=1798583319~acl=/api/1/1/a/7/e/0/a7e0daa47fe0511f9e89ac12f544effe.mp3*~data=user_id=0,application_id=42~hmac=c7af48de592b38db7080b227db2d70c9cbab68d82ef1052b63612432163cf690",
           "cover": "https://cdn-images.dzcdn.net/images/cover/a4fd1fbe6615d6b80ee5cf7fb38c927b/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Break Them In Half",
-          "album": "Break Them In Half",
-          "link": "https://www.deezer.com/track/2919407161",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3?hdnea=exp=1795959463~acl=/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3*~data=user_id=0,application_id=42~hmac=3c2776133dad5bd5ed4bd8e1611df19e354239f74920b60f6b3ae4612c62dfe3",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/b20e5ff207a74921a017cee6956057d9/56x56-000000-80-0-0.jpg"
+          "title": "Crazy on the Dancefloor",
+          "album": "Crazy on the Dancefloor",
+          "link": "https://www.deezer.com/track/2979824641",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/6/3/6/0/636635d24063752b3aa94fe44ff18b53.mp3?hdnea=exp=1798583319~acl=/api/1/1/6/3/6/0/636635d24063752b3aa94fe44ff18b53.mp3*~data=user_id=0,application_id=42~hmac=03b5a22df390adfead6c049cc4fd904421470762f727778726ec17211c9bb10d",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/9dd833adecfb0bc94a8b4bf1cde1abfe/56x56-000000-80-0-0.jpg"
         },
         {
           "title": "Damaged Souls",
           "album": "FXCKING BREAKBEAT EP",
           "link": "https://www.deezer.com/track/2367534145",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3?hdnea=exp=1795959463~acl=/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3*~data=user_id=0,application_id=42~hmac=0a939bc1d12dc226462cd340e258443b456aad24eb8fa7847ec6fbe72f29f34d",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3?hdnea=exp=1798583319~acl=/api/1/1/c/8/5/0/c85260f03e74496133e28055dd4c1737.mp3*~data=user_id=0,application_id=42~hmac=eb18573cd763257d793a874077a6535ea4116906cfb47c0e532b0045f75a6cd3",
           "cover": "https://cdn-images.dzcdn.net/images/cover/1b515afac4090505a9f4531e553f82a8/56x56-000000-80-0-0.jpg"
         },
         {
-          "title": "Stone Cold Killa",
-          "album": "Stone Cold Killa",
-          "link": "https://www.deezer.com/track/3548574621",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/5/5/e/0/55ebdb40db173f779a1b39b3bc959774.mp3?hdnea=exp=1795959463~acl=/api/1/1/5/5/e/0/55ebdb40db173f779a1b39b3bc959774.mp3*~data=user_id=0,application_id=42~hmac=625119d4b2933eb9e3b7325cdc2af729e7d0f61b892796bea42258a62388cf91",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/4c7791efdc5d3ce2a941dea89fe5b16a/56x56-000000-80-0-0.jpg"
+          "title": "Break Them In Half",
+          "album": "Break Them In Half",
+          "link": "https://www.deezer.com/track/2919407161",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3?hdnea=exp=1798583319~acl=/api/1/1/0/a/3/0/0a379d6a71f68c64aa0d698dcfe949ce.mp3*~data=user_id=0,application_id=42~hmac=c8077c248602f9b1607c1c8e3a0a5dce245075a541836458c6f64d6723f10af7",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/b20e5ff207a74921a017cee6956057d9/56x56-000000-80-0-0.jpg"
+        },
+        {
+          "title": "BAILAR CON CABRONES",
+          "album": "BRTL002",
+          "link": "https://www.deezer.com/track/2558635762",
+          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/a/1/c/0/a1cff3c78356dbba0881379028e9d9cc.mp3?hdnea=exp=1798583319~acl=/api/1/1/a/1/c/0/a1cff3c78356dbba0881379028e9d9cc.mp3*~data=user_id=0,application_id=42~hmac=8cc39484adee024613cb2c740bcfd8656fb9cb2db7f78d2890c11c6295f4a4bc",
+          "cover": "https://cdn-images.dzcdn.net/images/cover/7a6d0adbd2f5552ed1ce40993c8723ee/56x56-000000-80-0-0.jpg"
         }
       ]
     }

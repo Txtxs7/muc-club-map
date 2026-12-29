@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:30:13.241Z",
+  "generatedAt": "2026-12-29T22:13:26.697Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -1684,12 +1684,6 @@
       ],
       "artists": [
         {
-          "key": "spoove",
-          "name": "SPOOVE",
-          "url": "https://ra.co/dj/spoove",
-          "ig": "spoov.e"
-        },
-        {
           "key": "avely",
           "name": "avely",
           "url": "https://ra.co/dj/avely-de",
@@ -1700,6 +1694,12 @@
           "name": "Sarica",
           "url": "https://ra.co/dj/sarica",
           "ig": "sarica_"
+        },
+        {
+          "key": "spoove",
+          "name": "SPOOVE",
+          "url": "https://ra.co/dj/spoove",
+          "ig": "spoov.e"
         }
       ]
     },
