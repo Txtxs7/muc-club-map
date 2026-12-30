@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:13:26.697Z",
+  "generatedAt": "2026-12-30T11:52:28.948Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -106,15 +106,6 @@
       "lng": 11.581877,
       "distanceKm": 0
     },
-    "known-hallo-werner": {
-      "id": "known-hallo-werner",
-      "name": "Hallo Werner Augsburg",
-      "address": "Schrannenstraße 8, 86150 Augsburg",
-      "url": "https://ra.co/clubs/98032",
-      "lat": 48.365375,
-      "lng": 10.890775,
-      "distanceKm": 57
-    },
     "ra-301212": {
       "id": "ra-301212",
       "name": "Dings",
@@ -123,6 +114,15 @@
       "lat": 48.134017,
       "lng": 11.566994,
       "distanceKm": 1
+    },
+    "known-hallo-werner": {
+      "id": "known-hallo-werner",
+      "name": "Hallo Werner Augsburg",
+      "address": "Schrannenstraße 8, 86150 Augsburg",
+      "url": "https://ra.co/clubs/98032",
+      "lat": 48.365375,
+      "lng": 10.890775,
+      "distanceKm": 57
     },
     "known-backstage": {
       "id": "known-backstage",
