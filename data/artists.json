@@ -7479,36 +7479,28 @@
   },
   "morph kollektiv": {
     "name": "Morph Kollektiv",
-    "updatedAt": "2026-12-02T13:52:51.103Z",
+    "updatedAt": "2027-01-01T22:15:09.646Z",
     "deezer": null
   },
   "aufleguan": {
     "name": "aufleguan",
-    "updatedAt": "2026-12-02T13:52:51.674Z",
+    "updatedAt": "2027-01-01T22:15:10.423Z",
     "deezer": null
   },
   "midimal": {
     "name": "midimal",
-    "updatedAt": "2026-12-02T13:52:52.216Z",
+    "updatedAt": "2027-01-01T22:15:10.901Z",
     "deezer": {
       "id": 267958,
       "link": "https://www.deezer.com/artist/267958",
       "picture": "https://cdn-images.dzcdn.net/images/artist/3a104a2fd53cfcba55afcef4af263c3c/250x250-000000-80-0-0.jpg",
       "fans": 1175,
-      "top": [
-        {
-          "title": "How the Mind Works (Mindwave Remix)",
-          "album": "The Pursuit of Happiness (The Remixes), Pt. 1",
-          "link": "https://www.deezer.com/track/75108973",
-          "preview": "https://cdnt-preview.dzcdn.net/api/1/1/8/6/f/0/86fb52b2170e6e78c380e0ccffd7d146.mp3?hdnea=exp=1796220472~acl=/api/1/1/8/6/f/0/86fb52b2170e6e78c380e0ccffd7d146.mp3*~data=user_id=0,application_id=42~hmac=e46870d945f3982e7e8dc1d6a7422a46a931cd853b3c5cb1b81b80419f206d83",
-          "cover": "https://cdn-images.dzcdn.net/images/cover/0aa85fb5ccba76e5a6163f3ed75b8003/56x56-000000-80-0-0.jpg"
-        }
-      ]
+      "top": []
     }
   },
   "mr stampftech": {
     "name": "Mr. Stampftech",
-    "updatedAt": "2026-12-02T13:52:52.957Z",
+    "updatedAt": "2027-01-01T22:15:11.725Z",
     "deezer": {
       "id": 267303772,
       "link": "https://www.deezer.com/artist/267303772",
@@ -7519,18 +7511,18 @@
   },
   "lea lindner": {
     "name": "Lea Lindner",
-    "updatedAt": "2026-12-02T13:52:53.792Z",
+    "updatedAt": "2027-01-01T22:15:12.437Z",
     "deezer": {
       "id": 158835422,
       "link": "https://www.deezer.com/artist/158835422",
       "picture": "https://cdn-images.dzcdn.net/images/artist/d87e21bcf07eb3b0f396f79c2fa89c64/250x250-000000-80-0-0.jpg",
-      "fans": 3,
+      "fans": 4,
       "top": []
     }
   },
   "funka04": {
     "name": "FUNKA04",
-    "updatedAt": "2026-12-02T13:52:54.627Z",
+    "updatedAt": "2027-01-01T22:15:13.072Z",
     "deezer": null
   },
   "jaro": {
