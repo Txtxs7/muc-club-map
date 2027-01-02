@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:14:58.543Z",
+  "generatedAt": "2027-01-02T11:28:30.900Z",
   "center": {
     "name": "München Marienplatz",
     "lat": 48.1374,
@@ -7,24 +7,6 @@
   },
   "radiusKm": 100,
   "venues": {
-    "known-rote-sonne": {
-      "id": "known-rote-sonne",
-      "name": "Rote Sonne",
-      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
-      "url": "https://ra.co/clubs/4829",
-      "lat": 48.142272,
-      "lng": 11.570342,
-      "distanceKm": 1
-    },
-    "known-palais": {
-      "id": "known-palais",
-      "name": "Palais Club",
-      "address": "Arnulfstrasse 16-18; 80335 Munich; Germany",
-      "url": "https://ra.co/clubs/8036",
-      "lat": 48.141923,
-      "lng": 11.558182,
-      "distanceKm": 1
-    },
     "ra-118360": {
       "id": "ra-118360",
       "name": "Unter Deck",
@@ -42,6 +24,15 @@
       "lat": 48.123198,
       "lng": 11.554813,
       "distanceKm": 2
+    },
+    "known-rote-sonne": {
+      "id": "known-rote-sonne",
+      "name": "Rote Sonne",
+      "address": "Maximiliansplatz 5; 80333 Munich; Germany",
+      "url": "https://ra.co/clubs/4829",
+      "lat": 48.142272,
+      "lng": 11.570342,
+      "distanceKm": 1
     },
     "known-printhouse": {
       "id": "known-printhouse",
@@ -124,6 +115,15 @@
       "lng": 11.608399,
       "distanceKm": 7
     },
+    "ra-312427": {
+      "id": "ra-312427",
+      "name": "S-Planetarium Augsburg",
+      "address": "Ludwigstraße 14, 86152 Augsburg, Germany",
+      "url": "https://ra.co/clubs/312427",
+      "lat": 48.370256,
+      "lng": 10.894525,
+      "distanceKm": 57
+    },
     "known-feierwerk": {
       "id": "known-feierwerk",
       "name": "Feierwerk (Sunny Red / Kranhalle / Hansa 39)",
@@ -132,149 +132,18 @@
       "lat": 48.12921,
       "lng": 11.52905,
       "distanceKm": 4
+    },
+    "known-palais": {
+      "id": "known-palais",
+      "name": "Palais Club",
+      "address": "Arnulfstraße 16–18, 80335 München",
+      "url": "https://www.palaisclub.de/",
+      "lat": 48.141923,
+      "lng": 11.555377,
+      "distanceKm": 2
     }
   },
   "events": [
-    {
-      "id": "ra-2615778",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2027-01-01",
-      "title": "Rote Sonne NYE/NYD Special",
-      "start": "00:30",
-      "end": "20:00",
-      "url": "https://ra.co/events/2615778",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-rote-sonne",
-      "genres": [
-        "Techno",
-        "House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "alicea",
-          "name": "Alicea",
-          "url": "https://ra.co/dj/alicea",
-          "ig": "alicea_music"
-        },
-        {
-          "key": "schott",
-          "name": "Schott",
-          "url": "https://ra.co/dj/schott",
-          "ig": "schott.music"
-        },
-        {
-          "key": "glia",
-          "name": "GLIA",
-          "url": "https://ra.co/dj/glia"
-        },
-        {
-          "key": "mathys lenne",
-          "name": "Mathys Lenne",
-          "url": "https://ra.co/dj/mathyslenne"
-        },
-        {
-          "key": "introversion",
-          "name": "Introversion",
-          "url": "https://ra.co/dj/introversion-1"
-        },
-        {
-          "key": "arcann",
-          "name": "Arcann",
-          "url": "https://ra.co/dj/arcann",
-          "ig": "arcann_de"
-        },
-        {
-          "key": "131bpm",
-          "name": "131bpm",
-          "url": "https://ra.co/dj/131bpm",
-          "ig": "131bpm"
-        },
-        {
-          "key": "leon haller",
-          "name": "Leon Haller",
-          "url": "https://ra.co/dj/leonhaller",
-          "ig": "leonhalller"
-        },
-        {
-          "key": "dj yugo",
-          "name": "DJ Yugo",
-          "url": "https://ra.co/dj/djyugo",
-          "ig": "djyugoo"
-        },
-        {
-          "key": "alina viktoria",
-          "name": "Alina Viktoria",
-          "url": "https://ra.co/dj/alinaviktoria",
-          "ig": "alina.viktoria"
-        },
-        {
-          "key": "slomo",
-          "name": "SloMo",
-          "url": "https://ra.co/dj/slomo"
-        }
-      ]
-    },
-    {
-      "id": "ra-2614365",
-      "source": "ra",
-      "sources": [
-        "Resident Advisor"
-      ],
-      "date": "2027-01-01",
-      "title": "SLEEPLESS IN PalaisPOLIS",
-      "start": "02:00",
-      "end": "20:00",
-      "url": "https://ra.co/events/2614365",
-      "igUrl": null,
-      "flyer": null,
-      "venueId": "known-palais",
-      "genres": [
-        "Techno",
-        "Tech House"
-      ],
-      "styles": [
-        "techno"
-      ],
-      "confidence": "low",
-      "reasons": [
-        "Genre: Techno"
-      ],
-      "artists": [
-        {
-          "key": "callherdog",
-          "name": "Callherdog",
-          "url": "https://ra.co/dj/callherdog"
-        },
-        {
-          "key": "george bleicher",
-          "name": "George Bleicher",
-          "url": "https://ra.co/dj/georgebleicher",
-          "ig": "georgebleicher"
-        },
-        {
-          "key": "sandra gold",
-          "name": "Sandra Gold",
-          "url": "https://ra.co/dj/sandragold",
-          "ig": "housedjane"
-        },
-        {
-          "key": "steffen lengler",
-          "name": "Steffen Lengler",
-          "url": "https://ra.co/dj/steffenlengler"
-        }
-      ]
-    },
     {
       "id": "ra-2615682",
       "source": "ra",
@@ -1660,6 +1529,33 @@
           "ig": "schrotthagen"
         }
       ]
+    },
+    {
+      "id": "ra-2606216",
+      "source": "ra",
+      "sources": [
+        "Resident Advisor"
+      ],
+      "date": "2027-03-04",
+      "title": "MASCHINENLIEBE – GRAVITY",
+      "start": "20:00",
+      "end": "21:30",
+      "url": "https://ra.co/events/2606216",
+      "igUrl": null,
+      "flyer": null,
+      "venueId": "ra-312427",
+      "genres": [
+        "Electro",
+        "Acid"
+      ],
+      "styles": [
+        "techno"
+      ],
+      "confidence": "low",
+      "reasons": [
+        "Genre: Acid"
+      ],
+      "artists": []
     },
     {
       "id": "ra-2609569",
